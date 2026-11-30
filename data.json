@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T10:32:00-03:00",
+  "geradoEm": "2026-11-30T13:34:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -469,6 +469,60 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-stj-usucapiao-adjudicacao-trabalhista",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-11-29",
+      "titulo": "STJ: Justiça estadual pode julgar usucapião de imóvel mesmo após adjudicação em execução trabalhista",
+      "resumo": "A 2ª Turma do STJ (REsp 1.732.024) entendeu que ações sobre posse ou propriedade de imóvel ocupado pelo poder público cabem à Justiça estadual, ainda que o bem tenha sido adjudicado a terceiro em execução trabalhista, sem ofensa à coisa julgada trabalhista. No caso, o Estado do Rio Grande do Norte pediu usucapião de terreno ocupado desde a década de 1980, adjudicado a um sindicato; o TJ/RN havia extinguido o processo sem julgar o mérito. A ação volta à Justiça estadual, que deverá examinar eventual desapropriação indireta, e a Justiça do Trabalho informará crédito trabalhista para reserva de valor.",
+      "porQueImporta": "Quem tem imóvel ocupado há muitos anos e envolvido em execução trabalhista pode discutir a posse na Justiça estadual, o que importa para quem busca regularizar a propriedade por usucapião.",
+      "servicos": [
+        "Usucapião"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Imóvel adjudicado em ação trabalhista: onde discutir o usucapião? O que o STJ decidiu."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de turma, não vinculante; caso envolve ente público como autor. Só a matéria do Migalhas (29/11/2026) foi conferida (fonte secundária); acórdão não consultado.",
+      "fonte": {
+        "nome": "Migalhas (29/11/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469149/justica-estadual-pode-julgar-usucapiao-apos-adjudicacao-trabalhista"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tjsp-alvara-vendedor-falecido",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-11-30",
+      "titulo": "TJ/SP admite alvará para suprir assinatura de vendedor já falecido em escritura de imóvel quitado",
+      "resumo": "A 4ª Câmara de Direito Privado do TJ/SP anulou sentença que havia extinguido, sem analisar o mérito, pedido de alvará para suprir a assinatura de vendedores já falecidos em escritura de imóvel quitado. Para o colegiado, o alvará pode substituir a assinatura quando a venda está comprovada, não há disputa e todos os herdeiros concordam. Como o documento juntado se referia a outro imóvel, o pedido ainda depende da concordância de todos os sucessores; o processo voltou ao primeiro grau.",
+      "porQueImporta": "Quem comprou imóvel e quitou, mas não escriturou antes da morte do vendedor, pode ter no alvará judicial um caminho para regularizar a escritura, desde que haja prova da compra e anuência dos herdeiros.",
+      "servicos": [
+        "Expedição de Alvará"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Comprou o imóvel e o vendedor faleceu antes da escritura? Entenda quando o alvará pode resolver."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de câmara estadual, em processo sob segredo de justiça, sem número divulgado; depende de comprovação da venda e da concordância de todos os herdeiros. Só a matéria do Migalhas (30/11/2026) foi conferida (fonte secundária).",
+      "fonte": {
+        "nome": "Migalhas (30/11/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469467/tj-sp-admite-alvara-para-suprir-assinatura-de-vendedor-falecido"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "emp-stj-impenhorabilidade-40-sm-pj",
       "areas": [
