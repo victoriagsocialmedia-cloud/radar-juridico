@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T13:34:00-03:00",
+  "geradoEm": "2026-11-30T17:15:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -469,6 +469,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "tra-tst-racismo-responsabilidade-objetiva",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-11-30",
+      "titulo": "TST: demitir por justa causa o autor de injúria racial não afasta o dever da empresa de indenizar a vítima",
+      "resumo": "A 3ª Turma do TST, por unanimidade, condenou uma empresa a pagar R$ 50 mil por danos morais a uma trabalhadora negra vítima de injúria racial praticada por um colega. O TRT havia afastado a responsabilidade porque a empresa afastou o agressor, apurou o caso e o dispensou por justa causa. Para o relator, ministro Alberto Balazeiro, a responsabilidade do empregador por atos de seus empregados no trabalho é objetiva (arts. 932, III, e 933 do Código Civil): independe de culpa e de relação hierárquica entre agressor e vítima, bastando o dano e o nexo com a conduta.",
+      "porQueImporta": "Punir o agressor depois do fato não basta para afastar a indenização: a empresa responde pelo ambiente de trabalho, o que torna a prevenção (políticas, treinamento, canais de denúncia) a principal forma de reduzir o risco.",
+      "servicos": [
+        "Auditoria Trabalhista",
+        "Consultoria na Elaboração de Políticas Internas e Documentos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Demitir o agressor resolve? Por que a empresa ainda responde por casos de racismo entre colegas e o que fazer para prevenir."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma em caso concreto, sem efeito vinculante; o valor da indenização depende das circunstâncias de cada caso.",
+      "fonte": {
+        "nome": "Migalhas (30/11/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469524/empresa-responde-por-racismo-entre-colegas-mesmo-se-demitir-agressor"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-stj-usucapiao-adjudicacao-trabalhista",
       "areas": [
