@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-27T16:32:00-03:00",
+  "geradoEm": "2026-11-30T10:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -469,6 +469,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "emp-stj-impenhorabilidade-40-sm-pj",
+      "areas": [
+        "empresarial",
+        "tributario"
+      ],
+      "data": "2026-11-30",
+      "titulo": "STJ vai decidir se a impenhorabilidade de até 40 salários mínimos protege também contas de empresas",
+      "resumo": "A Corte Especial do STJ reconheceu a relevância da questão federal (Tema de relevância 1.484) sobre se a impenhorabilidade de valores de até 40 salários mínimos, prevista no art. 833, X, do CPC, alcança pessoas jurídicas. O caso é de uma empresa de serviços odontológicos que teve valores em conta penhorados em execução fiscal e alega que o dinheiro serve ao pagamento de funcionários e fornecedores. A relatora, ministra Maria Thereza de Assis Moura, apontou decisões divergentes no tribunal: algumas aplicam a regra sem ressalva às empresas; outras só afastam a penhora quando comprovado que os valores são indispensáveis à atividade ou à folha de pagamento. Ficam suspensos os processos sobre o tema com recurso especial ou agravo interposto e os que tramitam no STJ.",
+      "porQueImporta": "Bloqueios de conta de empresas em execuções, inclusive fiscais, podem ser afetados pela tese; até o julgamento, empresas com valores bloqueados devem reunir prova de que o dinheiro é necessário à operação e à folha.",
+      "servicos": [
+        "Contencioso Judicial",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Post estático"
+        ],
+        "ideia": "O saldo da conta da empresa pode ser bloqueado? O que o STJ vai decidir sobre a proteção de até 40 salários mínimos e como se preparar em uma execução."
+      },
+      "oportunidade": 2,
+      "atencao": "Não há decisão de mérito: o STJ apenas reconheceu a relevância e suspendeu processos; o julgamento ainda não tem data.",
+      "fonte": {
+        "nome": "Migalhas (30/11/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469466/stj-julgara-impenhorabilidade-de-40-salarios-abrange-pessoas-juridicas"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "agr-tjgo-impenhorabilidade-pequena-propriedade",
       "areas": [
