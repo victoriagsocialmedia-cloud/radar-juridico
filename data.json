@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T10:48:00-03:00",
+  "geradoEm": "2026-12-02T16:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -463,6 +463,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-stj-citacao-whatsapp-tema-1345",
+      "areas": [
+        "civil",
+        "empresarial"
+      ],
+      "data": "2026-12-02",
+      "titulo": "STJ começa a julgar se a citação por WhatsApp vale em ações cíveis (Tema 1.345); relator admite com requisitos",
+      "resumo": "A Corte Especial do STJ iniciou em 2/12 o julgamento do Tema 1.345 (REsps 2.160.946 e 2.161.438), que vai definir, em rito repetitivo, se a citação em ações cíveis pode ser feita por aplicativos de mensagens ou redes sociais. O relator, ministro Sebastião Reis Júnior, votou por admitir a prática quando a diligência for feita por oficial de justiça ou servidor credenciado e cumprir três requisitos cumulativos: confirmar que o número ou perfil pertence à pessoa citada, obter resposta escrita do destinatário no mesmo canal e obter foto ou documento que permita identificá-lo. A proposta veda o uso para incapazes ou pessoas que não saibam ler e escrever e, para pessoas jurídicas obrigadas ao Domicílio Judicial Eletrônico, só admite a via se não houver cadastro ativo. O julgamento foi suspenso por pedido de vista do ministro Raul Araújo.",
+      "porQueImporta": "A tese, quando fixada, valerá para todo o país e pode acelerar ações de cobrança e monitórias travadas por réus que não são localizados no endereço físico, mas também abre espaço para discutir nulidades se o protocolo não for seguido.",
+      "servicos": [
+        "Ações de Cobrança",
+        "Contencioso Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Ser citado pelo WhatsApp vale? O que o STJ está decidindo, os três cuidados propostos pelo relator e por que ainda não há regra definitiva."
+      },
+      "oportunidade": 2,
+      "atencao": "Julgamento não concluído: há apenas o voto do relator, e o pedido de vista pode alterar a tese. Até a decisão final, os processos sobre o tema seguem tramitando normalmente.",
+      "fonte": {
+        "nome": "Migalhas (02/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469753/stj-julga-validade-da-citacao-por-whatsapp-em-acoes-civeis"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tra-tst-racismo-responsabilidade-objetiva",
       "areas": [
@@ -3618,7 +3647,7 @@
         "ideia": "Saiu a portaria da escala 5x2: o que muda no domingo do comércio, no salário de horistas e comissionistas e na 12x36."
       },
       "oportunidade": 3,
-      "atencao": "Conteúdo conferido na matéria do Migalhas, que remete ao texto da portaria; ainda há regras específicas por categoria e as ADIs 8.041 e 8.042 pendentes no STF. Em 24/11 a CNI ajuizou nova ADI no STF contra o Decreto 13.173/2026 e a Portaria MTE 2.041/2026, pedindo suspensão liminar e a declaração de inconstitucionalidade, sob o argumento de que o Executivo extrapolou o poder regulamentar; a ação ainda não tem número nem relator (Migalhas, 25/11/2026).",
+      "atencao": "Conteúdo conferido na matéria do Migalhas, que remete ao texto da portaria; ainda há regras específicas por categoria e as ADIs 8.041 e 8.042 pendentes no STF. Em 24/11 a CNI ajuizou nova ADI no STF contra o Decreto 13.173/2026 e a Portaria MTE 2.041/2026, pedindo suspensão liminar e a declaração de inconstitucionalidade, sob o argumento de que o Executivo extrapolou o poder regulamentar; a ação ainda não tem número nem relator (Migalhas, 25/11/2026). Em 2/12, o ministro Flávio Dino deu cinco dias para Câmara, Senado, Presidência e Ministério do Trabalho prestarem informações nas ADIs 8.051 (CNI) e 8.052 (CACB), que serão julgadas em conjunto com as ADIs 8.041 e 8.042 no plenário; o despacho não suspendeu a emenda, e as cautelares de 12/11 seguem válidas (Migalhas, 02/12/2026).",
       "fonte": {
         "nome": "Migalhas (24/11/2026)",
         "url": "https://www.migalhas.com.br/quentes/469133/governo-publica-regras-complementares-para-aplicacao-da-escala-5x2"
