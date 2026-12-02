@@ -1,13 +1,7 @@
 {
-  "geradoEm": "2026-11-30T17:15:00-03:00",
+  "geradoEm": "2026-12-02T10:46:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
-    {
-      "data": "2026-11-30",
-      "rotulo": "Último dia para aderir à transação de dívidas de pequeno valor com autarquias federais, inclusive multas do Ibama (Edital PGF 1/2025)",
-      "area": "agrario",
-      "itemId": "agr-agu-transacao-autarquias-pequeno-valor"
-    },
     {
       "data": "2026-12-10",
       "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp",
