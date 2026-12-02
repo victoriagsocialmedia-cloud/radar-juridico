@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T16:33:00-03:00",
+  "geradoEm": "2026-12-02T16:34:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -4158,6 +4158,114 @@
       "fonte": {
         "nome": "ConJur",
         "url": "https://conjur.com.br/2026-nov-26/confederacoes-recorrem-ao-stf-para-adiar-cobranca-de-tributos-previstos-na-tributaria/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-stj-milhas-aereas-heranca",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-01",
+      "titulo": "STJ: milhas aéreas podem ser transmitidas aos herdeiros",
+      "resumo": "A 3ª Turma do STJ negou recurso da Gol e manteve decisão do TJ/RS que considerou abusivas as cláusulas do programa de fidelidade que cancelavam os pontos com a morte do participante. O colegiado entendeu que as milhas têm natureza patrimonial e valor econômico, decorrentes de relação de consumo, e por isso podem ser transmitidas aos herdeiros. A decisão foi unânime, relatada pelo ministro Ricardo Villas Bôas Cueva (REsp 2.106.293).",
+      "porQueImporta": "Milhas e pontos podem compor o patrimônio a ser relacionado no inventário. Quem perdeu um familiar deve verificar programas de fidelidade e cobrar a transferência dos pontos.",
+      "servicos": [
+        "Inventário"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Milhas do familiar que faleceu: o STJ diz que os herdeiros têm direito, e como incluí-las no inventário."
+      },
+      "oportunidade": 3,
+      "atencao": "Fonte secundária (Migalhas); acórdão não conferido no STJ. Decisão de Turma, sem efeito vinculante; o REsp 2.245.539, sobre o mesmo tema, foi retirado de pauta por possível submissão à relevância da questão federal. Em 2022 a mesma Turma havia validado cláusula proibindo transferência de pontos em outro programa.",
+      "fonte": {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/469706/stj-reconhece-que-milhas-aereas-podem-ser-transmitidas-a-herdeiros"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stj-iss-insumos-construcao-civil",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-01",
+      "titulo": "STJ mantém: insumos da construção civil não são dedutíveis da base de cálculo do ISS",
+      "resumo": "A 2ª Turma do STJ negou agravo interno de construtora e manteve a impossibilidade de excluir da base do ISS os insumos da concretagem (areia, brita, cimento, aditivo e água) em obras de João Pessoa (AgInt no REsp 2.170.195/PB). Segundo a matéria, a Corte tem admitido a dedução só quando o insumo é produzido pelo prestador fora da obra e vendido por ele com incidência de ICMS. A execução fiscal supera R$ 2 milhões.",
+      "porQueImporta": "Construtoras e prestadores que deduzem materiais da base do ISS correm risco de autuação. Convém revisar a apuração e avaliar defesa nos autos de infração.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "ISS na obra: o que o STJ aceita deduzir da base de cálculo e o risco de deduzir materiais."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma em caso concreto, sem indicação de efeito vinculante. Fonte secundária (ConJur); acórdão não conferido no STJ.",
+      "fonte": {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-01/insumos-da-construcao-civil-nao-sao-dedutiveis-da-base-de-calculo-do-iss/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "emp-stj-rj-venda-bens-clausula-generica",
+      "areas": [
+        "empresarial"
+      ],
+      "data": "2026-12-01",
+      "titulo": "STJ: plano de recuperação não pode autorizar de forma genérica a venda de bens do ativo não circulante",
+      "resumo": "A 3ª Turma do STJ, por unanimidade, considerou inválida a cláusula que autoriza genericamente a alienação de bens do ativo não circulante da recuperanda. A venda exige especificação no plano ou autorização judicial com participação dos credores, conforme o art. 66 da Lei 11.101/2005. O colegiado reafirmou que a supressão de garantias só vale para credores que aprovaram o plano sem ressalvas (REsp 2.136.121).",
+      "porQueImporta": "Empresas em recuperação e credores devem observar a redação do plano. Cláusulas genéricas podem ser contestadas, protegendo garantias de quem não aprovou o plano.",
+      "servicos": [
+        "Contencioso Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Plano de recuperação judicial com venda de bens: o que o STJ exige e como credores podem agir."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma. Fonte secundária (Migalhas); acórdão não conferido no STJ.",
+      "fonte": {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/469613/stj-invalida-autorizacao-generica-para-venda-de-bens-em-recuperacao"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-jfsp-pad-reabertura-anulada",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-01",
+      "titulo": "Justiça Federal anula reabertura de PAD contra servidor do INSS e reconhece prescrição",
+      "resumo": "A 17ª Vara Cível Federal de São Paulo anulou a reabertura de um processo administrativo disciplinar contra ex-servidor do INSS e determinou o arquivamento. A comissão original, em 2021, não indiciou o servidor; os pareceres da reabertura não apontaram falhas nem fatos novos, o que violaria segurança jurídica e a vedação ao bis in idem. A juíza reconheceu ainda a prescrição da pretensão punitiva (proc. 5020123-34.2026.4.03.6100).",
+      "porQueImporta": "Servidores com PAD arquivado ou reaberto sem fato novo podem questionar a reabertura e verificar prazos prescricionais.",
+      "servicos": [
+        "Defesa em Processo Administrativo Disciplinar (PAD) e Ação Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "PAD reaberto sem fato novo: quando o servidor pode contestar e como a prescrição entra na defesa."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de primeiro grau, sujeita a recurso, sem efeito vinculante. Fonte secundária (Migalhas); sentença não conferida.",
+      "fonte": {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/469449/justica-anula-reabertura-de-pad-contra-servidor-do-inss"
       },
       "confianca": "secundaria"
     }
