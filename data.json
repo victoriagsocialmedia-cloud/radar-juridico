@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T07:37:00-03:00",
+  "geradoEm": "2026-12-03T12:15:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -469,6 +469,61 @@
     }
   ],
   "itens": [
+    {
+      "id": "tra-tst-sdi1-apanha-frangos-terceirizacao",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-03",
+      "titulo": "TST: captura de frangos para o abate é terceirização, e a indústria responde pelas verbas do trabalhador",
+      "resumo": "Por maioria, a SDI-1 do TST decidiu em 3/12 que a apanha de frangos vivos nos aviários, feita por empresa contratada, integra o processo produtivo da indústria alimentícia e configura terceirização de serviços, não mero contrato de transporte. Com isso, manteve a responsabilidade subsidiária da Seara pelas verbas devidas a um trabalhador da prestadora, caso esta não pague. A divergência defendia aplicar o Tema 59 dos repetitivos do TST, que trata o transporte de mercadorias como relação comercial sem responsabilidade subsidiária.",
+      "porQueImporta": "Agroindústrias e empresas que contratam serviços ligados à própria produção, mesmo que pareçam logística, podem responder pelas dívidas trabalhistas das contratadas; vale revisar contratos e fiscalizar o cumprimento das obrigações da prestadora.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Transporte ou terceirização? O que o TST decidiu sobre a apanha de frangos e por que isso pesa nos contratos com prestadoras."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão por maioria, em caso concreto; há precedentes de turmas do TST em sentido contrário aplicando o Tema 59. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469786/tst-ve-apanha-de-aves-como-etapa-da-producao-de-industria-alimenticia"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-stj-intimacao-pessoal-devedor-defensoria",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-03",
+      "titulo": "STJ: devedor assistido pela Defensoria deve ser intimado pessoalmente, por carta, para pagar no cumprimento de sentença",
+      "resumo": "A 3ª Turma do STJ decidiu, por unanimidade, que intimar só o defensor público não basta para abrir o prazo de pagamento voluntário no cumprimento de sentença; o devedor assistido pela Defensoria deve ser intimado pessoalmente, por carta com aviso de recebimento (art. 513, § 2º, II, do CPC). O caso era uma cobrança movida por condomínio; foram anulados a intimação e os atos de execução que dependiam dela (REsp 2.302.033, relatora ministra Nancy Andrighi).",
+      "porQueImporta": "Credores, como condomínios, precisam pedir a intimação pessoal do devedor assistido pela Defensoria para não ver a execução anulada e o processo voltar etapas.",
+      "servicos": [
+        "Ações de Cobrança"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "Cobrança na Justiça: por que a forma de intimar o devedor pode anular a execução, segundo o STJ."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão de Turma, sem efeito vinculante. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469793/stj-anula-intimacao-exclusiva-a-defensoria-e-manda-intimar-devedor"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "pen-operacoes-creditos-terceiros-dez2026",
       "areas": [
