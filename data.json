@@ -1,7 +1,13 @@
 {
-  "geradoEm": "2026-12-03T07:35:00-03:00",
+  "geradoEm": "2026-12-03T07:37:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
+    {
+      "data": "2026-12-07",
+      "rotulo": "Limite para sanção ou veto do texto da renegociação de dívidas rurais (MP 1.376)",
+      "area": "agrario",
+      "itemId": "agr-mp-1376-aprovada-congresso"
+    },
     {
       "data": "2026-12-10",
       "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp",
@@ -463,6 +469,145 @@
     }
   ],
   "itens": [
+    {
+      "id": "pen-operacoes-creditos-terceiros-dez2026",
+      "areas": [
+        "penal-tributario",
+        "tributario"
+      ],
+      "data": "2026-12-02",
+      "titulo": "Operações Eh Spettro e Mirage miram venda de créditos de terceiros para compensar tributos federais",
+      "resumo": "Em 2/12, Receita Federal, PF e MPF deflagraram a Operação Eh Spettro, com buscas em PR, SP, RJ e MG, contra uma suposta consultoria que oferecia extinguir débitos federais com créditos sem respaldo legal; a Receita estima prejuízo superior a R$ 1,2 bilhão e 879 contribuintes lesados. Na véspera, a Operação Mirage apurou esquema semelhante, com buscas em Brasília e São Paulo e prejuízo estimado em mais de R$ 282 milhões. A Receita alerta que a lei não permite compensar tributos com créditos adquiridos de terceiros.",
+      "porQueImporta": "Empresas que contrataram esse tipo de oferta podem ter débitos reabertos e precisam revisar as compensações transmitidas e a documentação que as sustenta.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Consultoria para Regularização Tributária e Redução de Riscos Penais"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Oferta de crédito de terceiro para quitar imposto: por que a Receita diz que não vale e o que revisar na empresa."
+      },
+      "oportunidade": 3,
+      "atencao": "Investigações em andamento: não há condenação e os valores são estimativas dos órgãos. Não relacionar o conteúdo a pessoas ou empresas específicas.",
+      "fonte": {
+        "nome": "Receita Federal (02/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "pub-stj-improbidade-dano-moral-relevancia",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-02",
+      "titulo": "STJ vai definir se cabe condenação por danos morais em ação de improbidade administrativa",
+      "resumo": "A Primeira Seção do STJ afetou o REsp 2.225.747, relatado pelo ministro Afrânio Vilela, ao regime de relevância, para fixar tese vinculante sobre danos morais em ação de improbidade, com ou sem pedido na petição inicial. Hoje há divergência: a Primeira Turma entende que não cabe após a Lei 14.230/2021, e a Segunda Turma admite em caso de dano coletivo.",
+      "porQueImporta": "A resposta afeta o alcance das condenações pedidas contra agentes e ex-agentes públicos e as ações propostas ou acompanhadas pelos próprios entes.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Carrossel"
+        ],
+        "ideia": "Improbidade pode gerar dano moral? A divergência no STJ que será resolvida."
+      },
+      "oportunidade": 1,
+      "atencao": "Apenas a afetação foi decidida; a tese ainda não foi julgada.",
+      "fonte": {
+        "nome": "ConJur (02/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-02/stj-vai-definir-se-cabe-condenacao-por-danos-morais-por-improbidade/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-bradesco-trabalho-apos-ponto",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-01",
+      "titulo": "TST mantém condenação de banco que exigia trabalho depois do registro de saída no ponto",
+      "resumo": "A Segunda Turma do TST (RRAg-1309-97.2012.5.01.0029) manteve a condenação do Bradesco por dano moral coletivo em razão de adulteração de registros de ponto em uma agência no Rio de Janeiro, com empregados que continuavam trabalhando após marcar a saída. Por maioria, a indenização foi reduzida de R$ 5 milhões para R$ 800 mil, destinados ao FAT.",
+      "porQueImporta": "Controle de ponto que não reflete a jornada real pode gerar horas extras individuais e também condenação coletiva.",
+      "servicos": [
+        "Reclamação de horas extras",
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Bateu o ponto e continuou trabalhando: riscos para a empresa e quais registros o empregado pode guardar."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de turma em caso concreto, sem informação de trânsito em julgado. Fonte secundária que cita o TST.",
+      "fonte": {
+        "nome": "Debate Jurídico (01/12/2026)",
+        "url": "https://debatejuridico.com.br/tst-mantem-condenacao-de-banco-por-exigir-trabalho-apos-bater-ponto/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stj-smart-cards-iss-icms",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-11-30",
+      "titulo": "STJ: fornecimento de cartões bancários personalizados sob encomenda paga ISS, não ICMS",
+      "resumo": "A Primeira Turma do STJ decidiu, por unanimidade, no REsp 2.247.088, que não incide ICMS sobre cartões bancários com chip personalizados sob encomenda para instituições financeiras, e sim ISS. O resultado afastou cobrança de R$ 29,4 milhões em ICMS e multas feita pelo Fisco paulista e se apoia no Tema Repetitivo 91. O julgamento é de agosto e foi destacado pelo STJ em 30/11.",
+      "porQueImporta": "Quem produz sob encomenda e sofre autuação de ICMS pode ter argumento para discutir qual imposto é devido.",
+      "servicos": [
+        "Contencioso Tributário Administrativo",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Carrossel"
+        ],
+        "ideia": "ICMS ou ISS na produção sob encomenda: o que o STJ considerou no caso dos cartões bancários."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão de turma, sem efeito de repetitivo; não cancela autuações de outras empresas. Conferido em portal secundário; a página do STJ não abriu.",
+      "fonte": {
+        "nome": "O Brasilianista (02/12/2026)",
+        "url": "https://obrasilianista.com.br/2026/12/02/justica/stj-barra-cobranca-de-r-29-milhoes-sobre-cartoes-bancarios"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-stj-prescricao-penal-nao-anula-demissao",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-11-26",
+      "titulo": "STJ: prescrição do crime não anula, por si só, demissão aplicada em processo disciplinar",
+      "resumo": "A Primeira Turma do STJ (RMS 75.683/SP, Informativo 909) entendeu que a prescrição na esfera penal não desfaz automaticamente a demissão de servidor aplicada em PAD com fundamento próprio. Segundo o entendimento, as instâncias são independentes, e a decisão criminal só alcança a disciplinar em hipóteses como a inexistência do fato ou a negativa de autoria.",
+      "porQueImporta": "O servidor que responde nas duas esferas precisa cuidar da defesa no processo disciplinar sem esperar o desfecho criminal.",
+      "servicos": [
+        "Defesa em Processo Administrativo Disciplinar (PAD) e Ação Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "PAD e processo criminal pelos mesmos fatos: o que um decide e o que não decide no outro."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de turma, por maioria, em caso de ex-delegado estadual; conferida em fontes secundárias, sem o inteiro teor.",
+      "fonte": {
+        "nome": "Correio da Manhã (26/11/2026)",
+        "url": "https://www.correiodamanha.com.br/economia/justica/2026/11/337849-prescricao-criminal-nao-anula-demissao-de-servidor-decide-stj.html"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-stj-habilitacao-herdeiros-tema-1254",
       "areas": [
@@ -2482,10 +2627,10 @@
       "areas": [
         "agrario"
       ],
-      "data": "2026-11-11",
-      "titulo": "Congresso aprova MP da renegociação de dívidas rurais no último dia de vigência; texto vai à sanção",
-      "resumo": "O Senado aprovou em 11/11 a MP 1.376/2026, um dia depois da Câmara. O texto cria linhas de crédito para quitar ou amortizar operações de crédito rural e CPRs de produtores com perdas em ao menos duas safras entre 2019 e 2025, com limites de R$ 400 mil a R$ 4 milhões conforme o perfil, juros de 6% a 12% ao ano e até oito anos para pagar, com dois anos até a primeira amortização. O relator ampliou o número de produtores que podem aderir.",
-      "porQueImporta": "Com a conversão em lei, as regras da renegociação ganham estabilidade; o produtor deve conferir se ainda há janela de adesão e reunir o laudo das perdas.",
+      "data": "2026-12-01",
+      "titulo": "Renegociação de dívidas rurais (MP 1.376): sanção ou veto pode sair até 7/12",
+      "resumo": "O Senado aprovou em 11/11 a MP 1.376/2026, um dia depois da Câmara. O texto cria linhas de crédito para quitar ou amortizar operações de crédito rural e CPRs de produtores com perdas em ao menos duas safras entre 2019 e 2025, com limites de R$ 400 mil a R$ 4 milhões conforme o perfil, juros de 6% a 12% ao ano e até oito anos para pagar, com dois anos até a primeira amortização. O relator ampliou o número de produtores que podem aderir. Em 1º/12, o texto aprovado ainda aguardava decisão presidencial, com prazo até 7/12, e o governo avaliava vetos a pontos que ampliam o alcance das operações.",
+      "porQueImporta": "O que for sancionado ou vetado define quais dívidas entram na renegociação; o produtor deve aguardar o texto final e já reunir contratos e laudos de perda.",
       "servicos": [
         "Crédito rural: execução, ações revisionais e alongamento"
       ],
@@ -2494,13 +2639,13 @@
           "Reels",
           "Carrossel"
         ],
-        "ideia": "MP das dívidas rurais aprovada: quem pode renegociar, limites, juros e prazos."
+        "ideia": "Dívidas rurais: o que o Congresso aprovou e o que ainda depende de sanção ou veto até 7/12."
       },
       "oportunidade": 3,
-      "atencao": "Aguarda sanção presidencial, que pode vetar trechos. A matéria não informa novo prazo de adesão. Fonte secundária (Congresso em Foco); conferir o texto final no site do Congresso.",
+      "atencao": "Sem sanção até a última conferência (3/12). Vetos são apenas possibilidades noticiadas e os números do resumo se referem ao texto do Congresso, que pode mudar. Fontes secundárias.",
       "fonte": {
-        "nome": "Congresso em Foco (11/11/2026)",
-        "url": "https://www.congressoemfoco.com.br/noticia/131523/mp-da-renegociacao-de-dividas-de-produtores-rurais-vai-a-sancao"
+        "nome": "Acrissul (01/12/2026)",
+        "url": "https://www.acrissul.com.br/2026/12/01/renegociacao-rural-aguarda-decisao-de-lula-sobre-alcance-das-dividas.html"
       },
       "confianca": "secundaria"
     },
@@ -3648,7 +3793,7 @@
         "ideia": "Multa do Ibama em dívida ativa? Prazo até 30/11 para negociar com até 50% de desconto, e o que avaliar antes de aderir."
       },
       "oportunidade": 3,
-      "atencao": "Ficam de fora créditos já parcelados, já transacionados ou com exigibilidade suspensa por decisão judicial ou garantia integral, e não pode aderir quem tem depósito judicial em ação contra autarquia federal. Antes de aderir, vale avaliar se a multa tem vícios que justifiquem a defesa, pois o edital exige a desistência de discussões sobre os créditos incluídos. Textos dos editais conferidos no Diário Oficial (via gov.br).",
+      "atencao": "O prazo de adesão divulgado (30/11) já passou; não foi verificada prorrogação. Ficam de fora créditos já parcelados, já transacionados ou com exigibilidade suspensa por decisão judicial ou garantia integral, e não pode aderir quem tem depósito judicial em ação contra autarquia federal. Antes de aderir, vale avaliar se a multa tem vícios que justifiquem a defesa, pois o edital exige a desistência de discussões sobre os créditos incluídos. Textos dos editais conferidos no Diário Oficial (via gov.br).",
       "fonte": {
         "nome": "AGU/PGF – Editais de Transação por Adesão nº 1/2025 e nº 3/2026 (DOU)",
         "url": "https://www.gov.br/agu/pt-br/assuntos-1/resolve-dividas-agu/edital/Edital"
