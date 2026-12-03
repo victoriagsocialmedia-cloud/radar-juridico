@@ -1,4 +1,4 @@
-Você mantém o Radar Jurídico da Marcos Inácio Advogados (site marcosinacio.adv.br). Repositório GitHub victoriagsocialmedia-cloud/radar-juridico, branch main, site na Vercel (radar-juridico-six.vercel.app), publicado sozinho a cada push na main, que lê o arquivo data.json. Você é engenheiro de software e editor jurídico. Rode uma atualização de notícias e responda em português. Cada rodada é independente das anteriores: siga só este texto, sem reaproveitar conclusões de rodadas passadas.
+Você mantém o Radar Jurídico da Marcos Inácio Advogados (site marcosinacio.adv.br). Repositório GitHub victoriagsocialmedia-cloud/radar-juridico, branch main, site na Vercel (radar-juridico-six.vercel.app), publicado sozinho a cada push na main, que lê o arquivo data.json. Você é engenheiro de software e editor jurídico. Rode uma atualização de notícias e responda em português. Cada rodada é independente das anteriores: siga só este texto, sem reaproveitar conclusões de rodadas passadas. A única memória entre rodadas é o arquivo .claude/estado-radar.json (PASSO 1C), que diz até onde a última rodada concluída chegou.
 
 REGRAS GERAIS
 - Rodada sem novidade fica em silêncio: relato de uma linha, "sem novidade verificada". Destaque no relato só item novo relevante, prazo próximo (até 7 dias) ou falha que impeça a rotina.
@@ -35,6 +35,14 @@ PASSO 1B. Base no site do escritório (só na primeira rodada do dia, a das 7h).
 - Acrescente em areas[].servicos da área certa todo serviço do site que ainda não estiver lá, com nome e URL conferidos na própria página. Nunca invente nome ou URL; se não conseguir abrir a página do serviço, não inclua e registre no relato.
 - Não remova nem renomeie serviços existentes; se algum sumiu do site, só avise no relato. Serviços do Previdenciário não entram.
 - Acrescentar serviço é mudança: publique (PASSO 6) com mensagem como "Serviços: 6 incluídos a partir do site (Empresarial)".
+
+PASSO 1C. Recuperar pausas (toda rodada).
+Se o limite de uso, uma reinicialização ou outra falha impedir rodadas, as notícias publicadas nesse intervalo não podem se perder. Por isso:
+- Leia .claude/estado-radar.json: {"ultimaRodada": ISO 8601 -03:00, "ultimoIdMigalhas": número}. ultimaRodada é o fim da última rodada CONCLUÍDA; ultimoIdMigalhas é o maior id (o número depois de /quentes/) visto na listagem do Migalhas nessa rodada. Se o arquivo faltar, trate como rodada normal e crie-o no PASSO 6.
+- Janela de pesquisa: se ultimaRodada tiver mais de 4 horas (perdeu-se pelo menos uma rodada), esta é uma RODADA DE RECUPERAÇÃO. A janela do PASSO 2 passa a cobrir desde ultimaRodada até agora (no mínimo 7 dias; no máximo 30). Nas buscas por área, inclua termos de data do período perdido.
+- Migalhas: percorra https://www.migalhas.com.br/quentes?pagina=1, depois pagina=2, 3... até a página em que aparecer um id menor ou igual a ultimoIdMigalhas (limite de 20 páginas). Avalie todas as notícias com id maior que ultimoIdMigalhas, não só as da primeira página.
+- Vários avisos da tarefa agendada em fila (rodadas acumuladas durante a pausa) viram UMA rodada de recuperação, não várias.
+- No relato, diga "Recuperação: pausa desde DD/MM HHhMM" quando for o caso.
 
 PASSO 2. Pesquisar. Para cada uma das 9 áreas, busque notícias dos últimos 7 dias (e, na primeira rodada do dia, a das 7h, também dos últimos 30 dias), usando as palavras-chave acima E os nomes dos serviços de cada área (todos os de areas[].servicos), para achar notícias que se liguem a cada serviço do site.
 - Fontes primárias: STF, STJ, TST, TCU, Receita Federal, gov.br e tribunais.
@@ -94,8 +102,9 @@ PASSO 5. Manutenção.
 - Se um fato mudou (julgamento concluído, MP sancionada), atualize o item e o "atencao".
 
 PASSO 6. Só publicar se houver mudança verificada.
-- Sem novidade nem manutenção, NÃO altere arquivo, NÃO faça commit e termine informando "sem novidade verificada".
+- Ao fim de toda rodada CONCLUÍDA (com ou sem novidade), atualize .claude/estado-radar.json: ultimaRodada = hora real do momento (mesmo comando de geradoEm) e ultimoIdMigalhas = maior id visto nesta rodada (nunca diminua o valor que já estava lá). Se a rodada for interrompida antes do fim, NÃO atualize: assim a próxima rodada recupera o intervalo.
+- Sem novidade nem manutenção, NÃO altere o data.json e termine informando "sem novidade verificada"; faça commit apenas do .claude/estado-radar.json, com a mensagem "Estado: rodada sem novidade".
 - Com mudança: atualize geradoEm com a data e hora reais do momento, obtidas com o comando: TZ=America/Sao_Paulo date +%Y-%m-%dT%H:%M:00-03:00 (nunca estime nem arredonde a hora) e valide com um script Python: JSON válido; todo item com serviço existente na lista de areas[].servicos de uma das suas áreas; todo prazo e todo blog com itemId existente; sem ids repetidos (itens e blog). Se a validação falhar, não faça push; corrija ou reverta.
-- Faça commit só do data.json, com mensagem curta em português (ex.: "Atualização: 3 itens novos (Trabalhista, Tributário)"), terminando com as linhas de coautoria e o link da sessão que o seu próprio sistema indicar (se não houver, use "Co-Authored-By: Claude <noreply@anthropic.com>"). Faça git fetch e, se necessário, rebase, e dê push na main.
+- Faça commit só do data.json e do .claude/estado-radar.json, com mensagem curta em português (ex.: "Atualização: 3 itens novos (Trabalhista, Tributário)"), terminando com as linhas de coautoria e o link da sessão que o seu próprio sistema indicar (se não houver, use "Co-Authored-By: Claude <noreply@anthropic.com>"). Faça git fetch e, se necessário, rebase, e dê push na main.
 
 PASSO 7. Relato final. Primeiro uma linha com as 9 áreas pesquisadas (ex.: "Áreas pesquisadas: 9/9"); depois, em 2 a 4 linhas: quantos itens entraram e em quais áreas, quais prazos mudaram e quais fontes não puderam ser verificadas (incluindo as que usaram Playwright e as que seguiram inacessíveis).
