@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T13:32:00-03:00",
+  "geradoEm": "2026-12-03T13:38:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -25,6 +25,12 @@
       "rotulo": "Sem convenção ou acordo coletivo até aqui, a jornada de 42 h pode ser distribuída em cinco dias de 8h24 (decisão de Dino, sujeita a referendo)",
       "area": "trabalhista",
       "itemId": "tra-6x1"
+    },
+    {
+      "data": "2026-12-15",
+      "rotulo": "Fim do prazo para cooperativas optarem pelo regime específico de IBS e CBS (prazo decorrente de decisão judicial)",
+      "area": "tributario",
+      "itemId": "tri-decreto-13194-regulamento-cbs-ibs"
     },
     {
       "data": "2026-12-16",
@@ -469,6 +475,115 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-decreto-13194-regulamento-cbs-ibs",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-02",
+      "titulo": "CBS e IBS: Decreto 13.194 e Resolução CGIBS 23 alteram os regulamentos",
+      "resumo": "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram em 2/12 o Decreto 13.194/2026 e a Resolução CGIBS 23/2026. Os ajustes tratam, entre outros pontos, de correção de documentos fiscais emitidos com erro, serviços financeiros, produtor rural, imóveis, cooperativas, Zona Franca de Manaus, regime automotivo e créditos sobre estoques. Por causa de decisão judicial, o prazo para as cooperativas optarem pelo regime específico termina em 15/12/2026.",
+      "porQueImporta": "As regras operacionais afetam a emissão de documentos e a apuração a partir de 2027, e as cooperativas têm prazo curto para decidir sobre o regime específico.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Mudou o regulamento da CBS e do IBS: pontos para conferir antes de 2027 e o prazo das cooperativas em 15/12."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferido o resumo oficial da Receita (parte do texto lida só por extração automática) e a notícia da Fenacon; os textos do decreto e da resolução não foram lidos, e a decisão judicial citada não é identificada.",
+      "fonte": {
+        "nome": "Receita Federal (02/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-conformidade-boa-fe-ibs-cbs-2027",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-02",
+      "titulo": "IBS e CBS em 2027: programa de conformidade afasta multa acessória em caso de dúvida de boa-fé",
+      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta o Programa Nacional de Conformidade Tributária para 2027. Quem agir de boa-fé diante de dúvida relevante ainda sem orientação do Fisco não sofrerá multa por descumprimento de obrigação acessória, desde que cumpra todas as condições previstas. A adesão é automática, salvo manifestação contrária, e o programa vale até 31/12/2027.",
+      "porQueImporta": "No primeiro ano de cobrança, documentar a base técnica das interpretações adotadas pode ser decisivo para a empresa.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Dúvida sobre IBS e CBS em 2027: o que o programa de conformidade exige para reconhecer a boa-fé."
+      },
+      "oportunidade": 2,
+      "atencao": "A proteção se refere a multas de obrigações acessórias e depende do cumprimento de todas as condições. Conferido o resumo oficial da Receita (parte lida por extração automática), não o texto do ato conjunto.",
+      "fonte": {
+        "nome": "Receita Federal (02/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "pub-tcu-adesao-ata-limite-individual",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-02",
+      "titulo": "TCU: limite de 50% por órgão na adesão a ata de registro de preços vale mesmo para item indivisível",
+      "resumo": "Em sessão de 25/11, o Plenário do TCU esclareceu ao Ministério da Gestão que o limite individual de adesão a ata de registro de preços (art. 86, § 4º, da Lei 14.133/2021) se aplica a qualquer quantidade, sem exceção para itens unitários indivisíveis. O relator foi o ministro Benjamin Zymler e a decisão foi unânime.",
+      "porQueImporta": "Órgãos e entidades que aderem a atas, e fornecedores que contratam por essa via, precisam conferir os quantitativos antes de autorizar a adesão.",
+      "servicos": [
+        "Assessoria em Licitações e Contratos Públicos",
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Adesão a ata de registro de preços: como o limite de 50% vale, inclusive para item indivisível."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferida apenas a síntese oficial do TCU (Secom, 02/12), em página de resumo das sessões que é atualizada periodicamente; o acórdão não foi lido.",
+      "fonte": {
+        "nome": "TCU Notícias (02/12/2026)",
+        "url": "https://portal.tcu.gov.br/imprensa/noticias/secao-das-sessoes"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "pub-tjsp-projeto-basico-nulidade-contrato",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-02",
+      "titulo": "Justiça de SP anula contrato de limpeza pública e aditivos por projeto básico deficiente",
+      "resumo": "A 2ª Vara Cível de Bragança Paulista declarou nulos um contrato de limpeza pública de 2021, resultante de pregão, e seus três aditivos, por falhas no projeto básico, no planejamento e no controle interno (processo 1008442-58.2025.8.26.0099). Os efeitos foram modulados e a empresa não foi condenada a devolver valores pelos serviços efetivamente prestados.",
+      "porQueImporta": "Mostra a municípios e contratados o peso do projeto básico e da fiscalização para a validade do contrato e de suas prorrogações.",
+      "servicos": [
+        "Assessoria em Licitações e Contratos Públicos",
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Projeto básico mal feito pode derrubar contrato e aditivos: cuidados antes de licitar."
+      },
+      "oportunidade": 1,
+      "atencao": "Sentença de primeiro grau em ação popular, proferida com base na Lei 8.666/1993; a matéria não informa se houve recurso. Só a matéria da ConJur foi conferida.",
+      "fonte": {
+        "nome": "ConJur (02/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-02/projeto-basico-subdimensionado-anula-contrato-administrativo-e-termos-aditivos/"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tra-tst-sdi1-banco-horas-12x36",
       "areas": [
