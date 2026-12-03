@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T12:15:00-03:00",
+  "geradoEm": "2026-12-03T13:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -469,6 +469,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "tra-tst-sdi1-banco-horas-12x36",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-03",
+      "titulo": "TST invalida combinar banco de horas com escala 12x36 e manda pagar horas extras",
+      "resumo": "Por 7 votos a 6, a SDI-1 do TST decidiu em 3/12 que é inválida a norma coletiva que aplica ao mesmo tempo a escala 12x36 e o banco de horas. O colegiado restabeleceu a condenação de uma fundação ao pagamento das horas excedentes à 8ª diária e à 44ª semanal. Prevaleceu o voto do relator, ministro Alberto Balazeiro, para quem prorrogar uma jornada de 12 horas pelo banco de horas compromete o descanso mínimo de 11 horas entre jornadas; a divergência via no banco de horas uma forma de compensar prorrogações pontuais.",
+      "porQueImporta": "Hospitais, vigilância e outros setores que usam a 12x36 com banco de horas previsto em acordo coletivo podem ter passivo de horas extras; vale revisar a prática e as normas coletivas.",
+      "servicos": [
+        "Reclamação de horas extras",
+        "Auditoria Trabalhista",
+        "Negociação Sindical"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "12x36 com banco de horas pode? O que o TST decidiu e o que muda para empresas e trabalhadores."
+      },
+      "oportunidade": 3,
+      "atencao": "Placar apertado (7 a 6) e decisão em caso concreto, sem tese vinculante; ainda cabe recurso. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469797/tst-invalida-uso-simultaneo-de-banco-de-horas-e-escala-12x36"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tra-tst-sdi1-apanha-frangos-terceirizacao",
       "areas": [
