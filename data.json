@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T07:35:00-03:00",
+  "geradoEm": "2026-12-04T10:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -475,6 +475,64 @@
     }
   ],
   "itens": [
+    {
+      "id": "agr-stf-funrural-antes-2018-inconstitucional",
+      "areas": [
+        "agrario",
+        "tributario"
+      ],
+      "data": "2026-10-15",
+      "titulo": "STF: contribuição ao Funrural do produtor rural pessoa física é inconstitucional antes de 2018",
+      "resumo": "Ao concluir a ADI 4395 em 15/10, o STF declarou inconstitucional a contribuição ao Funrural do empregador rural pessoa física, calculada sobre a receita da comercialização da produção, no período anterior a 1º de janeiro de 2018, e também a regra que obrigava as empresas compradoras a recolher a contribuição em nome do produtor (sub-rogação). Prevaleceu o voto médio do ministro Dias Toffoli, que redigirá o acórdão. A partir da Lei 13.606/2018, a contribuição e a sub-rogação foram consideradas constitucionais.",
+      "porQueImporta": "Produtores rurais pessoa física e empresas compradoras podem avaliar a restituição ou a compensação do Funrural pago antes de 2018 e rever cobranças e parcelamentos desse período.",
+      "servicos": [
+        "Restituição de tributos pagos indevidamente",
+        "Recuperação de Crédito",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Funrural antes de 2018: o que o STF decidiu e o que o produtor rural precisa olhar antes de pedir a restituição."
+      },
+      "oportunidade": 3,
+      "atencao": "A modulação dos efeitos ainda não foi decidida: em 22/10 o STF adiou o debate (Jurinews), e o resultado pode limitar quem tem direito à restituição. Data e conteúdo do julgamento conferidos na notícia oficial do STF.",
+      "fonte": {
+        "nome": "STF (15/10/2026)",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-considera-inconstitucional-cobranca-do-funrural-a-empresas-que-compram-producao-rural/"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "civ-tjsp-biometria-emprestimo-consignado",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-04",
+      "titulo": "TJ/SP valida consignado digital comprovado por biometria facial, geolocalização e movimentação do dinheiro",
+      "resumo": "A 13ª Câmara de Direito Privado do TJ/SP manteve, por unanimidade, a validade de um empréstimo consignado contratado pelo celular e contestado pelo consumidor. O banco provou a contratação com biometria facial com prova de vida, geolocalização no endereço do próprio autor, acesso por senha e o fato de o valor ter caído na conta dele e sido transferido por Pix no mesmo dia. O tribunal afastou a multa por litigância de má-fé, por falta de prova de dolo.",
+      "porQueImporta": "Mostra o que os tribunais exigem do banco para provar um contrato digital e ajuda a avaliar, antes de entrar com a ação, se há indícios reais de fraude no consignado.",
+      "servicos": [
+        "Indenização por Empréstimo Fraudado",
+        "Indenização por Descontos Indevidos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Desconto de consignado que você não reconhece: que provas o banco precisa apresentar e quando vale questionar."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão desfavorável ao consumidor, em caso concreto; outros tribunais já anularam contratos com selfie sem autenticação certificada. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (04/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469863/biometria-e-geolocalizacao-comprovam-contratacao-de-emprestimo"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjgo-negativacao-judicial-baixa",
       "areas": [
