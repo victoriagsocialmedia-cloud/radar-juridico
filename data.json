@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T13:38:00-03:00",
+  "geradoEm": "2026-12-04T07:35:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -475,6 +475,63 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-stj-tema-1415-transmissoras-lucro-presumido",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-03",
+      "titulo": "STJ (Tema 1.415): obras de transmissoras de energia seguem o percentual de presunção da transmissão no IRPJ e na CSLL",
+      "resumo": "A 1ª Seção do STJ concluiu em 3/12 o julgamento do Tema 1.415, em recurso repetitivo, e fixou que, no lucro presumido, as receitas de obras de construção, reforma, ampliação ou melhoramento de infraestrutura ligadas a concessões de transmissão de energia seguem os coeficientes da própria atividade de transmissão, por serem acessórias a ela. Ficou afastado o coeficiente de 32% defendido pela Fazenda Nacional. Prevaleceu a divergência do ministro Paulo Sérgio Domingues; ficaram vencidos a relatora, ministra Maria Thereza de Assis Moura, e os ministros Herman Benjamin e Francisco Falcão (REsps 2.238.885 e 2.238.889).",
+      "porQueImporta": "Tese vinculante favorável ao contribuinte: concessionárias de transmissão no lucro presumido podem rever a apuração e avaliar a recuperação do que pagaram a mais nos últimos cinco anos.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Recuperação de Crédito",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "STJ decide tributação das obras das transmissoras de energia: o que a tese do Tema 1.415 muda no lucro presumido."
+      },
+      "oportunidade": 2,
+      "atencao": "Tese fixada em repetitivo, mas por maioria (5 a 3); ainda cabem embargos e eventual recurso ao STF. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469854/stj-fixa-tributacao-menor-para-obras-de-concessionarias-de-energia"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-tjsp-multa-confiscatoria-protesto",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Justiça de SP limita multa de ICMS a 100% do tributo e cancela protesto de quase R$ 6 milhões",
+      "resumo": "A Vara da Fazenda Pública de Jacareí/SP reconheceu o caráter confiscatório de uma multa de ICMS aplicada a uma distribuidora de carnes, que superava o valor do próprio imposto, e limitou a penalidade a 100% do tributo devido e corrigido. Com base na vedação ao confisco (art. 150, IV, da Constituição), a juíza cancelou os efeitos do protesto da dívida, de quase R$ 6 milhões, e permitiu nova cobrança depois do recálculo. O auto de infração e a certidão de dívida ativa foram mantidos.",
+      "porQueImporta": "Empresas autuadas com multas acima do valor do tributo podem discutir a redução da penalidade e afastar protestos que ameaçam a operação.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Contencioso Tributário Administrativo"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "Multa maior que o imposto? O limite de 100% aplicado pela Justiça e quando vale discutir a autuação."
+      },
+      "oportunidade": 1,
+      "atencao": "Sentença de primeira instância, sujeita a recurso do Estado; não é precedente vinculante. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469804/juiza-cancela-protesto-de-quase-r-6-milhoes-por-multa-confiscatoria"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tri-decreto-13194-regulamento-cbs-ibs",
       "areas": [
