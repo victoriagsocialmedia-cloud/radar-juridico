@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T16:32:00-03:00",
+  "geradoEm": "2026-12-04T16:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -55,6 +55,12 @@
       "rotulo": "Fim do prazo de adesão aos Editais de Transação RFB nº 9 e nº 10",
       "area": "tributario",
       "itemId": "tri-transacao-rfb-editais"
+    },
+    {
+      "data": "2026-12-30",
+      "rotulo": "Fim dos 30 dias para municípios contestarem os coeficientes do FPM 2027 no TCU (contados da publicação em 30/11; conferir a contagem)",
+      "area": "publico",
+      "itemId": "pub-tcu-coeficientes-fpm-2027"
     },
     {
       "data": "2026-12-31",
@@ -488,7 +494,7 @@
       ],
       "data": "2026-11-30",
       "titulo": "TCU define coeficientes do FPM de 2027 e abre 30 dias para prefeituras contestarem os cálculos",
-      "resumo": "O TCU aprovou, em voto do ministro Benjamin Zymler, a divisão do FPM para 2027: 86,4% para os municípios do interior, 10% para as capitais e 3,6% para os municípios da Reserva (com pelo menos 142,6 mil habitantes). Os cálculos usam as estimativas populacionais do IBGE de 1º de julho de 2026 e a renda por pessoa de 2024. Há regra de transição para quem perderia participação por causa da atualização populacional, e prefeituras e interessados têm 30 dias para contestar os cálculos com justificativas e documentos.",
+      "resumo": "O TCU aprovou, em voto do ministro Benjamin Zymler, a divisão do FPM para 2027: 86,4% para os municípios do interior, 10% para as capitais e 3,6% para os municípios da Reserva (com pelo menos 142,6 mil habitantes). Os cálculos usam as estimativas populacionais do IBGE de 1º de julho de 2026 e a renda por pessoa de 2024. Há regra de transição para quem perderia participação por causa da atualização populacional, e prefeituras e interessados têm 30 dias para contestar os cálculos com justificativas e documentos. A Decisão Normativa TCU 223 saiu no Diário Oficial em 30/11.",
       "porQueImporta": "O coeficiente define quanto cada município recebe ao longo de 2027; prefeituras que discordem da população ou da faixa aplicada precisam contestar dentro do prazo.",
       "servicos": [
         "Ação de Revisão dos Repasses do FPM",
@@ -502,7 +508,7 @@
         "ideia": "FPM 2027: como o TCU divide o fundo e por que a prefeitura deve conferir o próprio coeficiente agora."
       },
       "oportunidade": 3,
-      "atencao": "A data de início dos 30 dias para contestação não consta da fonte conferida (conta-se da publicação da decisão normativa); confirmar no portal do TCU. Conteúdo conferido na Gazeta do Povo.",
+      "atencao": "Número da decisão e data de publicação conferidos no Atlas Público (https://atlaspublico.com.br/noticias/tcu-aprova-coeficientes-do-fpm-de-2027-e-abre-prazo-de-30-106116); a data final de 30/12 é contagem dos 30 dias e deve ser confirmada no TCU. Página oficial do TCU não conferida; demais dados conferidos na Gazeta do Povo.",
       "fonte": {
         "nome": "Gazeta do Povo (30/11/2026)",
         "url": "https://www.gazetadopovo.com.br/economia/tcu-86-4-fundo-participacao-municipios-interior/"
@@ -5194,6 +5200,115 @@
       "fonte": {
         "nome": "Migalhas",
         "url": "https://www.migalhas.com.br/quentes/469449/justica-anula-reabertura-de-pad-contra-servidor-do-inss"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "emp-tjgo-rj-confusao-patrimonial-produtores",
+      "areas": [
+        "empresarial"
+      ],
+      "data": "2026-12-04",
+      "titulo": "Confusão patrimonial leva juíza de Goiás a unir produtores rurais e empresa em um só plano de recuperação",
+      "resumo": "A 2ª Vara Cível de Rio Verde (GO) reconheceu confusão patrimonial entre um grupo de produtores rurais e a sociedade que movimenta os recursos da atividade e determinou a consolidação substancial, com apresentação de um plano único de recuperação judicial. A decisão também prorrogou por 180 dias o período de suspensão das cobranças e manteve a proteção de bens essenciais, exigindo que os equipamentos sejam individualizados.",
+      "porQueImporta": "Quem mistura patrimônio e caixa entre pessoas físicas e empresa pode ter a recuperação tratada em conjunto; vale organizar contratos, contas e a relação de bens essenciais antes do pedido.",
+      "servicos": [
+        "Contencioso Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Recuperação judicial de grupo familiar: o que é consolidação substancial e quando ela entra em discussão."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de primeiro grau, sujeita a recurso, no processo 6010052-30.2025.8.09.0137. Só a matéria do portal foi conferida; a íntegra da decisão não foi lida.",
+      "fonte": {
+        "nome": "ConJur (04/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-04/confusao-patrimonial-autoriza-unificacao-de-grupo-em-recuperacao-judicial/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "emp-tjsp-franquia-nao-concorrencia-liminar",
+      "areas": [
+        "empresarial"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Justiça de SP nega liminar para fechar clínica franqueada com base em cláusula de não concorrência",
+      "resumo": "Uma franqueadora de clínicas odontológicas pediu o encerramento imediato da unidade de uma ex-franqueada, com base em cláusula de não concorrência de dois anos em raio de 10 km. A 1ª Vara Empresarial e de Conflitos de Arbitragem de São Paulo negou a tutela de urgência porque as partes se acusam mutuamente de descumprimento e a probabilidade do direito ainda não está demonstrada.",
+      "porQueImporta": "Mostra que a cláusula escrita no contrato não garante, sozinha, uma ordem imediata: o histórico de cumprimento das obrigações pelas duas partes pesa na análise.",
+      "servicos": [
+        "Contencioso Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Franquia encerrada: o que documentar antes de discutir a cláusula de não concorrência."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão liminar e provisória, sem julgamento do mérito (processo 4163284-05.2026.8.26.0100). Só a matéria do portal foi conferida.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469817/juiz-nega-fechamento-de-clinica-odontologica-acusada-de-violar-clausula-de-nao-concorrencia"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-pgdas-receitas-anteriores-simples-2027",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Simples Nacional 2027: PGDAS-D passa a receber as receitas anteriores à opção",
+      "resumo": "Entrou em produção o módulo do PGDAS-D para empresas que passarão a recolher pelo Simples Nacional em 1º/1/2027 informarem receitas de períodos anteriores à adesão. Os dados servem para calcular a alíquota efetiva e vêm pré-preenchidos a partir da EFD-Contribuições e do eSocial, para confirmação ou correção. Segundo a Receita, a regra alcança quem não era optante em 2026, quem foi optante só em parte do ano e quem foi desenquadrado do Simei, e não alcança empresas abertas em 2026 e optantes desde a inscrição no CNPJ.",
+      "porQueImporta": "Se os valores pré-preenchidos não forem revistos no prazo, são considerados válidos e podem influenciar a alíquota aplicada à empresa.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Vai para o Simples em 2027? Confira as receitas pré-preenchidas no PGDAS-D."
+      },
+      "oportunidade": 2,
+      "atencao": "O prazo de revisão aparece com erro de digitação na notícia; confirmar a data no roteiro oficial do Portal do Simples Nacional antes de divulgar.",
+      "fonte": {
+        "nome": "Receita Federal (03/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "pub-tcu-habilitacao-endereco-creche",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-03",
+      "titulo": "TCU manda anular habilitação de construtora não localizada no endereço caso município siga com licitação de creche",
+      "resumo": "Em representação sobre a licitação de uma creche de cerca de R$ 6,6 milhões em Nova Brasilândia D'Oeste (RO), a 2ª Câmara do TCU reconheceu irregularidade na habilitação da empresa vencedora, que não foi encontrada no endereço informado, sem apontar fraude. Se a prefeitura prosseguir com o certame, deve anular a habilitação e os atos que dependem dela; a revogação da licitação exige fundamentação e manifestação prévia dos interessados.",
+      "porQueImporta": "Reforça a importância de diligenciar dados de habilitação antes de adjudicar e homologar, especialmente em obras com recursos federais.",
+      "servicos": [
+        "Assessoria em Licitações e Contratos Públicos",
+        "Defesa em Tribunais de Contas"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Habilitação em licitação: que conferências evitam a anulação de atos já homologados."
+      },
+      "oportunidade": 2,
+      "atencao": "Acórdão 5682/2026 (TC 025.111/2025-6), sujeito a recurso e conferido apenas em veículo secundário.",
+      "fonte": {
+        "nome": "Rondônia Dinâmica (03/12/2026)",
+        "url": "https://www.rondoniadinamica.com/noticias/2026/12/tcu-determina-exclusao-de-empresa-vencedora-de-licitacao-de-r-66-milhoes-para-construcao-de-creche-em-rondonia,260215.shtml"
       },
       "confianca": "secundaria"
     }
