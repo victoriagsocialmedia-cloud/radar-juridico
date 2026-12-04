@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T10:33:00-03:00",
+  "geradoEm": "2026-12-04T10:39:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -475,6 +475,87 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-tjpe-descredenciamento-hospitais",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-02",
+      "titulo": "Justiça do Recife manda operadora restabelecer cobertura de hospitais descredenciados sem aviso comprovado",
+      "resumo": "A 20ª Vara Cível do Recife (processo 0028624-17.2026.8.17.2001) determinou que a operadora restabeleça a cobertura em hospitais retirados da rede de um plano individual e familiar. Para o juiz, não houve prova de comunicação individual com 30 dias de antecedência e os hospitais substitutos não eram equivalentes. O pedido de dano moral foi negado.",
+      "porQueImporta": "Retirar hospital da rede exige aviso prévio e substituição equivalente; o beneficiário deve guardar comunicados e comparar os serviços oferecidos.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Seu plano descredenciou um hospital? O que conferir sobre aviso prévio e substituição."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de primeiro grau, não vinculante; dano moral rejeitado. Só o portal foi conferido.",
+      "fonte": {
+        "nome": "Migalhas (02/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469563/juiz-manda-operadora-restabelecer-hospitais-descredenciados-de-plano"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "agr-ibama-operacao-ceres-agrotoxicos",
+      "areas": [
+        "agrario"
+      ],
+      "data": "2026-12-01",
+      "titulo": "Ibama aplica cerca de R$ 3 milhões em multas por irregularidades com agrotóxicos em fazendas de RO e MT",
+      "resumo": "Na Operação Ceres I, realizada de 3 a 14 de outubro em Vilhena (RO) e Comodoro (MT), o Ibama fiscalizou armazenamento, uso e descarte de agrotóxicos em grandes propriedades rurais. Foram 24 autos de infração, 34 notificações e R$ 2.979.820 em multas. Entre os problemas estão embalagens queimadas e enterradas, falhas em pátio de descontaminação e estruturas de armazenamento fora das normas.",
+      "porQueImporta": "Armazenamento e devolução de embalagens são pontos de fiscalização; quem é autuado precisa observar o prazo de defesa e reunir documentos da propriedade.",
+      "servicos": [
+        "Defesa em multas ambientais"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Agrotóxicos na fazenda: o que revisar no armazenamento e no descarte antes de uma fiscalização."
+      },
+      "oportunidade": 2,
+      "atencao": "Autuações administrativas, sem informação de julgamento definitivo. A página do Ibama foi lida de forma parcial/resumida pela ferramenta de leitura.",
+      "fonte": {
+        "nome": "Ibama (01/12/2026)",
+        "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-do-ibama-resulta-em-cerca-de-r-3-milhoes-em-multas-por-irregularidades-com-agrotoxicos-em-rondonia-e-mato-grosso"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "civ-tjsp-falha-sistema-cirurgia-quadril",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-01",
+      "titulo": "Falha de sistema da operadora não justifica travar cirurgia indicada pelo médico, decide juiz de Atibaia",
+      "resumo": "A 2ª Vara Cível de Atibaia/SP (processo 4008533-22.2026.8.26.0048) mandou o plano custear uma artroplastia de quadril cuja autorização havia sido cancelada por um erro de sistema não corrigido pela operadora. A ordem de urgência fixou cinco dias para a cirurgia e os materiais, com multa diária de R$ 1 mil, limitada a R$ 50 mil.",
+      "porQueImporta": "Autorização travada por problema interno da operadora pode ser questionada; protocolos, pedido e relatório médico ajudam a demonstrar a urgência.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Stories"
+        ],
+        "ideia": "Autorização cancelada por erro no sistema do plano: quais documentos guardar."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de primeiro grau, não vinculante; a notícia não informa se houve recurso. A primeira liminar foi negada por falta de relatório médico. Só o portal foi conferido.",
+      "fonte": {
+        "nome": "ConJur (01/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-01/plano-deve-custear-cirurgia-indicada-por-medico-para-paciente/"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "agr-stf-funrural-antes-2018-inconstitucional",
       "areas": [
