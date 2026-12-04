@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T13:32:00-03:00",
+  "geradoEm": "2026-12-04T13:36:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -7,6 +7,12 @@
       "rotulo": "Limite para sanção ou veto do texto da renegociação de dívidas rurais (MP 1.376)",
       "area": "agrario",
       "itemId": "agr-mp-1376-aprovada-congresso"
+    },
+    {
+      "data": "2026-12-09",
+      "rotulo": "Fim da consulta pública da Receita sobre produtos da Zona Franca de Manaus que seguirão com IPI em 2027",
+      "area": "tributario",
+      "itemId": "tri-rfb-consulta-ipi-zfm-2027"
     },
     {
       "data": "2026-12-10",
@@ -475,6 +481,115 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-tjsp-viuva-dependente-plano-coletivo",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-04",
+      "titulo": "Justiça de SP mantém viúva no plano de saúde após a morte do titular, mediante pagamento integral",
+      "resumo": "Em liminar, a 3ª Vara Cível de Atibaia (SP) determinou a manutenção de uma viúva no plano de saúde coletivo em que era dependente do marido falecido. O juiz entendeu, em análise inicial, que a morte do titular não encerra automaticamente a cobertura dos dependentes já incluídos, desde que assumam o pagamento integral, com base nos arts. 30 e 31 da Lei 9.656/1998.",
+      "porQueImporta": "Dependentes que perdem o titular costumam receber aviso de cancelamento e podem não saber que há hipóteses de permanência no plano.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "O titular do plano de saúde faleceu: o que a lei prevê para os dependentes e quais documentos reunir."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão liminar de juiz de primeiro grau (processo 4010351-09.2026.8.26.0048), sujeita a revisão. Conteúdo conferido no ConJur.",
+      "fonte": {
+        "nome": "ConJur (04/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-04/viuva-pode-manter-plano-de-saude-mesmo-depois-da-morte-de-conjuge-titular/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-sexagem-aves-insalubridade",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-03",
+      "titulo": "TST: contato manual com aves, por si só, não gera adicional de insalubridade",
+      "resumo": "A 5ª Turma do TST afastou o adicional de insalubridade em grau médio a trabalhadores que faziam a sexagem manual de pintinhos. Segundo a decisão, unânime, a atividade não está no Anexo 14 da NR-15 e o laudo pericial não basta sem o enquadramento na relação oficial do Ministério do Trabalho (Súmula 448 do TST).",
+      "porQueImporta": "Frigoríficos, incubatórios e empresas do setor avícola podem revisar laudos e o enquadramento das funções antes de definir o pagamento do adicional.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Adicional de insalubridade: por que o laudo sozinho não basta e o que conferir na NR-15."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão desfavorável aos trabalhadores, de uma Turma, no processo RRAg 536-25.2016.5.12.0023. Conteúdo conferido no ConJur; o acórdão não foi lido.",
+      "fonte": {
+        "nome": "ConJur (03/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-03/contato-manual-com-aves-por-si-so-nao-da-direito-a-adicional-de-insalubridade/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-tcu-falhas-compras-medicamentos",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-02",
+      "titulo": "TCU aponta falhas em compras públicas de medicamentos por consórcios, estados e municípios",
+      "resumo": "Em acompanhamento preventivo com dados do Portal Nacional de Contratações Públicas, o TCU identificou estimativas de preço muito acima do mercado, uso indevido da tabela CMED como referência e indícios de sobrepreço em compras de medicamentos e materiais hospitalares. O tribunal registrou R$ 312,1 milhões em benefícios financeiros e atribuiu os problemas, entre outras causas, à falta de capacitação e ao desconhecimento de sua jurisprudência.",
+      "porQueImporta": "Gestores e consórcios que compram medicamentos devem revisar a pesquisa de preços antes de publicar o edital, sob risco de questionamento pelos órgãos de controle.",
+      "servicos": [
+        "Assessoria em Licitações e Contratos Públicos",
+        "Defesa em Tribunais de Contas"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Compra pública de medicamentos: cuidados na pesquisa de preços para reduzir o risco de apontamento."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferida a notícia oficial do TCU (processo 011.359/2026-9); a íntegra da decisão não foi lida.",
+      "fonte": {
+        "nome": "TCU Notícias (02/12/2026)",
+        "url": "https://portal.tcu.gov.br/imprensa/noticias/tcu-identifica-falhas-em-compras-publicas-de-medicamentos"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-rfb-consulta-ipi-zfm-2027",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-01",
+      "titulo": "Receita abre até 9/12 consulta pública sobre produtos que seguirão com IPI a partir de 2027 por causa da Zona Franca de Manaus",
+      "resumo": "A Receita Federal divulgou listas preliminares de produtos incentivados da Zona Franca de Manaus que continuarão com alíquota de IPI a partir de 1º/1/2027, quando o imposto passa a ter alíquota zero para os demais, e de novos ex-tarifários relacionados. As contribuições podem ser enviadas de 1º a 9 de dezembro.",
+      "porQueImporta": "Indústrias e importadores de produtos com similar fabricado na Zona Franca podem verificar se seus itens aparecem nas listas e enviar contribuições dentro do prazo.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "IPI em 2027: confira se o seu produto está na lista preliminar e o prazo para se manifestar."
+      },
+      "oportunidade": 3,
+      "atencao": "A consulta não tem efeito jurídico e as listas podem mudar. A página oficial foi lida em parte; os anexos com as listas não foram abertos.",
+      "fonte": {
+        "nome": "Receita Federal (01/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+      },
+      "confianca": "primaria"
+    },
     {
       "id": "agr-tjmg-cafeicultores-alongamento-expropriacao",
       "areas": [
