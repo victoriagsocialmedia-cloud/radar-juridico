@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T10:39:00-03:00",
+  "geradoEm": "2026-12-04T13:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -475,6 +475,33 @@
     }
   ],
   "itens": [
+    {
+      "id": "agr-tjmg-cafeicultores-alongamento-expropriacao",
+      "areas": [
+        "agrario"
+      ],
+      "data": "2026-12-04",
+      "titulo": "TJ/MG impede banco de negativar e tomar bens de cafeicultores enquanto discutem alongamento de R$ 7 milhões em dívidas",
+      "resumo": "Um desembargador da 21ª Câmara Cível do TJ/MG concedeu em parte tutela recursal para impedir o Banco do Brasil de negativar dois cafeicultores de Coqueiral/MG e de executar extrajudicialmente imóveis e máquinas dados em garantia de 21 operações de crédito rural, que somam mais de R$ 7 milhões. Os produtores pedem o alongamento da dívida, com laudos que apontam perdas de safra por estiagem e granizo entre 2024 e 2026. A decisão cita a Súmula 298 do STJ e a Resolução CMN 5.314/2026, que mudou as regras de prorrogação no Manual de Crédito Rural, e considerou o risco à continuidade da atividade.",
+      "porQueImporta": "Produtores com perdas de safra comprovadas podem buscar na Justiça proteção contra a execução das garantias enquanto discutem o alongamento, mesmo depois das novas regras do CMN.",
+      "servicos": [
+        "Crédito rural: execução, ações revisionais e alongamento"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Perdeu a safra e o banco quer tomar a terra? O que a Justiça de MG decidiu e como funciona o pedido de alongamento da dívida rural."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão liminar de um desembargador, em caso concreto, que ainda pode ser revista; a Resolução CMN 5.314/2026 é contestada por entidades do setor. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (04/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469867/tj-mg-impede-expropriacao-de-bens-de-cafeicultores-que-devem-r-7-mi"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjpe-descredenciamento-hospitais",
       "areas": [
