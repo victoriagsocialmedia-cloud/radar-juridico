@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T13:36:00-03:00",
+  "geradoEm": "2026-12-04T16:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -481,6 +481,62 @@
     }
   ],
   "itens": [
+    {
+      "id": "pub-tcu-coeficientes-fpm-2027",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-11-30",
+      "titulo": "TCU define coeficientes do FPM de 2027 e abre 30 dias para prefeituras contestarem os cálculos",
+      "resumo": "O TCU aprovou, em voto do ministro Benjamin Zymler, a divisão do FPM para 2027: 86,4% para os municípios do interior, 10% para as capitais e 3,6% para os municípios da Reserva (com pelo menos 142,6 mil habitantes). Os cálculos usam as estimativas populacionais do IBGE de 1º de julho de 2026 e a renda por pessoa de 2024. Há regra de transição para quem perderia participação por causa da atualização populacional, e prefeituras e interessados têm 30 dias para contestar os cálculos com justificativas e documentos.",
+      "porQueImporta": "O coeficiente define quanto cada município recebe ao longo de 2027; prefeituras que discordem da população ou da faixa aplicada precisam contestar dentro do prazo.",
+      "servicos": [
+        "Ação de Revisão dos Repasses do FPM",
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Carrossel"
+        ],
+        "ideia": "FPM 2027: como o TCU divide o fundo e por que a prefeitura deve conferir o próprio coeficiente agora."
+      },
+      "oportunidade": 3,
+      "atencao": "A data de início dos 30 dias para contestação não consta da fonte conferida (conta-se da publicação da decisão normativa); confirmar no portal do TCU. Conteúdo conferido na Gazeta do Povo.",
+      "fonte": {
+        "nome": "Gazeta do Povo (30/11/2026)",
+        "url": "https://www.gazetadopovo.com.br/economia/tcu-86-4-fundo-participacao-municipios-interior/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stf-refis-i-parcelas-insuficientes",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-04",
+      "titulo": "STF suspende julgamento sobre exclusão do Refis I por parcelas que não reduzem a dívida",
+      "resumo": "O plenário virtual do STF voltou a julgar a ADI 7370, da OAB, sobre a exclusão de empresas do Refis I quando as prestações, calculadas sobre a receita bruta como manda o programa, não conseguem reduzir o saldo devedor. O relator, ministro Cristiano Zanin, admite a exclusão, mas propõe renegociar as prestações antes, para quem segue no programa por força da liminar; o ministro André Mendonça votou por manter a liminar de 2023 e reincluir quem pagava de boa-fé. Em 4/12, o ministro Nunes Marques pediu vista e o julgamento foi suspenso.",
+      "porQueImporta": "Empresas que continuam no Refis I ou foram reincluídas por causa da liminar podem ter de renegociar ou ser excluídas, conforme o resultado; vale revisar a situação do parcelamento.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Refis I e as parcelas que não reduzem a dívida: o que está em jogo no STF para as empresas que ainda estão no programa."
+      },
+      "oportunidade": 2,
+      "atencao": "Julgamento não concluído (pedido de vista); por ora segue valendo a liminar confirmada em 2024, que impede a exclusão nessas hipóteses. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (04/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469902/stf-mendonca-vota-por-reincluir-empresas-no-refis-kassio-pede-vista"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjsp-viuva-dependente-plano-coletivo",
       "areas": [
