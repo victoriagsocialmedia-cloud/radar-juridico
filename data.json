@@ -476,6 +476,166 @@
   ],
   "itens": [
     {
+      "id": "civ-tjgo-negativacao-judicial-baixa",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Juizado de Goiânia nega indenização por restrição inserida por ordem judicial e baixada anos após a quitação",
+      "resumo": "Uma condômina teve o nome negativado em execução de cotas condominiais, extinta em 2023 após o pagamento, mas a restrição só saiu em junho de 2026. O juiz negou danos morais e materiais por entender que a inscrição partiu de ordem judicial e que o condomínio comunicou a quitação e concordou com o cancelamento.",
+      "porQueImporta": "Depois de quitar uma dívida cobrada na Justiça, vale confirmar se a baixa da restrição foi de fato cumprida.",
+      "servicos": [
+        "Indenização por Negativação Indevida"
+      ],
+      "pauta": {
+        "formato": [
+          "Post estático",
+          "Stories"
+        ],
+        "ideia": "Pagou a dívida que estava na Justiça? Confira se a restrição saiu do seu nome."
+      },
+      "oportunidade": 1,
+      "atencao": "Resultado desfavorável à consumidora; sentença de juizado, não vinculante. A responsabilidade depende de quem fez e de quem deveria baixar a inscrição. Só o portal foi conferido.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469818/condomina-nao-sera-indenizada-por-negativacao-apos-quitacao-de-divida"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-sdi1-pedreiro-autonomo-dono-imovel",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-03",
+      "titulo": "TST: pessoa física que contrata pedreiro autônomo para serviço pontual não responde sem prova de culpa",
+      "resumo": "A SDI-1 do TST, por maioria, manteve a negativa de indenização ao filho de um pedreiro autônomo que morreu ao cair durante a troca do telhado de uma garagem. O colegiado entendeu que a contratação pontual por pessoa física não gera responsabilidade objetiva e que não houve prova de culpa do dono do imóvel.",
+      "porQueImporta": "A distinção entre contratação eventual por particular e atividade empresarial pesa na definição de quem responde por acidente.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Obra em casa e acidente com autônomo: o que o TST considerou para definir a responsabilidade."
+      },
+      "oportunidade": 1,
+      "atencao": "O resultado se refere a pessoa física em serviço pontual e não se estende automaticamente a empresas. Só o portal foi conferido.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469823/tst-afasta-responsabilidade-de-dono-de-imovel-por-morte-de-pedreiro"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-trf1-professora-uft-vagas-cotas",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-03",
+      "titulo": "TRF-1 restabelece provisoriamente nomeação de professora afastada em disputa sobre vaga reservada",
+      "resumo": "Decisão individual no TRF-1 devolveu o cargo e a remuneração a uma professora de Direito da Universidade Federal do Tocantins, afastada por controvérsia sobre vagas reservadas a candidatos negros. A desembargadora considerou que a recomposição das vagas deve seguir a alternância e a proporcionalidade do edital, que a irregularidade não poderia ser presumida e que a candidata já havia tomado posse.",
+      "porQueImporta": "Candidatos já empossados atingidos por disputas sobre a ordem de vagas têm meios de pedir revisão, conforme o edital e as provas do caso.",
+      "servicos": [
+        "Concurso Público"
+      ],
+      "pauta": {
+        "formato": [
+          "Post estático",
+          "Stories"
+        ],
+        "ideia": "Concurso com vagas reservadas: por que a ordem de convocação prevista no edital importa."
+      },
+      "oportunidade": 1,
+      "atencao": "Liminar, provisória e não vinculante. Só o portal foi conferido.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469844/trf-1-restabelece-nomeacao-de-professora-afastada-por-decisao-judicial"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-stf-emendas-impositivas-estados",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-03",
+      "titulo": "STF julga limites das emendas parlamentares impositivas em estados e municípios",
+      "resumo": "O Plenário analisa ações sobre regras da Paraíba, de Mato Grosso e de Rondônia. O ministro Fachin propôs vedar emendas impositivas estaduais e municipais sem autorização expressa da Constituição Federal, enquanto votos de Toffoli e Moraes admitem emendas individuais até 1,55% da receita corrente líquida. O julgamento deve ser retomado na próxima semana.",
+      "porQueImporta": "O resultado pode alterar a elaboração e a execução dos orçamentos de estados e municípios, inclusive quanto ao percentual das emendas.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Emendas impositivas no município: o que está em discussão no STF."
+      },
+      "oportunidade": 2,
+      "atencao": "Julgamento não concluído e sem tese; os votos podem mudar. Só o portal foi conferido.",
+      "fonte": {
+        "nome": "Migalhas (03/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469738/stf-julga-limites-de-emendas-parlamentares-nos-estados"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pen-operacao-passarela-supermercados-ba",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Operação Passarela investiga grupo de supermercados na Bahia por sonegação de mais de R$ 15 milhões",
+      "resumo": "Ministério Público, Secretaria da Fazenda e Polícia Civil da Bahia cumpriram mandados de prisão temporária e de busca em João Dourado, Irecê e Lapão. Segundo a reportagem, a suspeita é de abertura sucessiva de empresas nos mesmos pontos, em nome de terceiros, após a inaptidão das anteriores, com omissão de receitas e ocultação de patrimônio.",
+      "porQueImporta": "Sucessão de empresas e uso de interpostas pessoas estão entre os pontos que podem levar uma discussão fiscal à esfera penal.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Consultoria para Regularização Tributária e Redução de Riscos Penais"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Reorganizar ou reabrir empresa com dívida fiscal: onde começam os riscos penais."
+      },
+      "oportunidade": 1,
+      "atencao": "Investigação em curso; os envolvidos têm presunção de inocência. Fonte regional, sem confirmação em canal oficial. Não citar nomes.",
+      "fonte": {
+        "nome": "Jornal da Chapada (03/12/2026)",
+        "url": "https://jornaldachapada.com.br/2026/12/03/chapada-operacao-investiga-grupo-de-supermercados-por-sonegacao-de-mais-de-r-15-milhoes-na-regiao-de-irece/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adu-in-2326-precos-transferencia-valor-aduaneiro",
+      "areas": [
+        "aduaneiro"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Estudos de preços de transferência podem ser usados para questionar o valor aduaneiro entre empresas vinculadas",
+      "resumo": "Reportagem destaca que a Instrução Normativa RFB 2.326, publicada em maio de 2026, permite à Receita usar estudos de preços de transferência para questionar e até fixar o valor aduaneiro de importações entre partes vinculadas. Ajustes compensatórios comprovados na contabilidade podem ser considerados, e informações inexatas podem gerar multa.",
+      "porQueImporta": "Importadores com fornecedores do mesmo grupo devem verificar se a documentação de preços de transferência é coerente com o valor declarado na importação.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Administrativo"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Importa de empresa do mesmo grupo? Por que o valor declarado e o estudo de preços precisam conversar."
+      },
+      "oportunidade": 2,
+      "atencao": "A norma é de maio de 2026; a novidade é a reportagem de 3/12. Texto da IN não conferido na fonte oficial.",
+      "fonte": {
+        "nome": "Brasil em Folhas (03/12/2026)",
+        "url": "https://brasilemfolhas.com.br/2026/12/receita-federal-usa-precos-de-transferencia-para-fiscalizar-valor-aduaneiro"
+      },
+      "confianca": "secundaria"
+    },
+    {
       "id": "tri-stj-tema-1415-transmissoras-lucro-presumido",
       "areas": [
         "tributario"
@@ -2898,7 +3058,7 @@
         "ideia": "Dívidas rurais: o que o Congresso aprovou e o que ainda depende de sanção ou veto até 7/12."
       },
       "oportunidade": 3,
-      "atencao": "Sem sanção até a última conferência (3/12). Vetos são apenas possibilidades noticiadas e os números do resumo se referem ao texto do Congresso, que pode mudar. Fontes secundárias.",
+      "atencao": "Sem sanção segundo notícia de 3/12; o prazo vai até 7/12. Vetos são apenas possibilidades noticiadas e os números do resumo se referem ao texto do Congresso, que pode mudar. Fontes secundárias.",
       "fonte": {
         "nome": "Acrissul (01/12/2026)",
         "url": "https://www.acrissul.com.br/2026/12/01/renegociacao-rural-aguarda-decisao-de-lula-sobre-alcance-das-dividas.html"
