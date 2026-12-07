@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T10:33:00-03:00",
+  "geradoEm": "2026-12-07T13:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -487,6 +487,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "tra-trt15-enfermeira-6h-12x36-ec141",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Fim da 6x1: Justiça impede hospital de trocar jornada de 6 horas de enfermeira por 12x36 sem o consentimento dela",
+      "resumo": "A 6ª Vara do Trabalho de Campinas/SP manteve a liminar que garante a uma enfermeira a jornada de seis horas diárias, depois que o hospital tentou passá-la para plantões de 12x36 como parte da adaptação à EC 141/2026. A juíza entendeu que mudar o regime exigia o consentimento da trabalhadora, que se opôs expressamente, e que a compensação dos repousos depende de negociação coletiva vigente, que a empresa não apresentou. Para a magistrada, a necessidade de readequar escalas faz parte do risco da atividade e não autoriza alteração unilateral de condição essencial do contrato.",
+      "porQueImporta": "Na transição para a jornada de 42 horas, empresas que reorganizarem escalas sem acordo do empregado ou sem instrumento coletivo correm risco de liminares, multas e passivo trabalhista.",
+      "servicos": [
+        "Auditoria Trabalhista",
+        "Negociação Sindical"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Fim da 6x1: a empresa pode mudar sua escala sozinha? O caso da enfermeira e o que muda a partir de 16/12."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão liminar de primeira instância, sujeita a recurso; não é precedente vinculante. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469965/mantida-jornada-de-6h-de-enfermeira-apos-hospital-impor-escala-12x36"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "pub-stj-tema-1397-fim-especial-improbidade",
       "areas": [
