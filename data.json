@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T07:33:00-03:00",
+  "geradoEm": "2026-12-07T10:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -487,6 +487,33 @@
     }
   ],
   "itens": [
+    {
+      "id": "pub-stj-tema-1397-fim-especial-improbidade",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-03",
+      "titulo": "STJ começa a julgar se o fim especial de agir vale para todas as hipóteses de improbidade (Tema 1.397)",
+      "resumo": "A 1ª Seção do STJ iniciou, em 3/12, o julgamento do Tema 1.397 (REsp 2.148.056 e REsp 2.186.838), que discute se o fim especial de agir exigido pela Lei 14.230/2021 vale só para ofensa a princípios (art. 11) ou também para enriquecimento ilícito e dano ao erário (arts. 9º e 10). O relator, ministro Teodoro Silva Santos, votou pela aplicação a todas as hipóteses; o ministro Kukina, em voto-vista, divergiu quanto aos arts. 9º e 10. O ministro Herman Benjamin pediu vista e o julgamento foi suspenso.",
+      "porQueImporta": "A tese definirá o que a acusação precisa demonstrar contra gestores e ex-gestores em ações de improbidade, com reflexo em processos em curso sobre contratações e convênios públicos.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Improbidade e fim especial de agir: o que o STJ está definindo no Tema 1.397 e por que importa para gestores."
+      },
+      "oportunidade": 2,
+      "atencao": "Julgamento inacabado (pedido de vista), sem tese fixada; os votos podem mudar. Conferido na matéria da ConJur; os acórdãos e o andamento no STJ não foram abertos.",
+      "fonte": {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-06/stj-debate-alcance-do-fim-especial-de-agir-exigido-para-punir-improbidade/"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tra-portaria-mte-2141-regimes-especiais",
       "areas": [
