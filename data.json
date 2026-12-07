@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T16:40:00-03:00",
+  "geradoEm": "2026-12-07T07:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -487,6 +487,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "tra-portaria-mte-2141-regimes-especiais",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-03",
+      "titulo": "Fim da 6x1: Portaria MTE 2.141 define regras para categorias com jornada especial e folgas acumuladas",
+      "resumo": "O Ministério do Trabalho publicou em 3/12 a Portaria MTE 2.141/2026, que complementa o Decreto 13.173/2026 e a Portaria 2.041/2026 na transição para a jornada de 42 horas. A norma alcança categorias com lei própria, como jornalistas, radialistas, telefonistas, telemarketing, mineiros de subsolo, artistas e auxiliares do transporte aéreo, e admite compensação por acordo ou convenção coletiva, desde que respeitados no mês a média semanal constitucional e os dois dias de repouso. Também permite, por negociação coletiva, acumular folgas de motoristas em viagens longas, petroleiros embarcados, aquaviários, aeronautas e mineradores em locais remotos, e altera a NR-17 para reduzir gradualmente a jornada do telemarketing até 30 horas semanais a partir de 16/12/2028.",
+      "porQueImporta": "Empresas desses setores precisam ajustar escalas e negociar acordos coletivos antes de 16/12, quando entra a jornada de 42 horas; sem instrumento coletivo, as formas especiais de compensação não valem.",
+      "servicos": [
+        "Negociação Sindical",
+        "Auditoria Trabalhista",
+        "Acompanhamento em Dissídios Coletivos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Motorista, petroleiro, jornalista, telemarketing: o que muda com a nova portaria do fim da 6x1 e por que o acordo coletivo é decisivo."
+      },
+      "oportunidade": 3,
+      "atencao": "Parte das regras depende de negociação coletiva; as ADIs sobre a EC 141, o decreto e a Portaria 2.041 seguem pendentes no STF. Conteúdo conferido no Migalhas; o texto oficial está no portal do MTE.",
+      "fonte": {
+        "nome": "Migalhas (04/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469907/fim-da-6x1-governo-define-regras-para-categorias-com-jornada-especial"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "pub-tcu-coeficientes-fpm-2027",
       "areas": [
