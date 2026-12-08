@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T07:32:00-03:00",
+  "geradoEm": "2026-12-08T07:41:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -3466,9 +3466,9 @@
         "agrario"
       ],
       "data": "2026-12-01",
-      "titulo": "Renegociação de dívidas rurais (MP 1.376): sanção ou veto pode sair até 7/12",
-      "resumo": "O Senado aprovou em 11/11 a MP 1.376/2026, um dia depois da Câmara. O texto cria linhas de crédito para quitar ou amortizar operações de crédito rural e CPRs de produtores com perdas em ao menos duas safras entre 2019 e 2025, com limites de R$ 400 mil a R$ 4 milhões conforme o perfil, juros de 6% a 12% ao ano e até oito anos para pagar, com dois anos até a primeira amortização. O relator ampliou o número de produtores que podem aderir. Em 1º/12, o texto aprovado ainda aguardava decisão presidencial, com prazo até 7/12, e o governo avaliava vetos a pontos que ampliam o alcance das operações.",
-      "porQueImporta": "O que for sancionado ou vetado define quais dívidas entram na renegociação; o produtor deve aguardar o texto final e já reunir contratos e laudos de perda.",
+      "titulo": "Renegociação de dívidas rurais (MP 1.376): prazo de sanção venceu em 7/12 e o resultado ainda precisa ser conferido",
+      "resumo": "O Senado aprovou em 11/11 a MP 1.376/2026, um dia depois da Câmara. O texto cria linhas de crédito para quitar ou amortizar operações de crédito rural e CPRs de produtores com perdas em ao menos duas safras entre 2019 e 2025, com limites de R$ 400 mil a R$ 4 milhões conforme o perfil, juros de 6% a 12% ao ano e até oito anos para pagar, com dois anos até a primeira amortização. O relator ampliou o número de produtores que podem aderir. Em 1º/12, o texto aprovado ainda aguardava decisão presidencial, com prazo até 7/12, e o governo avaliava vetos a pontos que ampliam o alcance das operações. Às vésperas e no dia do fim do prazo, a imprensa noticiava sanção com vetos parciais, mantendo a ampliação do período de enquadramento e a inclusão de CPRs com fornecedores, entre outros pontos.",
+      "porQueImporta": "O texto publicado, com os vetos, define quais dívidas entram na renegociação; o produtor deve conferir a versão final e já reunir contratos e laudos de perda.",
       "servicos": [
         "Crédito rural: execução, ações revisionais e alongamento"
       ],
@@ -3477,13 +3477,13 @@
           "Reels",
           "Carrossel"
         ],
-        "ideia": "Dívidas rurais: o que o Congresso aprovou e o que ainda depende de sanção ou veto até 7/12."
+        "ideia": "Dívidas rurais: o que o Congresso aprovou, o que pode ter sido vetado e o que o produtor deve reunir enquanto confere o texto final."
       },
       "oportunidade": 3,
-      "atencao": "Sem sanção segundo notícia de 3/12; o prazo vai até 7/12. Vetos são apenas possibilidades noticiadas e os números do resumo se referem ao texto do Congresso, que pode mudar. Fontes secundárias. Até a manhã de 7/12, último dia do prazo, o projeto (PLV 16/2026) ainda constava como remetido à sanção, sem lei publicada nem veto comunicado; a imprensa noticia sanção com cerca de seis vetos, ainda não confirmada (Acrítica, 07/12/2026). Sem manifestação no prazo, a sanção é tácita.",
+      "atencao": "Até esta atualização (manhã de 8/12) não conferimos lei publicada nem mensagem de veto no Diário Oficial; não anunciar sanção nem vetos como fatos. Vetos noticiados como esperados: capital de giro, laudos coletivos de perda, certas dívidas privadas e critérios de perda mais brandos para Norte, Nordeste e Centro-Oeste (Canal Rural, 07/12/2026). Os números do resumo se referem ao texto do Congresso. Sem manifestação no prazo, a sanção é tácita.",
       "fonte": {
-        "nome": "Acrissul (01/12/2026)",
-        "url": "https://www.acrissul.com.br/2026/12/01/renegociacao-rural-aguarda-decisao-de-lula-sobre-alcance-das-dividas.html"
+        "nome": "Canal Rural (07/12/2026)",
+        "url": "https://www.canalrural.com.br/politica/renegociacao-de-dividas-rurais-deve-ser-sancionada-por-lula-com-vetos-parciais/"
       },
       "confianca": "secundaria"
     },
@@ -5388,6 +5388,251 @@
       "fonte": {
         "nome": "Rondônia Dinâmica (03/12/2026)",
         "url": "https://www.rondoniadinamica.com/noticias/2026/12/tcu-determina-exclusao-de-empresa-vencedora-de-licitacao-de-r-66-milhoes-para-construcao-de-creche-em-rondonia,260215.shtml"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-nfse-novo-modelo-dez2026",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Nota fiscal de serviço nacional muda de modelo com campos de IBS e CBS",
+      "resumo": "A Receita Federal informou que a NFS-e nacional passa a ter novo modelo a partir de 7/12, ajustado ao IBS e à CBS, com campos para empresas do Simples Nacional e para locação de bens móveis e imóveis e operações de condomínio. Até o fim de 2026, a nota sem os dados dos novos tributos não é rejeitada, mas a omissão é tratada como descumprimento sujeito a sanção. A operação completa para o Simples começa em janeiro de 2027.",
+      "porQueImporta": "Prestadores de serviço precisam conferir cadastro, emissor próprio e preenchimento agora, antes da virada para 2027.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Sua nota de serviço mudou: o que conferir no emissor e no preenchimento de IBS e CBS antes de 2027."
+      },
+      "oportunidade": 3,
+      "atencao": "Notícia informativa da Receita, não é o ato normativo; conferir as regras do Comitê Gestor da NFS-e antes de orientar caso concreto.",
+      "fonte": {
+        "nome": "Receita Federal (07/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tra-tst-acidente-culpa-exclusiva-estabilidade",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-07",
+      "titulo": "TST: culpa exclusiva do empregado no acidente não afasta a estabilidade",
+      "resumo": "A 6ª Turma do TST manteve a estabilidade acidentária e a reintegração de um trabalhador que machucou o tornozelo por conduta própria (RR 0001008-96.2024.5.06.0351). A culpa exclusiva afastou as indenizações por danos morais e materiais, mas não a garantia de emprego de 12 meses, ligada ao afastamento superior a 15 dias com benefício acidentário.",
+      "porQueImporta": "Empresas precisam checar a estabilidade antes de dispensar quem voltou de afastamento acidentário, mesmo quando não tiveram culpa no acidente.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Acidente por descuido do empregado tira a estabilidade? O que o TST decidiu e o que a empresa deve conferir antes de dispensar."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma, não vinculante; a matéria não informa se cabe novo recurso. Conferida na ConJur, com base em notícia do TST.",
+      "fonte": {
+        "nome": "ConJur (07/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-07/culpa-exclusiva-por-acidente-de-trabalho-nao-afasta-estabilidade/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-apneia-dispensa-nao-discriminatoria",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-07",
+      "titulo": "TST afasta presunção de dispensa discriminatória em caso de apneia do sono",
+      "resumo": "Em decisão individual, o ministro Douglas Alencar Rodrigues entendeu que a apneia do sono não é doença que gere estigma e, por isso, não se presume discriminatória a dispensa de um motorista (AIRR 0010772-50.2024.5.03.0041). Cabe ao trabalhador provar o motivo discriminatório. Com isso, foram afastadas a reintegração e a indenização fixadas pelo TRT-3.",
+      "porQueImporta": "Mostra que a proteção da Súmula 443 não alcança qualquer doença, e que a prova do contexto da dispensa é decisiva para os dois lados.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Carrossel"
+        ],
+        "ideia": "Toda dispensa de empregado doente é discriminatória? Quando há presunção e quando é preciso provar."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão monocrática, não vinculante, que pode ser revista em recurso. Entendimento desfavorável ao trabalhador no caso.",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469991/tst-ministro-afasta-carater-discriminatorio-de-dispensa-de-motorista-com-apneia"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-tjsc-militar-gravida-promocao",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-07",
+      "titulo": "TJ-SC: afastamento por gravidez não pode atrasar a carreira de policial militar",
+      "resumo": "A 4ª Câmara de Direito Público do TJ-SC reconheceu discriminação indireta contra uma policial militar que saiu do curso de formação por causa da gravidez e passou a contar antiguidade por turma posterior (AC 5007397-92.2026.8.24.0091). O Estado deve reposicioná-la com os efeitos da turma original e pagar as diferenças salariais, observada a aprovação em todas as etapas do curso.",
+      "porQueImporta": "Militares e servidoras que perderam posição ou promoção por afastamento ligado à gestação podem ter a situação funcional reavaliada.",
+      "servicos": [
+        "Progressão na Carreira Militar",
+        "Progressão Funcional"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Gravidez e carreira militar: o que o TJ-SC decidiu sobre antiguidade e promoção."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de um caso concreto, não vinculante; a matéria não informa se cabe recurso. Conferida só na ConJur.",
+      "fonte": {
+        "nome": "ConJur (07/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-07/afastamento-por-gravidez-nao-pode-prejudicar-carreira-militar-da-mulher/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tjrj-alimentos-provisorios-capacidade",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-07",
+      "titulo": "TJ-RJ reduz liminarmente pensão provisória que não refletia a capacidade de pagamento",
+      "resumo": "Um desembargador do TJ-RJ reduziu, em decisão provisória, a pensão fixada para o caso de o pai não ter emprego formal, de 339% para 30% do salário mínimo (processo 3040994-09.2026.8.19.0000). Pesaram a renda declarada por ele, outras obrigações alimentares, as despesas apontadas para o filho e a renda da mãe.",
+      "porQueImporta": "A pensão provisória pode ser revista em recurso; documentos sobre necessidade do filho e renda dos pais fazem diferença para quem pede e para quem paga.",
+      "servicos": [
+        "Ação de Alimentos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Como a Justiça calcula a pensão provisória: necessidade, possibilidade e os documentos que importam."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão individual e liminar, sujeita a mudança no julgamento do recurso. Não há percentual padrão de pensão. Conferida só na ConJur.",
+      "fonte": {
+        "nome": "ConJur (07/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-07/desembargador-reduz-pensao-alimenticia-em-11-vezes-de-maneira-provisoria/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tjsp-plano-autista-demissao-mae",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-05",
+      "titulo": "Liminar mantém plano de saúde de criança com autismo após demissão da mãe",
+      "resumo": "A 2ª Vara Cível de Barueri (SP) determinou, em liminar, que a operadora mantenha a criança no plano coletivo da antiga empresa da mãe, ou ofereça plano individual ou familiar equivalente, até a alta médica, com pagamento integral das mensalidades. A juíza aplicou por analogia o Tema 1.082 do STJ, considerando o risco de interromper as terapias.",
+      "porQueImporta": "Famílias com tratamento em curso que perdem o plano empresarial podem buscar a avaliação da continuidade antes do fim da cobertura.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Perdi o emprego e meu filho está em tratamento: o que acontece com o plano de saúde?"
+      },
+      "oportunidade": 2,
+      "atencao": "Liminar de primeira instância, não vinculante. A página traz publicação em 05/12 e atualização anterior (30/11), além de número de processo divergente no link; conferir antes de citar.",
+      "fonte": {
+        "nome": "Migalhas (05/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469275/justica-mantem-plano-de-crianca-autista-apos-demissao-da-mae"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "emp-tjsp-cautelar-antecedente-rj-clube",
+      "areas": [
+        "empresarial"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Justiça de SP suspende cobranças por 30 dias antes do pedido de recuperação judicial de clube",
+      "resumo": "A vara empresarial regional do TJ-SP concedeu à Ponte Preta proteção cautelar por 30 dias: suspendeu execuções de créditos sujeitos à recuperação e restrições de registro de atletas ligadas a dívidas anteriores (processo 4055191-03.2026.8.26.0114). O pedido principal precisa ser apresentado no mesmo prazo, e o período é descontado da suspensão de 180 dias. A declaração de essencialidade dos imóveis foi negada.",
+      "porQueImporta": "Mostra como a tutela antecedente pode dar fôlego a uma organização em crise enquanto prepara a recuperação, com prazo curto e limites.",
+      "servicos": [
+        "Contencioso Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Antes da recuperação judicial: o que é a proteção cautelar de 30 dias e o que ela não resolve."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão provisória em caso específico; se o pedido principal não vier no prazo, a proteção cai. Conferida só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469975/juiz-suspende-execucoes-e-transfer-ban-da-ponte-preta-divida-e-de-r-174-9-milhoes"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stf-icms-es-beneficio-produto-local",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-07",
+      "titulo": "STF invalida regra do ES que reservava redução de ICMS a produtos locais",
+      "resumo": "Por maioria, em sessão virtual encerrada em 30/11, o STF declarou inconstitucionais os trechos de normas do Espírito Santo que limitavam a redução da base de cálculo do ICMS a mercadorias ou estabelecimentos capixabas (ADI 7.945). Os produtos envolvidos incluem massas, pães, biscoitos e carnes.",
+      "porQueImporta": "Empresas desses segmentos que vendem no Espírito Santo, de dentro ou de fora do Estado, devem rever o tratamento do ICMS.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Carrossel"
+        ],
+        "ideia": "Benefício de ICMS só para produto local? O que o STF decidiu no caso do Espírito Santo."
+      },
+      "oportunidade": 1,
+      "atencao": "A matéria não informa o trânsito em julgado nem se há embargos pendentes; não há garantia de restituição. Conferida na ConJur, com base em notícia do STF.",
+      "fonte": {
+        "nome": "ConJur (07/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-07/stf-invalida-regras-do-espirito-santo-que-restringiam-beneficios-de-icms-a-produtos-locais/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stj-tema-1275-contribuicoes-terceiros",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-03",
+      "titulo": "STJ empata em 2 a 2 sobre cobrança direta de contribuições por entidades como o Senai (Tema 1.275)",
+      "resumo": "A 1ª Seção do STJ retomou em 3/12 o julgamento sobre se entidades destinatárias de contribuições parafiscais podem cobrá-las diretamente ou participar das ações. O relator, ministro Bellizze, propõe que em regra não podem sem autorização legal; a divergência abre exceção para o adicional do Senai, devido por estabelecimentos com mais de 500 empregados. Houve novo pedido de vista.",
+      "porQueImporta": "A tese vai indicar quem pode cobrar e quem deve figurar nas discussões sobre essas contribuições.",
+      "servicos": [
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático"
+        ],
+        "ideia": "Quem pode cobrar a contribuição ao Senai? Entenda o que o STJ está julgando."
+      },
+      "oportunidade": 1,
+      "atencao": "Julgamento inacabado, sem tese fixada. Conferido só na ConJur.",
+      "fonte": {
+        "nome": "ConJur (07/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-07/caso-do-senai-faz-stj-divergir-sobre-cobranca-de-contribuicoes-parafiscais/"
       },
       "confianca": "secundaria"
     }
