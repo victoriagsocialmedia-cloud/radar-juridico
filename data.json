@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T16:32:00-03:00",
+  "geradoEm": "2026-12-08T16:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "data": "2026-12-10",
-      "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp",
+      "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp (data específica da DSI foi alterada em 01/12; conferir)",
       "area": "aduaneiro",
       "itemId": "adu-desligamento-di-dsi-dez2026"
     },
@@ -481,6 +481,88 @@
     }
   ],
   "itens": [
+    {
+      "id": "emp-tjsp-franquia-fundo-publicidade-documentos",
+      "areas": [
+        "empresarial"
+      ],
+      "data": "2026-12-08",
+      "titulo": "Justiça de SP manda franqueadora apresentar documentos do fundo de publicidade a ex-franqueado",
+      "resumo": "Juiz de vara empresarial de São Paulo determinou que uma franqueadora apresente em 30 dias demonstrativos mensais, extratos, notas e registros de destinação do fundo de publicidade, referentes a novembro de 2019 a maio de 2024. A ação de exigir contas foi convertida em produção antecipada de provas. A decisão não avalia se houve uso indevido do dinheiro.",
+      "porQueImporta": "Contratos de franquia com taxa de publicidade pedem controle e registro claros de onde o dinheiro foi aplicado.",
+      "servicos": [
+        "Contencioso Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Fundo de publicidade na franquia: que registros ajudam a evitar conflito."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão de primeira instância, voltada só à produção de provas; não reconhece irregularidade. A matéria não informa sobre recurso. Conferida só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470050/justica-garante-a-ex-franqueado-acesso-a-contas-de-fundo-publicitario"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adu-portaria-secex-553-origem-nao-preferencial",
+      "areas": [
+        "aduaneiro"
+      ],
+      "data": "2026-12-04",
+      "titulo": "Secex muda regras da verificação de origem não preferencial de produtos importados",
+      "resumo": "A Portaria Secex 553, de 2/12, altera a Portaria 87/2021. Passa de seis para doze meses o intervalo para nova denúncia sobre o mesmo produto e origem após arquivamento e o prazo para pedir revisão do resultado. Comunicações eletrônicas passam a ser presumidas conhecidas após sete dias, em vez de três, e o prazo final de 150 dias pode ser prorrogado em até 60. Procedimentos já abertos seguem a regra anterior.",
+      "porQueImporta": "Importadores sujeitos à verificação de origem precisam ajustar o controle de prazos e a guarda de documentos dos fornecedores.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Administrativo"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Origem do produto importado: o que mudou nos prazos da verificação."
+      },
+      "oportunidade": 1,
+      "atencao": "Conferir o texto da Portaria no Diário Oficial de 03/12 antes de citar prazos. É procedimento de comércio exterior (Secex), não autuação fiscal.",
+      "fonte": {
+        "nome": "MDIC (04/12/2026)",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/mdic-aperfeicoa-procedimentos-de-verificacao-de-origem-nao-preferencial"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-stj-irpf-juros-mora-verbas-salariais",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-03",
+      "titulo": "STJ: não incide IR sobre juros de mora pagos pelo atraso de salários e benefícios",
+      "resumo": "Segundo boletim do escritório Cescon Barrieu, a 1ª Seção do STJ decidiu por unanimidade, em 3/12, que o Imposto de Renda da pessoa física não alcança os juros de mora pagos pelo atraso de salários e benefícios (EREsp 1.184.023/SP).",
+      "porQueImporta": "Quem recebeu valores atrasados com retenção de IR sobre os juros pode avaliar, com os documentos, se há o que discutir.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Recuperação de Crédito"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Recebeu salário atrasado em processo? Entenda a diferença entre o valor principal e os juros no Imposto de Renda."
+      },
+      "oportunidade": 2,
+      "atencao": "Só o boletim de escritório foi conferido; acórdão e notícia oficial do STJ não foram abertos. O STF já havia afastado o IR nessa hipótese (Tema 808), então não apresentar como tese nova. Restituição depende de prazo e de prova da retenção; sem promessa de resultado.",
+      "fonte": {
+        "nome": "Cescon Barrieu, Minuto Tributário (04/12/2026)",
+        "url": "https://cesconbarrieu.com.br/minuto-tributario-semana-30-de-novembro-a-04-de-dezembro-de-2026/"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjsp-off-label-cancer-mama",
       "areas": [
@@ -4280,7 +4362,7 @@
         "ideia": "Fim da DI em 10/12: o que o importador precisa resolver antes da migração total para a Duimp."
       },
       "oportunidade": 3,
-      "atencao": "Parte do cronograma de dezembro está numa tabela em imagem, não conferida; as regras de 10/12 foram conferidas no texto da página.",
+      "atencao": "Parte do cronograma de dezembro está numa tabela em imagem, não conferida; as regras de 10/12 foram conferidas no texto da página. Atualização (08/12): o histórico da página registra, em 01/12, alteração da data de desligamento da DSI-Eletrônica; a nova data está em tabela não conferida. O texto segue citando 10/12 como desligamento final. Confirmar a data da DSI antes de publicar.",
       "fonte": {
         "nome": "Portal Único Siscomex (atualizado em 16/11/2026)",
         "url": "https://www.gov.br/siscomex/pt-br/programa-portal-unico/cronograma-de-desligamento-di"
