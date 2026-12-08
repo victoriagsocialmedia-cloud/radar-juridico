@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T10:36:00-03:00",
+  "geradoEm": "2026-12-08T13:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -481,6 +481,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-tjgo-uniao-estavel-data-inicio-partilha",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-08",
+      "titulo": "TJ/GO: falta de data exata de início da união estável não impede ação de partilha de bens",
+      "resumo": "Uma desembargadora da 3ª Câmara Cível do TJ/GO cassou sentença que havia extinguido uma ação de meação e partilha porque a autora não informou o dia e o mês em que começou a união estável. A companheira alegava convivência desde 2004 até a morte do companheiro em 2016, formalizada por escritura só em 2007, e pedia a partilha dos bens adquiridos no período anterior à escritura. Para a relatora, exigir a data exata é excessivo quando o pedido está delimitado, e o marco temporal pode ser apurado na instrução do processo; o indeferimento da petição inicial é medida excepcional.",
+      "porQueImporta": "Companheiros, inclusive viúvos, que não sabem precisar o início da convivência podem buscar o reconhecimento da união estável e a partilha; a data pode ser provada ao longo do processo.",
+      "servicos": [
+        "Reconhecimento de União Estável",
+        "Inventário"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Não lembra a data exata em que a união estável começou? O que a Justiça decidiu e como provar a convivência para garantir a partilha."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão monocrática de desembargadora, em caso concreto, sem efeito vinculante. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470053/falta-de-data-exata-de-uniao-estavel-nao-impede-acao-de-partilha"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "emp-tjrj-desconsideracao-expansiva-honorarios",
       "areas": [
