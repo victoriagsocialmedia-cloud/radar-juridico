@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T10:32:00-03:00",
+  "geradoEm": "2026-12-08T10:36:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -481,6 +481,88 @@
     }
   ],
   "itens": [
+    {
+      "id": "emp-tjrj-desconsideracao-expansiva-honorarios",
+      "areas": [
+        "empresarial",
+        "civil"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Justiça do Rio estende dívida a sócios e a outras empresas da família por confusão patrimonial",
+      "resumo": "A 49ª Vara Cível do Rio aplicou a chamada desconsideração expansiva da personalidade jurídica em uma execução de custas e honorários que não havia encontrado bens. Os dois sócios da devedora e outras duas empresas do grupo familiar passaram a responder solidariamente. Pesaram indícios de mistura de patrimônio e de operações, como endereço e domínio em comum e uma empresa faturando serviço prestado por outra.",
+      "porQueImporta": "Empresas do mesmo grupo precisam manter contas, contratos e faturamento separados; para o credor, a prova da confusão patrimonial pode destravar uma cobrança parada.",
+      "servicos": [
+        "Contencioso Judicial",
+        "Ações de Cobrança"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Quando a dívida de uma empresa pode alcançar sócios e outras empresas do grupo: sinais de confusão patrimonial para evitar."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de primeiro grau, sujeita a recurso, vista no Migalhas (processo não consultado no TJ-RJ). Fazer parte do mesmo grupo, por si só, não autoriza a desconsideração (art. 50 do Código Civil).",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470020/juiza-aplica-desconsideracao-expansiva-em-execucao-de-honorarios"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-ferias-coletivas-recesso-fim-de-ano",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Fim de ano: férias coletivas e recesso têm regras diferentes para a empresa",
+      "resumo": "Orientação publicada no Migalhas lembra que as férias coletivas seguem os arts. 139 e 140 da CLT: podem alcançar toda a empresa ou setores, em até dois períodos por ano, nenhum com menos de 10 dias corridos. O recesso não tem regra específica na CLT, costuma ser concedido com salário mantido e sem o terço, e não pode ser descontado das férias por decisão só do empregador. A compensação de horas depende de acordo válido ou banco de horas.",
+      "porQueImporta": "Confundir os dois institutos em dezembro pode gerar discussão sobre pagamento, descontos e horas a compensar.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Férias coletivas ou recesso? O que muda no pagamento, no saldo de férias e nas horas antes de fechar para o fim de ano."
+      },
+      "oportunidade": 2,
+      "atencao": "Orientação de advogada em fonte secundária, não é decisão nem norma nova. As comunicações prévias exigidas para férias coletivas não foram conferidas nesta rodada: checar na CLT e na convenção coletiva antes de publicar.",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470033/ferias-coletivas-ou-recesso-advogada-orienta-empresas"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-in-rfb-2352-habilitacao-regimes-especiais",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-04",
+      "titulo": "Receita unifica regras para pedir habilitação a regimes especiais e benefícios fiscais",
+      "resumo": "A Instrução Normativa RFB 2.352, publicada em 4/12 e já em vigor, padroniza os pedidos de habilitação a regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita. O pedido é digital, com análise manual ou automática conforme o risco. Entre as exigências estão adesão ao Domicílio Tributário Eletrônico, regularidade fiscal e do FGTS e ausência de registro no Cadin, com possibilidade de cancelamento do benefício se os requisitos deixarem de ser atendidos.",
+      "porQueImporta": "Empresas que usam ou pretendem usar um benefício precisam acompanhar a própria regularidade, porque o descumprimento pode levar ao cancelamento e à cobrança dos valores aproveitados indevidamente.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Administrativo"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Checklist antes de pedir ou manter um benefício fiscal na Receita: DTE, certidões, FGTS e Cadin."
+      },
+      "oportunidade": 2,
+      "atencao": "Detalhes conferidos na notícia da Receita (leitura parcial) e no Atlas Público; o texto da instrução no Diário Oficial não foi aberto. Conferir a regra específica de cada regime.",
+      "fonte": {
+        "nome": "Receita Federal (07/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais"
+      },
+      "confianca": "primaria"
+    },
     {
       "id": "tra-trt15-enfermeira-6h-12x36-ec141",
       "areas": [
@@ -2140,7 +2222,7 @@
         "ideia": "CBS 2027: por que a alíquota pode ser maior do que o governo disse e o que preparar agora."
       },
       "oportunidade": 3,
-      "atencao": "Fonte é newsletter jurídica. Conferir a decisão do TCU antes de citar percentuais. O início em jan/2027 e a fala sobre boa-fé foram conferidos só em portais secundários (BPMoney, 05/11; AmdJus, 09/11); a matéria do g1 de 11/11 ('Receita confirma início da CBS') não pôde ser aberta e não há ato oficial conferido. Não tratar a ausência de multa como regra em vigor. Atualização: a CAE do Senado pautou para 8/12, às 10h, a análise do cálculo do TCU (11,3468%, arredondado para 11,3%) e do redutor de 44,2% para compras públicas; o relator, senador Eduardo Braga, prevê concluir até 9/12, e o texto ainda precisa ir ao Plenário até 15/12 (Migalhas, 07/12/2026).",
+      "atencao": "Fonte é newsletter jurídica. Conferir a decisão do TCU antes de citar percentuais. O início em jan/2027 e a fala sobre boa-fé foram conferidos só em portais secundários (BPMoney, 05/11; AmdJus, 09/11); a matéria do g1 de 11/11 ('Receita confirma início da CBS') não pôde ser aberta e não há ato oficial conferido. Não tratar a ausência de multa como regra em vigor. Atualização: a CAE do Senado pautou para 8/12, às 10h, a análise do cálculo do TCU (11,3468%, arredondado para 11,3%) e do redutor de 44,2% para compras públicas; o relator, senador Eduardo Braga, prevê concluir até 9/12, e o texto ainda precisa ir ao Plenário até 15/12 (Migalhas, 07/12/2026). Há diferença entre fontes sobre a data: a Capital Aberto (04/12) indica que o percentual do TCU valeria provisoriamente se o Senado não decidir até 22/12; conferir antes de citar.",
       "fonte": {
         "nome": "Expresso Tributário FCR (04/11)",
         "url": "https://news.fcrlaw.com.br/expresso/expresso-tributario-04-11-2026/"
@@ -3467,8 +3549,8 @@
       ],
       "data": "2026-12-08",
       "titulo": "Lei 15.577/2026: renegociação de dívidas rurais é sancionada com três vetos",
-      "resumo": "Lula sancionou em 7/12, com três vetos, a lei que cria linhas de crédito para renegociar dívidas de produtores rurais e cooperativas afetados por clima ou dificuldades econômicas; a Lei 15.577/2026, originada da MP 1.376/2026, foi publicada no Diário Oficial de 8/12. Os juros vão de 5% a 12% ao ano, conforme o perfil do produtor e a gravidade das perdas, com prazo de até dez anos. Foram mantidos a inclusão do crédito de capital de giro, o uso de laudos técnicos coletivos para comprovar perdas e a redução dos percentuais mínimos de prejuízo em certas regiões. Foram vetados a renegociação de operações como Cédulas de Crédito Bancário (CCBs) usadas para quitar dívidas rurais, a aplicação das condições dos Fundos Constitucionais e o artigo que revogava a MP.",
-      "porQueImporta": "O texto publicado, com os vetos, define quais dívidas entram na renegociação; o produtor deve conferir a versão final e já reunir contratos e laudos de perda.",
+      "resumo": "Sancionada em 7/12 e publicada no Diário Oficial de 8/12, a lei originada da MP 1.376/2026 cria linhas de crédito para renegociar dívidas rurais. Na regra geral (perdas em ao menos duas safras entre 2019 e 2025 e queda mínima de 30% na receita, com percentuais menores em certas regiões), há até oito anos para pagar, juros de 6% a 12% ao ano e limites de R$ 400 mil a R$ 4 milhões. O prazo de até dez anos, com juros de 5% a 11% e limites maiores, vale só para casos mais graves: perdas climáticas em três ou mais safras e queda de ao menos 40% na receita. Foram vetadas a inclusão de CCBs usadas para quitar dívidas rurais, a aplicação das condições dos Fundos Constitucionais e a revogação expressa da MP.",
+      "porQueImporta": "O enquadramento define prazo, juros e limite. As linhas dependem de regulamentação do CMN, com contratação em até 120 dias a partir dela, então vale reunir desde já contratos, CPRs e laudos de perda.",
       "servicos": [
         "Crédito rural: execução, ações revisionais e alongamento"
       ],
@@ -3477,10 +3559,10 @@
           "Reels",
           "Carrossel"
         ],
-        "ideia": "Dívidas rurais: o que o Congresso aprovou, o que pode ter sido vetado e o que o produtor deve reunir enquanto confere o texto final."
+        "ideia": "Lei das dívidas rurais publicada: regra geral x casos graves, o que foi vetado e quais documentos reunir antes da regulamentação."
       },
       "oportunidade": 3,
-      "atencao": "Os três vetos ainda serão analisados pelo Congresso, que pode mantê-los ou derrubá-los, e as linhas dependem de regulamentação do CMN. Os prazos de contratação devem ser conferidos na regulamentação. Conteúdo conferido no Canal Rural; texto oficial no Diário Oficial de 8/12/2026.",
+      "atencao": "Conferido no Canal Rural (08/12); o texto no Diário Oficial não foi aberto nesta rodada. Não anunciar \"até dez anos\" como regra para todos. Não é perdão de dívida e a adesão não é automática; os três vetos ainda serão analisados pelo Congresso.",
       "fonte": {
         "nome": "Canal Rural (08/12/2026)",
         "url": "https://www.canalrural.com.br/politica/lula-sanciona-renegociacao-de-dividas-rurais-com-tres-vetos-veja-o-que-muda/"
@@ -5153,7 +5235,7 @@
       ],
       "data": "2026-11-26",
       "titulo": "CNA, CNC e CNT pedem ao STF que adie a cobrança de CBS, IBS e Imposto Seletivo previstos para 2027",
-      "resumo": "Três confederações ajuizaram a ADI 8.053 no STF contra dispositivos do ADCT incluídos pela EC 132/2023 (arts. 126, 127 e 130, §1º). Pedem, em cautelar, que o início da cobrança só ocorra 90 dias após a publicação de todos os atos regulamentares e da resolução do Senado sobre as alíquotas de referência, e que o primeiro ano tenha caráter educativo, sem multas nem glosa de créditos por falhas operacionais. Apontam omissões como o crédito presumido rural, o enquadramento do produtor rural e atrasos em sistemas e documentos fiscais.",
+      "resumo": "Três confederações ajuizaram a ADI 8.053 no STF contra dispositivos do ADCT incluídos pela EC 132/2023 (arts. 126, 127 e 130, §1º). Pedem, em cautelar, que o início da cobrança só ocorra 90 dias após a publicação de todos os atos regulamentares e da resolução do Senado sobre as alíquotas de referência, e que o primeiro ano tenha caráter educativo, sem multas nem glosa de créditos por falhas operacionais. Apontam omissões como o crédito presumido rural, o enquadramento do produtor rural e atrasos em sistemas e documentos fiscais. O relator, ministro Dias Toffoli, pediu informações em cinco dias antes de ouvir AGU e PGR (Migalhas, 07/12).",
       "porQueImporta": "O desfecho pode alterar o calendário de adaptação das empresas à CBS e ao IBS a partir de 1º de janeiro de 2027. Até lá, convém revisar sistemas, créditos e contratos com atenção ao risco de autuação.",
       "servicos": [
         "Atuação Consultiva",
@@ -5167,7 +5249,7 @@
         "ideia": "O que as confederações pedem ao STF sobre o início da CBS e do IBS e como a empresa pode se preparar sem depender do resultado."
       },
       "oportunidade": 3,
-      "atencao": "Pedido ainda sem decisão; o relator não foi confirmado na matéria. Fonte secundária (ConJur); petição inicial não conferida diretamente no STF.",
+      "atencao": "Pedido ainda sem decisão. Fonte secundária (ConJur; andamento no Migalhas de 07/12/2026); petição inicial e despacho não conferidos diretamente no STF.",
       "fonte": {
         "nome": "ConJur",
         "url": "https://conjur.com.br/2026-nov-26/confederacoes-recorrem-ao-stf-para-adiar-cobranca-de-tributos-previstos-na-tributaria/"
