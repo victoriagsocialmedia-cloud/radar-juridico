@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T07:41:00-03:00",
+  "geradoEm": "2026-12-08T10:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -3465,9 +3465,9 @@
       "areas": [
         "agrario"
       ],
-      "data": "2026-12-01",
-      "titulo": "Renegociação de dívidas rurais (MP 1.376): prazo de sanção venceu em 7/12 e o resultado ainda precisa ser conferido",
-      "resumo": "O Senado aprovou em 11/11 a MP 1.376/2026, um dia depois da Câmara. O texto cria linhas de crédito para quitar ou amortizar operações de crédito rural e CPRs de produtores com perdas em ao menos duas safras entre 2019 e 2025, com limites de R$ 400 mil a R$ 4 milhões conforme o perfil, juros de 6% a 12% ao ano e até oito anos para pagar, com dois anos até a primeira amortização. O relator ampliou o número de produtores que podem aderir. Em 1º/12, o texto aprovado ainda aguardava decisão presidencial, com prazo até 7/12, e o governo avaliava vetos a pontos que ampliam o alcance das operações. Às vésperas e no dia do fim do prazo, a imprensa noticiava sanção com vetos parciais, mantendo a ampliação do período de enquadramento e a inclusão de CPRs com fornecedores, entre outros pontos.",
+      "data": "2026-12-08",
+      "titulo": "Lei 15.577/2026: renegociação de dívidas rurais é sancionada com três vetos",
+      "resumo": "Lula sancionou em 7/12, com três vetos, a lei que cria linhas de crédito para renegociar dívidas de produtores rurais e cooperativas afetados por clima ou dificuldades econômicas; a Lei 15.577/2026, originada da MP 1.376/2026, foi publicada no Diário Oficial de 8/12. Os juros vão de 5% a 12% ao ano, conforme o perfil do produtor e a gravidade das perdas, com prazo de até dez anos. Foram mantidos a inclusão do crédito de capital de giro, o uso de laudos técnicos coletivos para comprovar perdas e a redução dos percentuais mínimos de prejuízo em certas regiões. Foram vetados a renegociação de operações como Cédulas de Crédito Bancário (CCBs) usadas para quitar dívidas rurais, a aplicação das condições dos Fundos Constitucionais e o artigo que revogava a MP.",
       "porQueImporta": "O texto publicado, com os vetos, define quais dívidas entram na renegociação; o produtor deve conferir a versão final e já reunir contratos e laudos de perda.",
       "servicos": [
         "Crédito rural: execução, ações revisionais e alongamento"
@@ -3480,10 +3480,10 @@
         "ideia": "Dívidas rurais: o que o Congresso aprovou, o que pode ter sido vetado e o que o produtor deve reunir enquanto confere o texto final."
       },
       "oportunidade": 3,
-      "atencao": "Até esta atualização (manhã de 8/12) não conferimos lei publicada nem mensagem de veto no Diário Oficial; não anunciar sanção nem vetos como fatos. Vetos noticiados como esperados: capital de giro, laudos coletivos de perda, certas dívidas privadas e critérios de perda mais brandos para Norte, Nordeste e Centro-Oeste (Canal Rural, 07/12/2026). Os números do resumo se referem ao texto do Congresso. Sem manifestação no prazo, a sanção é tácita.",
+      "atencao": "Os três vetos ainda serão analisados pelo Congresso, que pode mantê-los ou derrubá-los, e as linhas dependem de regulamentação do CMN. Os prazos de contratação devem ser conferidos na regulamentação. Conteúdo conferido no Canal Rural; texto oficial no Diário Oficial de 8/12/2026.",
       "fonte": {
-        "nome": "Canal Rural (07/12/2026)",
-        "url": "https://www.canalrural.com.br/politica/renegociacao-de-dividas-rurais-deve-ser-sancionada-por-lula-com-vetos-parciais/"
+        "nome": "Canal Rural (08/12/2026)",
+        "url": "https://www.canalrural.com.br/politica/lula-sanciona-renegociacao-de-dividas-rurais-com-tres-vetos-veja-o-que-muda/"
       },
       "confianca": "secundaria"
     },
