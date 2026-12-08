@@ -1,13 +1,7 @@
 {
-  "geradoEm": "2026-12-07T16:32:00-03:00",
+  "geradoEm": "2026-12-08T07:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
-    {
-      "data": "2026-12-07",
-      "rotulo": "Limite para sanção ou veto do texto da renegociação de dívidas rurais (MP 1.376)",
-      "area": "agrario",
-      "itemId": "agr-mp-1376-aprovada-congresso"
-    },
     {
       "data": "2026-12-09",
       "rotulo": "Fim da consulta pública da Receita sobre produtos da Zona Franca de Manaus que seguirão com IPI em 2027",
