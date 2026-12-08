@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T13:41:00-03:00",
+  "geradoEm": "2026-12-08T16:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -481,6 +481,63 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-tjsp-off-label-cancer-mama",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-08",
+      "titulo": "Justiça de SP manda plano custear tratamento off-label contra câncer de mama metastático",
+      "resumo": "A 2ª Vara Cível do Foro Central de São Paulo concedeu liminar para que a operadora forneça, em cinco dias, a associação de abemaciclibe e inlunestranto a uma paciente com câncer de mama metastático que já havia passado por seis linhas de tratamento. O plano negou porque o uso combinado não estava previsto em bula. O juiz destacou que os dois remédios têm registro na Anvisa, que a prescrição se apoia em estudo clínico de fase III e que não cabe à operadora substituir o médico na escolha do tratamento; também lembrou que o antineoplásico oral é de cobertura obrigatória pela Lei 9.656/98.",
+      "porQueImporta": "Pacientes oncológicos com negativa fundada apenas no uso fora da bula podem buscar a cobertura na Justiça, inclusive com liminar, quando há registro na Anvisa e indicação médica fundamentada.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Remédio fora da bula negado pelo plano? O que a Justiça considerou para garantir o tratamento contra o câncer."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão liminar de primeira instância, sujeita a recurso; o STJ e o STF têm critérios próprios para cobertura fora do rol e off-label, e cada caso depende da prova técnica. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470084/plano-de-saude-deve-custear-tratamento-off-label-contra-cancer-de-mama"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt1-bb-terceirizada-insalubridade-tema-1118",
+      "areas": [
+        "trabalhista",
+        "publico"
+      ],
+      "data": "2026-12-08",
+      "titulo": "TRT-1: Banco do Brasil responde por insalubridade de terceirizada mesmo sem prova de falha geral na fiscalização",
+      "resumo": "A 4ª Turma do TRT da 1ª Região reconheceu, por unanimidade, a responsabilidade subsidiária do Banco do Brasil pelo adicional de insalubridade em grau máximo de uma trabalhadora terceirizada que limpava banheiros de grande circulação. Mesmo sem prova suficiente de negligência na fiscalização das obrigações trabalhistas em geral, o colegiado aplicou o item 3 do Tema 1.118 do STF, que atribui à administração pública o dever específico de garantir segurança, higiene e salubridade aos terceirizados.",
+      "porQueImporta": "Órgãos e empresas públicas que contratam terceirizados respondem pelas condições de saúde e segurança no próprio ambiente de trabalho, o que exige cuidado na gestão e na fiscalização desses contratos.",
+      "servicos": [
+        "Auditoria Trabalhista",
+        "Assessoria em Licitações e Contratos Públicos",
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Terceirização no setor público: por que a administração responde pela salubridade do terceirizado, segundo o Tema 1.118 do STF."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma regional, em caso concreto; o Tema 1.118 exige, como regra, prova de falha na fiscalização, e a responsabilização por salubridade é a exceção aplicada aqui. Conteúdo conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470082/bb-respondera-por-adicional-de-insalubridade-de-terceirizada"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjsp-falso-coletivo-casal-reajuste-ans",
       "areas": [
