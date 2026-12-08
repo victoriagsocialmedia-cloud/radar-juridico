@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T13:32:00-03:00",
+  "geradoEm": "2026-12-08T13:41:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "data": "2026-12-15",
-      "rotulo": "Sem decisão do Senado até aqui, vale a alíquota de 11,3% da CBS (TCU)",
+      "rotulo": "Data-limite para o Senado fixar a alíquota da CBS de 2027 (a Agência Senado indica que, sem votação até 22/12, valem provisoriamente os 11,3% do TCU)",
       "area": "tributario",
       "itemId": "tri-cbs"
     },
@@ -481,6 +481,168 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-tjsp-falso-coletivo-casal-reajuste-ans",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-08",
+      "titulo": "Plano empresarial que atendia só um casal é tratado como individual e mensalidade cai",
+      "resumo": "A 4ª Vara Cível do Foro Central de São Paulo considerou \"falso coletivo\" um plano empresarial que cobria apenas o sócio-administrador e a esposa, sem funcionários. A operadora deverá aplicar os índices da ANS para planos individuais e familiares, o que baixa a mensalidade de R$ 9.872,14 para R$ 5.822,92, e devolver de forma simples o que foi pago a mais desde fevereiro de 2023 (processo 4021678-86.2026.8.26.0100).",
+      "porQueImporta": "Quem contratou plano por CNPJ apenas para a família pode estar sujeito a reajustes diferentes dos aplicáveis ao seu caso real, o que justifica revisar o contrato.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Plano de saúde por CNPJ só para a família: o que é o falso coletivo e quais documentos reunir para analisar os reajustes."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de 1º grau, sujeita a recurso, em caso específico; o resultado não se estende automaticamente a outros contratos. Conferida só no Migalhas. O vínculo com o serviço de plano de saúde é sobre contrato e reajuste, não sobre negativa de cobertura.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470046/justica-ve-falso-coletivo-e-reduz-em-41-mensalidade-de-plano-de-casal"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt2-pedido-demissao-nao-alfabetizado",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-08",
+      "titulo": "TRT-2 anula pedido de demissão de trabalhador que só sabia assinar o próprio nome",
+      "resumo": "A 3ª Turma do TRT-2 anulou o pedido de demissão de um carpinteiro não alfabetizado, feito em formulário pronto da empresa, sem testemunhas nem assistência sindical. O colegiado reconheceu a dispensa sem justa causa, com as verbas correspondentes, e reformou a sentença que havia rejeitado a nulidade (processo 1000575-59.2026.5.02.0014).",
+      "porQueImporta": "Empresas precisam garantir que o empregado compreenda o que assina, sobretudo em documentos que encerram o contrato.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Pedido de demissão: cuidados para garantir que o trabalhador entendeu o que assinou."
+      },
+      "oportunidade": 2,
+      "atencao": "Acórdão de TRT, sem notícia de trânsito em julgado; a empregadora direta foi considerada revel. Conferido só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470072/saber-assinar-o-nome-nao-comprova-alfabetizacao-decide-trt-2"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt1-metas-gritos-ponto-horas-extras",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Cobrança de metas com gritos e ponto sem confiabilidade geram condenação no Rio",
+      "resumo": "A 20ª Vara do Trabalho do Rio condenou uma empresa de vestuário a pagar R$ 10 mil por danos morais a uma revisora de peças alvo de gritos e xingamentos na cobrança de metas. Também considerou os controles de ponto não confiáveis e acolheu a jornada informada na ação, com horas extras e reflexos (processo 0100095-18.2026.5.01.0020).",
+      "porQueImporta": "Registro de ponto fiel e preparo das lideranças reduzem dois riscos comuns em ações trabalhistas.",
+      "servicos": [
+        "Reclamação de horas extras"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Controle de ponto que não reflete a jornada real: por que ele pode perder o valor como prova."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de 1º grau, sujeita a recurso. Conferida só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470009/osklen-indenizara-funcionaria-por-gritos-e-palavroes-ao-cobrar-metas"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt2-assedio-festa-empresa",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Festa da empresa também é ambiente de trabalho: abraço sem consentimento gera indenização",
+      "resumo": "A 44ª Vara do Trabalho de São Paulo condenou uma empresa de tecnologia a pagar R$ 45 mil a uma empregada abraçada sem consentimento pelo gerente em uma confraternização. A juíza entendeu que as medidas internas aplicadas ao gestor foram insuficientes e julgou o caso com perspectiva de gênero (processo 1000995-71.2026.5.02.0044).",
+      "porQueImporta": "Em época de confraternizações, o tema pede regras claras de conduta, canal de denúncia e resposta proporcional da empresa.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Confraternização de fim de ano: cuidados que a empresa deve ter para prevenir assédio e como agir se houver relato."
+      },
+      "oportunidade": 3,
+      "atencao": "Sentença de 1º grau, sujeita a recurso. Conferida só no Migalhas. Tratar o tema de forma preventiva, sem expor envolvidos.",
+      "fonte": {
+        "nome": "Migalhas (07/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469972/empresa-pagara-r-45-mil-a-mulher-apos-chefe-abraca-la-sem-permissao"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "agr-tjgo-debito-automatico-credito-rural",
+      "areas": [
+        "agrario"
+      ],
+      "data": "2026-12-01",
+      "titulo": "Justiça de Goiás barra débito automático de crédito rural após produtora revogar autorização",
+      "resumo": "Em liminar, a 2ª Vara Cível de Mara Rosa (GO) mandou o banco cancelar os débitos automáticos de cinco operações de crédito rural de uma pecuarista, não usar o cheque especial para cobrir parcelas e suspender a cobrança por 90 dias. Ela havia revogado a autorização por notificação, após estiagem e redução do rebanho (processo 6209924-97.2026.8.09.0102).",
+      "porQueImporta": "Mostra que a forma de cobrança em conta pode ser discutida junto com o pedido de alongamento da dívida rural.",
+      "servicos": [
+        "Crédito rural: execução, ações revisionais e alongamento"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Parcela do crédito rural debitada direto na conta: o que avaliar quando a safra ou o rebanho não cobrem a dívida."
+      },
+      "oportunidade": 2,
+      "atencao": "Liminar de 1º grau, deferida em parte; o alongamento da dívida ainda não foi julgado. Conferida só no ConJur.",
+      "fonte": {
+        "nome": "ConJur (01/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-01/banco-nao-pode-debitar-credito-rural-em-conta-se-cliente-revoga-autorizacao/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "agr-tjgo-cnib-pequena-propriedade-rural",
+      "areas": [
+        "agrario"
+      ],
+      "data": "2026-11-27",
+      "titulo": "Juiz retira indisponibilidade lançada sobre pequena propriedade rural já reconhecida como impenhorável",
+      "resumo": "A 1ª Vara Cível de Ipameri (GO) revogou a ordem de indisponibilidade de bens que alcançava a fazenda trabalhada por uma família, já declarada impenhorável. Para o juiz, a medida não teria utilidade na execução e só caberia depois de esgotados os meios comuns de cobrança (processo 5583667-52.2018.8.09.0074).",
+      "porQueImporta": "Produtor em execução deve conferir se há restrições registradas sobre área protegida como pequena propriedade rural.",
+      "servicos": [
+        "Crédito rural: execução, ações revisionais e alongamento"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Carrossel"
+        ],
+        "ideia": "Pequena propriedade rural em execução: o que é a impenhorabilidade e que registros vale conferir."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de 1º grau em caso específico, sujeita a recurso; a proteção depende de prova dos requisitos. Conferida só no ConJur.",
+      "fonte": {
+        "nome": "ConJur (27/11/2026)",
+        "url": "https://conjur.com.br/2026-nov-27/bloqueio-na-cnib-e-incompativel-com-protecao-a-pequena-propriedade-rural/"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjgo-uniao-estavel-data-inicio-partilha",
       "areas": [
@@ -2237,7 +2399,7 @@
       ],
       "data": "2026-11-04",
       "titulo": "TCU aprova alíquota de referência da CBS de 11,3% para 2027, acima da estimativa da Fazenda",
-      "resumo": "A matéria segue para o Senado. Sem deliberação até 15/12, vale o percentual do TCU. A Fazenda estima alíquota efetiva média abaixo de 8,5%. O split payment começa facultativo em agosto de 2027, e o governo prepara MP sobre o Imposto Seletivo e PEC para prorrogar o IPI. Em 05/11, o ministro da Fazenda, Dario Durigan, reafirmou que a CBS começa em 1º/01/2027, sem adiamento, e que prazos de multas e de obrigações acessórias poderão ser ampliados; ele também disse que o contribuinte de boa-fé não deve sofrer penalidade, via programa de conformidade ainda sem detalhes.",
+      "resumo": "A matéria segue para o Senado. O Senado tem até 15/12 para fixar a alíquota. Em 08/12, a CAE adiou para 9/12, às 12h, a apresentação do relatório do senador Eduardo Braga. A Fazenda estima alíquota efetiva média abaixo de 8,5%. O split payment começa facultativo em agosto de 2027, e o governo prepara MP sobre o Imposto Seletivo e PEC para prorrogar o IPI. Em 05/11, o ministro da Fazenda, Dario Durigan, reafirmou que a CBS começa em 1º/01/2027, sem adiamento, e que prazos de multas e de obrigações acessórias poderão ser ampliados; ele também disse que o contribuinte de boa-fé não deve sofrer penalidade, via programa de conformidade ainda sem detalhes.",
       "porQueImporta": "Afeta formação de preço e planejamento de 2027 de empresas de todos os portes.",
       "servicos": [
         "Atuação Consultiva"
@@ -2250,7 +2412,7 @@
         "ideia": "CBS 2027: por que a alíquota pode ser maior do que o governo disse e o que preparar agora."
       },
       "oportunidade": 3,
-      "atencao": "Fonte é newsletter jurídica. Conferir a decisão do TCU antes de citar percentuais. O início em jan/2027 e a fala sobre boa-fé foram conferidos só em portais secundários (BPMoney, 05/11; AmdJus, 09/11); a matéria do g1 de 11/11 ('Receita confirma início da CBS') não pôde ser aberta e não há ato oficial conferido. Não tratar a ausência de multa como regra em vigor. Atualização: a CAE do Senado pautou para 8/12, às 10h, a análise do cálculo do TCU (11,3468%, arredondado para 11,3%) e do redutor de 44,2% para compras públicas; o relator, senador Eduardo Braga, prevê concluir até 9/12, e o texto ainda precisa ir ao Plenário até 15/12 (Migalhas, 07/12/2026). Há diferença entre fontes sobre a data: a Capital Aberto (04/12) indica que o percentual do TCU valeria provisoriamente se o Senado não decidir até 22/12; conferir antes de citar.",
+      "atencao": "Fonte é newsletter jurídica. Conferir a decisão do TCU antes de citar percentuais. O início em jan/2027 e a fala sobre boa-fé foram conferidos só em portais secundários (BPMoney, 05/11; AmdJus, 09/11); a matéria do g1 de 11/11 ('Receita confirma início da CBS') não pôde ser aberta e não há ato oficial conferido. Não tratar a ausência de multa como regra em vigor. Atualização (08/12): segundo a Agência Senado, a CAE adiou a análise para 9/12 e, se o Senado não votar a proposta até 22/12, os 11,3% sugeridos pelo TCU valem provisoriamente; o InfoMoney cita 15/12 como data para prevalecer o percentual. Conferir antes de citar. Braga considera a alíquota alta; não há percentual definido. Fonte: https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
       "fonte": {
         "nome": "Expresso Tributário FCR (04/11)",
         "url": "https://news.fcrlaw.com.br/expresso/expresso-tributario-04-11-2026/"
