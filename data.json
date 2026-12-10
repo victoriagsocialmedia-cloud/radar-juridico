@@ -1,13 +1,7 @@
 {
-  "geradoEm": "2026-12-10T07:35:00-03:00",
+  "geradoEm": "2026-12-10T07:41:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
-    {
-      "data": "2026-12-09",
-      "rotulo": "Fim da consulta pública da Receita sobre produtos da Zona Franca de Manaus que seguirão com IPI em 2027",
-      "area": "tributario",
-      "itemId": "tri-rfb-consulta-ipi-zfm-2027"
-    },
     {
       "data": "2026-12-10",
       "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp (data específica da DSI foi alterada em 01/12; conferir)",
@@ -15,8 +9,14 @@
       "itemId": "adu-desligamento-di-dsi-dez2026"
     },
     {
+      "data": "2026-12-13",
+      "rotulo": "Fim da consulta pública da Receita sobre tributação mínima de altas rendas e de lucros e dividendos",
+      "area": "tributario",
+      "itemId": "tri-rfb-consulta-altas-rendas-dividendos"
+    },
+    {
       "data": "2026-12-15",
-      "rotulo": "Sem convenção ou acordo coletivo até aqui, a jornada de 42 h pode ser distribuída em cinco dias de 8h24 (decisão de Dino, sujeita a referendo)",
+      "rotulo": "Sem convenção ou acordo coletivo até aqui, a jornada de 42 h pode ser distribuída em cinco dias de 8h24 (liminar de Dino, mantida até o julgamento de mérito)",
       "area": "trabalhista",
       "itemId": "tra-6x1"
     },
@@ -2657,7 +2657,7 @@
         "ideia": "CBS de 10,5% aprovada: o que muda no preço e nos contratos da sua empresa a partir de janeiro."
       },
       "oportunidade": 3,
-      "atencao": "Resolução aprovada e ainda pendente de promulgação; conferir a publicação antes de tratar como norma em vigor. Números de alíquota padrão para 2027 (10,4%) e da estimativa de inadimplência (12,5% do relator contra 15,9% do TCU) vieram de portais (JOTA, InfoMoney, Migalhas); conferir antes de citar. A fala da Fazenda sobre ausência de multa para contribuinte de boa-fé não é regra em vigor.",
+      "atencao": "Resolução (PRS 76/2026) aprovada e ainda pendente de promulgação; conferir a publicação antes de tratar como norma em vigor. A Agência Senado confirma alíquota-padrão de 10,4% em 2027 (desconto de 0,1 ponto pelo IBS). 10,5% é a referência, há regimes reduzidos e específicos. A fala da Fazenda sobre ausência de multa para contribuinte de boa-fé não é regra em vigor.",
       "fonte": {
         "nome": "Agência Senado (09/12)",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
@@ -4468,7 +4468,7 @@
         "ideia": "Fim da DI em 10/12: o que o importador precisa resolver antes da migração total para a Duimp."
       },
       "oportunidade": 3,
-      "atencao": "Parte do cronograma de dezembro está numa tabela em imagem, não conferida; as regras de 10/12 foram conferidas no texto da página. Atualização (08/12): o histórico da página registra, em 01/12, alteração da data de desligamento da DSI-Eletrônica; a nova data está em tabela não conferida. O texto segue citando 10/12 como desligamento final. Confirmar a data da DSI antes de publicar.",
+      "atencao": "Parte do cronograma de dezembro está numa tabela em imagem, não conferida; as regras de 10/12 foram conferidas no texto da página. Atualização (08/12): o histórico da página registra, em 01/12, alteração da data de desligamento da DSI-Eletrônica; a nova data está em tabela não conferida. O texto segue citando 10/12 como desligamento final. Confirmar a data da DSI antes de publicar. Conferência em 10/12: o texto do cronograma lido não registra adiamento da data.",
       "fonte": {
         "nome": "Portal Único Siscomex (atualizado em 16/11/2026)",
         "url": "https://www.gov.br/siscomex/pt-br/programa-portal-unico/cronograma-de-desligamento-di"
@@ -6150,6 +6150,256 @@
       "fonte": {
         "nome": "ConJur (07/12/2026)",
         "url": "https://conjur.com.br/2026-dez-07/caso-do-senai-faz-stj-divergir-sobre-cobranca-de-contribuicoes-parafiscais/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-portaria-rfb-767-transacao",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-08",
+      "titulo": "Receita amplia opções da transação tributária no contencioso administrativo (Portaria RFB 767)",
+      "resumo": "A Portaria RFB 767/2026 alterou as regras da transação de débitos em discussão administrativa. Segundo a Receita, créditos reconhecidos por decisão judicial definitiva podem ser usados para quitar débitos transacionados, e a modalidade simplificada passa a abranger débitos entre R$ 1 milhão e R$ 10 milhões.",
+      "porQueImporta": "Muda as alternativas de quem tem autuação em discussão e avalia negociar em vez de seguir litigando.",
+      "servicos": [
+        "Contencioso Tributário Administrativo",
+        "Atuação Consultiva",
+        "Recuperação de Crédito"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Autuação em discussão: o que mudou nas opções de transação com a Receita."
+      },
+      "oportunidade": 2,
+      "atencao": "A notícia não informa prazo de adesão nem vigência; conferir o texto da portaria. Não confundir com os Editais 9 e 10, que têm item próprio.",
+      "fonte": {
+        "nome": "Receita Federal (08/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-rfb-consulta-altas-rendas-dividendos",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-08",
+      "titulo": "Receita prorroga até 13/12 consulta sobre tributação mínima de altas rendas e de lucros e dividendos",
+      "resumo": "A Receita Federal estendeu de 9 para 13 de dezembro o prazo da consulta pública sobre a minuta de instrução normativa que regulamenta a tributação mínima do IRPF sobre altas rendas e a tributação de lucros e dividendos, no País e no exterior, prevista na Lei 15.270/2025.",
+      "porQueImporta": "Sócios, empresas que distribuem lucros e contadores ainda podem enviar contribuições antes de a norma ser publicada.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Stories",
+          "Estático"
+        ],
+        "ideia": "Lucros e dividendos: o que está em consulta pública e até quando é possível opinar."
+      },
+      "oportunidade": 2,
+      "atencao": "É minuta em consulta, não a regra final. O novo prazo cai num domingo.",
+      "fonte": {
+        "nome": "Receita Federal (08/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-pl-6155-cide-digital-csll-bancos",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-09",
+      "titulo": "Câmara aprova Cide-Digital de 5% e aumento da CSLL dos bancos; projeto vai ao Senado",
+      "resumo": "A Câmara aprovou em 9/12 o substitutivo ao PL 6.155/2026, que cria contribuição de 5% sobre a receita bruta de grandes empresas de tecnologia e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027. A alíquota mínima de IRPF para produtores rurais de renda mais alta foi retirada pelo relator.",
+      "porQueImporta": "Setores afetados precisam acompanhar o Senado para planejar 2027.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "O que a Câmara aprovou e o que ainda depende do Senado antes de valer."
+      },
+      "oportunidade": 1,
+      "atencao": "Ainda não é lei: o Senado pode alterar ou rejeitar. Manter tom informativo, sem juízo político.",
+      "fonte": {
+        "nome": "Agência Senado (10/12/2026)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "adm-tjsp-concurso-teste-fisico-sem-lei",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-01",
+      "titulo": "TJ-SP: candidato não pode ser eliminado em teste físico sem previsão em lei",
+      "resumo": "A 2ª Turma Recursal de Fazenda Pública do TJ-SP manteve, por unanimidade, a volta de um candidato a agente de trânsito de São Vicente ao concurso do qual saiu no teste de aptidão física. A lei municipal do cargo exigia apenas ensino médio e habilitação, e o edital não podia criar etapa eliminatória por conta própria.",
+      "porQueImporta": "Candidatos eliminados em fases não previstas na lei do cargo podem ter base para questionar o resultado.",
+      "servicos": [
+        "Concurso Público"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "O edital pode tudo? Quando uma etapa do concurso precisa estar prevista em lei."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão em caso concreto (processo 1003293-29.2026.8.26.0590), sem efeito vinculante; não garante nomeação nem dispensa as demais etapas. Conferido só no ConJur.",
+      "fonte": {
+        "nome": "ConJur (01/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-01/candidato-nao-pode-ser-eliminado-de-concurso-por-teste-fisico-nao-previsto-em-lei/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-jornada-12h-coordenadora-dano-existencial",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-09",
+      "titulo": "TST mantém dano existencial para coordenadora com jornadas de mais de 12 horas",
+      "resumo": "A 3ª Turma do TST manteve, por maioria, indenização de R$ 5 mil a uma coordenadora pedagógica que trabalhava habitualmente das 7h às 19h30, com intervalo reduzido e, em alguns dias, até mais tarde. Um ministro divergiu por entender que faltava prova de prejuízo à convivência social.",
+      "porQueImporta": "Mostra que o excesso habitual de jornada pode gerar indenização além das horas extras, mas o tema ainda divide ministros.",
+      "servicos": [
+        "Reclamação de horas extras",
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Jornada longa todos os dias: quando o problema vai além da hora extra."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma, com divergência (processo 0001226-32.2015.5.09.0004); não é automática para qualquer jornada longa. Conferido só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (09/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470138/jornada-de-12h-de-coordenadora-escolar-gera-dano-existencial-ministros-do-tst-divergem"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pen-stj-agio-interno-absolvicao",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-05",
+      "titulo": "STJ: amortização de ágio interno, sem ocultação ao Fisco e antes da proibição legal, não é crime tributário",
+      "resumo": "Por 4 a 1, a 5ª Turma do STJ concedeu habeas corpus (HC 1.045.629) e absolveu réu condenado por crime contra a ordem tributária em operação de 2007 e 2008. Prevaleceu o entendimento de que não havia vedação legal à época, não houve omissão ou falsificação e o dolo não foi demonstrado.",
+      "porQueImporta": "Reforça que a glosa fiscal de um planejamento não basta, sozinha, para caracterizar crime.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Consultoria para Regularização Tributária e Redução de Riscos Penais"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Autuação não é sinônimo de crime: o que diferencia divergência fiscal de fraude."
+      },
+      "oportunidade": 2,
+      "atencao": "Caso concreto, sem efeito vinculante; a Lei 12.973/2014 passou a vedar o ágio interno. Conferido só no ConJur.",
+      "fonte": {
+        "nome": "ConJur (05/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-05/stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pen-operacao-forro-falso-al",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-10",
+      "titulo": "Operação Forro Falso apura sonegação de ICMS no comércio de PVC em AL, SP e PE",
+      "resumo": "O Ministério Público de Alagoas cumpre 31 mandados de busca em três estados em investigação sobre sonegação de ICMS, lavagem de dinheiro e falsidade ideológica no comércio de forros de PVC. Os débitos inscritos em dívida ativa somam cerca de R$ 21,2 milhões, e a apuração cita triangulação fiscal e empresa de fachada.",
+      "porQueImporta": "Remessas sem circulação real de mercadoria e meios de pagamento em nome de outra empresa estão entre os sinais investigados, tema de prevenção para negócios e contadores.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Representação em Investigações sobre Fraudes em Notas Fiscais Eletrônicas",
+        "Consultoria para Regularização Tributária e Redução de Riscos Penais"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Triangulação de notas: sinais de risco que a empresa deve revisar, sem citar investigados."
+      },
+      "oportunidade": 2,
+      "atencao": "Investigação em andamento, com presunção de inocência; não citar nomes. Conferido em portais locais (Cada Minuto e GazetaWeb), sem o comunicado oficial do MPAL.",
+      "fonte": {
+        "nome": "Cada Minuto (10/12/2026)",
+        "url": "https://www.cadaminuto.com.br/noticia/2026/12/10/esquema-de-sonegacao-de-r-21-milhoes-no-comercio-de-pvc-e-alvo-de-operacao-do-mpal-em-al-sp-e-pe"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tjpr-plano-aposentado-paridade",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-09",
+      "titulo": "TJ/PR reduz mensalidade de plano de saúde de aposentado com base na paridade com os ativos",
+      "resumo": "Em decisão liminar, desembargador da 9ª Câmara Cível do TJ/PR reduziu a mensalidade individual de um aposentado e da esposa de R$ 2.832,25 para R$ 321,78, mais coparticipações. A decisão se apoia no Tema 1.034 do STJ, sobre igualdade de condições entre ativos e inativos no plano mantido após a aposentadoria.",
+      "porQueImporta": "Quem se aposentou e manteve o plano da empresa pode conferir se paga em condições compatíveis com as dos ativos.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Aposentou e a mensalidade disparou? O que é a paridade com os empregados ativos."
+      },
+      "oportunidade": 2,
+      "atencao": "Liminar em caso específico (processo 0172042-29.2026.8.16.0000), sujeita a revisão; paridade não significa o mesmo valor em todos os casos. O vínculo com o serviço é de plano de saúde, não de negativa de cobertura em sentido estrito. Conferido só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (09/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470106/tj-pr-desembargador-reduz-em-88-valor-de-plano-de-saude-de-aposentado"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-fpm-1o-decendio-dez2026",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-08",
+      "titulo": "FPM de 10/12 deve somar R$ 18,1 bilhões, com o adicional de 1% de dezembro",
+      "resumo": "O repasse previsto para 10/12 reúne R$ 7,3 bilhões da parcela regular e R$ 10,7 bilhões do adicional de 1%, segundo levantamento divulgado pelo Brasil 61 com dados do Tesouro. Até 7/12, cinco municípios estavam com o repasse bloqueado por pendências.",
+      "porQueImporta": "É o momento de gestores conferirem o crédito e regularizarem pendências que bloqueiam o repasse.",
+      "servicos": [
+        "Ação de Revisão dos Repasses do FPM",
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "FPM de dezembro: o que conferir no crédito e quais pendências podem bloquear o repasse."
+      },
+      "oportunidade": 2,
+      "atencao": "Valores são previsão divulgada pela imprensa; conferir o crédito efetivo no Tesouro Nacional.",
+      "fonte": {
+        "nome": "Brasil 61 (08/12/2026)",
+        "url": "https://brasil61.com/n/fpm-municipios-recebem-r-18-1-bilhoes-no-primeiro-decendio-de-dezembro-bras2617577"
       },
       "confianca": "secundaria"
     }
