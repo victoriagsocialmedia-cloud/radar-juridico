@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T13:31:00-03:00",
+  "geradoEm": "2026-12-10T13:42:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -13,6 +13,12 @@
       "rotulo": "Fim da consulta pública da Receita sobre tributação mínima de altas rendas e de lucros e dividendos",
       "area": "tributario",
       "itemId": "tri-rfb-consulta-altas-rendas-dividendos"
+    },
+    {
+      "data": "2026-12-14",
+      "rotulo": "Fim da consulta pública da Receita sobre produtos que seguirão com IPI em 2027 por causa da Zona Franca de Manaus (prazo prorrogado)",
+      "area": "tributario",
+      "itemId": "tri-rfb-consulta-ipi-zfm-2027"
     },
     {
       "data": "2026-12-15",
@@ -475,6 +481,114 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-rfb-operacao-nafta-ii",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-09",
+      "titulo": "Operação Nafta II: Receita alerta sobre R$ 1,18 bilhão em pedidos de ressarcimento de PIS/Cofins",
+      "resumo": "A Receita Federal iniciou a segunda fase da Operação Nafta, voltada a pedidos de ressarcimento de créditos presumidos de PIS/Pasep e Cofins feitos por empresas sem atividade de central petroquímica ou indústria química. Foram identificados cerca de 3,4 mil pedidos, de aproximadamente 668 contribuintes. As empresas foram comunicadas para revisar pedidos e declarações de compensação, com possibilidade de correção voluntária.",
+      "porQueImporta": "Quem mantiver pedidos sem respaldo pode ter o ressarcimento negado e a compensação não homologada, com cobrança dos débitos, multa e juros.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Administrativo"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Recebeu aviso da Receita sobre crédito de PIS/Cofins? O que revisar antes que vire cobrança."
+      },
+      "oportunidade": 2,
+      "atencao": "A página oficial foi lida em parte e o trecho conferido não informa prazo para regularização.",
+      "fonte": {
+        "nome": "Receita Federal (09/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/operacao-nafta-ii-identifica-r-1-18-bilhao-em-pedidos-de-ressarcimento-sem-respaldo-nas-atividades-exercidas-pelos-contribuintes"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-pgfn-ibs-cbs-fora-base-ipi",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-09",
+      "titulo": "PGFN conclui que IBS e CBS não entram na base de cálculo do IPI",
+      "resumo": "Parecer da PGFN, aprovado pelo ministro da Fazenda, entende que IBS e CBS, calculados por fora, não integram a base do IPI por falta de previsão expressa. Com isso, os procuradores ficam dispensados de contestar e recorrer em ações sobre o tema, nos limites do parecer. O entendimento não se estende a ICMS e ISS.",
+      "porQueImporta": "Reduz uma dúvida da transição da reforma para indústrias que seguirão sujeitas ao IPI a partir de 2027 e para quem discute o tema na Justiça.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Reforma tributária na nota: por que IBS e CBS ficam fora da base do IPI."
+      },
+      "oportunidade": 2,
+      "atencao": "É parecer da Fazenda, não decisão judicial. Conferido só no Migalhas; o texto do parecer não foi aberto.",
+      "fonte": {
+        "nome": "Migalhas (09/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470154/pgfn-afasta-inclusao-de-ibs-e-cbs-da-base-de-calculo-do-ipi"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-acidente-material-improvisado",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-09",
+      "titulo": "TST: hospital responde por acidente de técnica de enfermagem que improvisou material em falta",
+      "resumo": "O TST reconheceu, por unanimidade, a responsabilidade de um hospital por corte sofrido por técnica de enfermagem ao improvisar um espaçador inalatório com frasco de soro e bisturi. O tribunal regional havia entendido que a culpa era só da trabalhadora; o TST afastou essa conclusão com base no dever de cautela do empregador. O processo volta ao TRT para exame dos demais pontos.",
+      "porQueImporta": "Reforça que a falta de material ou equipamento adequado pode pesar contra a empresa mesmo quando o empregado foge do protocolo.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Faltou material e o empregado improvisou: de quem é a responsabilidade pelo acidente?"
+      },
+      "oportunidade": 2,
+      "atencao": "Não encerra o processo, que ainda volta ao TRT (processo 0000766-15.2023.5.05.0024). Conferido só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (09/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470165/tst-hospital-responde-por-acidente-de-tecnica-que-improvisou-material"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-stf-consulta-previa-indigenas-obras",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-09",
+      "titulo": "STF valida consulta prévia a povos indígenas em obras e medidas que os afetem",
+      "resumo": "O Plenário do STF julgou improcedente, por unanimidade, a ADI 5.905, de Roraima, contra a incorporação da Convenção 169 da OIT. A consulta prévia é constitucional, mas, em regra, não exige consentimento nem dá poder de veto: o poder público decide, desde que considere as manifestações e fundamente. O tribunal não fixou um procedimento específico para a consulta.",
+      "porQueImporta": "Estados e municípios que planejam obras com impacto direto sobre comunidades indígenas precisam prever a consulta e registrar a fundamentação da decisão.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Obra pública que afeta comunidade indígena: o que o gestor precisa fazer antes de decidir."
+      },
+      "oportunidade": 1,
+      "atencao": "Acórdão não conferido. Conferido só no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (09/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470104/stf-valida-exigencia-de-consulta-previa-a-indigenas-em-obras-publicas"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-stj-foro-agencia-acao-contra-banco",
       "areas": [
@@ -1308,9 +1422,9 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-12-01",
-      "titulo": "Receita abre até 9/12 consulta pública sobre produtos que seguirão com IPI a partir de 2027 por causa da Zona Franca de Manaus",
-      "resumo": "A Receita Federal divulgou listas preliminares de produtos incentivados da Zona Franca de Manaus que continuarão com alíquota de IPI a partir de 1º/1/2027, quando o imposto passa a ter alíquota zero para os demais, e de novos ex-tarifários relacionados. As contribuições podem ser enviadas de 1º a 9 de dezembro.",
+      "data": "2026-12-08",
+      "titulo": "Receita prorroga até 14/12 consulta pública sobre produtos que seguirão com IPI em 2027 por causa da Zona Franca de Manaus",
+      "resumo": "A Receita Federal divulgou listas preliminares de produtos incentivados da Zona Franca de Manaus que continuarão com alíquota de IPI a partir de 1º/1/2027, quando o imposto passa a ter alíquota zero para os demais, e de novos ex-tarifários relacionados. O prazo para enviar contribuições, que terminaria em 9 de dezembro, foi prorrogado para 14 de dezembro.",
       "porQueImporta": "Indústrias e importadores de produtos com similar fabricado na Zona Franca podem verificar se seus itens aparecem nas listas e enviar contribuições dentro do prazo.",
       "servicos": [
         "Atuação Consultiva"
@@ -1325,8 +1439,8 @@
       "oportunidade": 3,
       "atencao": "A consulta não tem efeito jurídico e as listas podem mudar. A página oficial foi lida em parte; os anexos com as listas não foram abertos.",
       "fonte": {
-        "nome": "Receita Federal (01/12/2026)",
-        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+        "nome": "Receita Federal (08/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027"
       },
       "confianca": "primaria"
     },
