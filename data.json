@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T07:41:00-03:00",
+  "geradoEm": "2026-12-10T10:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -475,6 +475,60 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-tjsp-reembolso-cnes-clinica",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-10",
+      "titulo": "TJ-SP: falta de registro da clínica no CNES não justifica negar reembolso do plano de saúde",
+      "resumo": "A 6ª Turma do Núcleo 4.0 do TJ-SP manteve a condenação de uma operadora a restituir R$ 30,5 mil a uma beneficiária que pagou por uma ablação por radiofrequência para tratar câncer, depois da recusa do plano. A negativa se apoiava na falta de inscrição do estabelecimento no Cadastro Nacional de Estabelecimentos de Saúde. O colegiado entendeu que esse cadastro tem função informativa e não impede o reembolso.",
+      "porQueImporta": "Quem teve reembolso recusado por exigência cadastral da clínica pode revisar a justificativa da operadora com os comprovantes em mãos.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Reembolso negado pelo plano: quais documentos guardar e o que pedir por escrito à operadora."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de um caso específico (AC 1019802-90.2025.8.26.0001), não vinculante. Conferida só no ConJur; o acórdão não foi aberto.",
+      "fonte": {
+        "nome": "ConJur (10/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-10/plano-de-saude-nao-pode-negar-reembolso-por-falta-de-cnes-da-clinica"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-jeba-viuva-plano-minimo-beneficiarios",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-08",
+      "titulo": "Liminar na Bahia mantém plano de viúva apesar de cláusula que exige dois beneficiários",
+      "resumo": "A 10ª Vara do Sistema dos Juizados Especiais do Consumidor de Salvador determinou, em liminar, que a operadora mantenha o plano coletivo empresarial de uma viúva após a morte do sócio titular. A empresa alegava cancelamento automático porque o contrato exigia ao menos dois beneficiários. A cobertura fica condicionada ao pagamento regular das mensalidades.",
+      "porQueImporta": "Famílias em planos empresariais pequenos podem receber aviso de cancelamento após a morte do titular e precisam conhecer as regras de permanência antes de aceitar o encerramento.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Plano empresarial familiar e morte do titular: o que conferir no contrato e no aviso de cancelamento."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão liminar de primeiro grau (processo 0250560-36.2026.8.05.0001), sujeita a revisão. Conferida só no Migalhas; a íntegra não foi aberta.",
+      "fonte": {
+        "nome": "Migalhas (08/12/2026)",
+        "url": "https://migalhas.com.br/quentes/470099/amil-deve-manter-plano-de-saude-de-viuva-mesmo-com-uma-beneficiaria"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tri-stj-tema-1427-odontologia-hospitalar",
       "areas": [
@@ -4282,10 +4336,10 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-11-17",
-      "titulo": "Substitutivo ao PLP 299/26 no Senado amplia o corte de incentivos fiscais e prevê limitar o uso de créditos tributários",
-      "resumo": "O substitutivo do senador Eduardo Braga reduz de 90% para 80% o aproveitamento de incentivos, ampliando o corte linear da LC 224/25, e autoriza o Executivo a reduzir, por ato próprio, o volume de créditos usados na compensação de tributos federais. Segundo levantamento de escritório citado pela Migalhas, o corte atinge sobretudo IRPJ, CSLL, Imposto de Importação e contribuição previdenciária. Se aprovado e sancionado em 2026, o IRPJ seria afetado a partir de 1º/01/2027.",
-      "porQueImporta": "Empresas com incentivos fiscais ou créditos acumulados podem ter carga maior e menos liquidez em 2027, o que justifica mapear benefícios e simular efeitos antes da votação.",
+      "data": "2026-11-24",
+      "titulo": "LC 239/2026 é sancionada: corta mais incentivos fiscais e permite limitar a compensação de créditos",
+      "resumo": "O PLP 299/2026 foi aprovado pelo Congresso e publicado em 24/11 como Lei Complementar 239/2026, sem vetos. Segundo a Agência Câmara, o corte de incentivos fiscais passa de 10% para 20%, de modo que a empresa fica com 80% do benefício. A lei também permite que o Executivo, por decreto e nas condições de contingenciamento, reduza o uso de créditos na compensação de tributos federais, com ressalva para créditos de PIS e Cofins usados para pagar a CBS.",
+      "porQueImporta": "Empresas com incentivos fiscais ou créditos acumulados precisam revisar benefícios, fluxo de compensação e projeções de caixa para 2027.",
       "servicos": [
         "Atuação Consultiva",
         "Recuperação de Crédito"
@@ -4295,15 +4349,15 @@
           "Carrossel",
           "Reels"
         ],
-        "ideia": "Incentivos e créditos tributários em risco em 2027: o que a empresa pode mapear agora."
+        "ideia": "Ajuste fiscal virou lei: o que a empresa precisa mapear sobre incentivos e créditos antes de 2027."
       },
       "oportunidade": 3,
-      "atencao": "Projeto em tramitação; o texto pode mudar no Congresso. Só a matéria da Migalhas (fonte secundária, com análise de escritório) foi conferida; o texto do substitutivo não foi aberto.",
+      "atencao": "Conferido em notícias oficiais da Câmara e do Senado (24/11); o texto da lei não foi aberto. As datas de início dos efeitos variam e devem ser conferidas no texto publicado. A limitação das compensações depende de ato do Executivo.",
       "fonte": {
-        "nome": "Migalhas (17/11)",
-        "url": "https://www.migalhas.com.br/quentes/468660/para-escritorio-projeto-reduz-incentivos-fiscais-e-limita-creditos"
+        "nome": "Agência Câmara (24/11/2026)",
+        "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
       },
-      "confianca": "secundaria"
+      "confianca": "primaria"
     },
     {
       "id": "adu-mp-1399-imposto-seletivo",
