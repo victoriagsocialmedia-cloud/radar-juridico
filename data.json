@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T16:40:00-03:00",
+  "geradoEm": "2026-12-10T07:35:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -13,12 +13,6 @@
       "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp (data específica da DSI foi alterada em 01/12; conferir)",
       "area": "aduaneiro",
       "itemId": "adu-desligamento-di-dsi-dez2026"
-    },
-    {
-      "data": "2026-12-15",
-      "rotulo": "Data-limite para o Senado fixar a alíquota da CBS de 2027 (a Agência Senado indica que, sem votação até 22/12, valem provisoriamente os 11,3% do TCU)",
-      "area": "tributario",
-      "itemId": "tri-cbs"
     },
     {
       "data": "2026-12-15",
@@ -481,6 +475,118 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-stj-tema-1427-odontologia-hospitalar",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-09",
+      "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas e reduz a base presumida de IRPJ e CSLL (Tema 1.427)",
+      "resumo": "A 1ª Seção do STJ decidiu, por unanimidade e sob o rito dos repetitivos, que serviços odontológicos com procedimentos cirúrgicos se enquadram como serviços hospitalares. Com isso, a presunção de lucro cai para 8% (IRPJ) e 12% (CSLL). Consultas e tratamentos odontológicos simples continuam no percentual de 32%.",
+      "porQueImporta": "Clínicas odontológicas no lucro presumido que fazem cirurgias podem reduzir a carga tributária e avaliar a recuperação do que pagaram a mais.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Recuperação de Crédito",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Clínica odontológica que faz cirurgia pode pagar menos IR: o que o STJ decidiu no Tema 1.427."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferir o acórdão e a tese fixada antes de citar números ou prazos de recuperação.",
+      "fonte": {
+        "nome": "Migalhas (09/12)",
+        "url": "https://www.migalhas.com.br/quentes/470205/stj-reduz-tributacao-de-cirurgias-odontologicas"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stj-tema-1362-irpj-csll-habilitacao",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-09",
+      "titulo": "IRPJ e CSLL sobre créditos reconhecidos na Justiça incidem na habilitação pela Receita, decide STJ (Tema 1.362)",
+      "resumo": "Em recurso repetitivo relatado pelo ministro Teodoro Silva Santos, a 1ª Seção do STJ definiu que créditos tributários ilíquidos reconhecidos por decisão transitada em julgado entram na base do IRPJ e da CSLL no momento em que a Receita Federal defere a habilitação do crédito.",
+      "porQueImporta": "Orienta quando a empresa que venceu ação tributária deve oferecer o crédito à tributação, evitando autuação por recolhimento no período errado.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Recuperação de Crédito"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Ganhou ação tributária? Saiba em que momento o crédito passa a pagar IR e CSLL."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferir o acórdão e a redação da tese antes de citar.",
+      "fonte": {
+        "nome": "Migalhas (09/12)",
+        "url": "https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stj-pis-cofins-insumos-aliquota-zero",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-09",
+      "titulo": "STJ afasta crédito de PIS/Cofins sobre insumos adquiridos com alíquota zero",
+      "resumo": "Por maioria, a 1ª Seção do STJ, em embargos de divergência no REsp 2.134.586 (relator ministro Paulo Sérgio Domingues), distinguiu isenção de alíquota zero e afastou a equiparação para fins de creditamento. Ficou vencida a ministra Maria Thereza de Assis Moura.",
+      "porQueImporta": "Decisão desfavorável ao contribuinte: empresas que tomam ou pretendem tomar esses créditos precisam revisar a estratégia e o risco de autuação.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Insumo com alíquota zero não gera crédito de PIS/Cofins, decide STJ: o que revisar na sua apuração."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferir o acórdão antes de citar; avaliar caso a caso processos em curso.",
+      "fonte": {
+        "nome": "Migalhas (09/12)",
+        "url": "https://www.migalhas.com.br/quentes/470197/stj-afasta-credito-de-pis-cofins-sobre-insumos-com-aliquota-zero"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-611a-jornada-insalubre-inconvencional",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-09",
+      "titulo": "TST afasta norma da reforma trabalhista que permite ampliar jornada insalubre por negociação coletiva sem aval prévio",
+      "resumo": "A 3ª Turma do TST, por unanimidade e com relatoria do ministro Alberto Balazeiro, declarou inconvencional o art. 611-A, XIII, da CLT, que admite a prorrogação de jornada em ambiente insalubre por norma coletiva sem licença prévia da autoridade competente. O colegiado apontou contrariedade à Convenção 155 da OIT e ao Protocolo de San Salvador. O tema deve ser levado ao Pleno do TST.",
+      "porQueImporta": "Empresas com acordos que ampliam jornada em ambiente insalubre podem ter cláusulas questionadas e passivo de horas extras.",
+      "servicos": [
+        "Auditoria Trabalhista",
+        "Negociação Sindical"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Seu acordo coletivo amplia jornada em local insalubre? O que a nova decisão do TST muda."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma, ainda sem posição do Pleno; não tratar como entendimento consolidado.",
+      "fonte": {
+        "nome": "Migalhas (09/12)",
+        "url": "https://www.migalhas.com.br/quentes/470153/tst-afasta-norma-que-permite-ampliar-jornada-insalubre-sem-aval-previo"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "emp-tjsp-franquia-fundo-publicidade-documentos",
       "areas": [
@@ -2536,10 +2642,10 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-11-04",
-      "titulo": "TCU aprova alíquota de referência da CBS de 11,3% para 2027, acima da estimativa da Fazenda",
-      "resumo": "A matéria segue para o Senado. O Senado tem até 15/12 para fixar a alíquota. Em 08/12, a CAE adiou para 9/12, às 12h, a apresentação do relatório do senador Eduardo Braga. A Fazenda estima alíquota efetiva média abaixo de 8,5%. O split payment começa facultativo em agosto de 2027, e o governo prepara MP sobre o Imposto Seletivo e PEC para prorrogar o IPI. Em 05/11, o ministro da Fazenda, Dario Durigan, reafirmou que a CBS começa em 1º/01/2027, sem adiamento, e que prazos de multas e de obrigações acessórias poderão ser ampliados; ele também disse que o contribuinte de boa-fé não deve sofrer penalidade, via programa de conformidade ainda sem detalhes.",
-      "porQueImporta": "Afeta formação de preço e planejamento de 2027 de empresas de todos os portes.",
+      "data": "2026-12-09",
+      "titulo": "Senado aprova alíquota de referência da CBS de 10,5% para 2027, abaixo dos 11,3% sugeridos pelo TCU",
+      "resumo": "Em 09/12, a CAE aprovou o relatório do senador Eduardo Braga e, no mesmo dia, o Plenário do Senado aprovou em votação simbólica a resolução que fixa em 10,5% a alíquota de referência da CBS para 2027. O texto segue para promulgação. O TCU havia sugerido 11,3% em novembro. O novo tributo começa em 1º/01/2027; o split payment entra de forma facultativa em agosto de 2027.",
+      "porQueImporta": "Define o percentual que empresas de todos os portes vão usar para formar preço, revisar contratos e planejar o caixa de 2027.",
       "servicos": [
         "Atuação Consultiva"
       ],
@@ -2548,15 +2654,15 @@
           "Carrossel",
           "Reels"
         ],
-        "ideia": "CBS 2027: por que a alíquota pode ser maior do que o governo disse e o que preparar agora."
+        "ideia": "CBS de 10,5% aprovada: o que muda no preço e nos contratos da sua empresa a partir de janeiro."
       },
       "oportunidade": 3,
-      "atencao": "Fonte é newsletter jurídica. Conferir a decisão do TCU antes de citar percentuais. O início em jan/2027 e a fala sobre boa-fé foram conferidos só em portais secundários (BPMoney, 05/11; AmdJus, 09/11); a matéria do g1 de 11/11 ('Receita confirma início da CBS') não pôde ser aberta e não há ato oficial conferido. Não tratar a ausência de multa como regra em vigor. Atualização (08/12): segundo a Agência Senado, a CAE adiou a análise para 9/12 e, se o Senado não votar a proposta até 22/12, os 11,3% sugeridos pelo TCU valem provisoriamente; o InfoMoney cita 15/12 como data para prevalecer o percentual. Conferir antes de citar. Braga considera a alíquota alta; não há percentual definido. Fonte: https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+      "atencao": "Resolução aprovada e ainda pendente de promulgação; conferir a publicação antes de tratar como norma em vigor. Números de alíquota padrão para 2027 (10,4%) e da estimativa de inadimplência (12,5% do relator contra 15,9% do TCU) vieram de portais (JOTA, InfoMoney, Migalhas); conferir antes de citar. A fala da Fazenda sobre ausência de multa para contribuinte de boa-fé não é regra em vigor.",
       "fonte": {
-        "nome": "Expresso Tributário FCR (04/11)",
-        "url": "https://news.fcrlaw.com.br/expresso/expresso-tributario-04-11-2026/"
+        "nome": "Agência Senado (09/12)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
       },
-      "confianca": "secundaria"
+      "confianca": "primaria"
     },
     {
       "id": "tri-tema-1364",
