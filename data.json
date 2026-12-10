@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T16:32:00-03:00",
+  "geradoEm": "2026-12-10T16:37:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -37,6 +37,12 @@
       "rotulo": "Entra a primeira etapa da nova jornada (42 h semanais), 60 dias após a EC 141/2026",
       "area": "trabalhista",
       "itemId": "tra-6x1"
+    },
+    {
+      "data": "2026-12-16",
+      "rotulo": "STJ tem julgamento previsto do Tema 1.396: tentativa de solução extrajudicial antes de ação de consumo",
+      "area": "civil",
+      "itemId": "civ-stj-tema-1396-solucao-extrajudicial"
     },
     {
       "data": "2026-12-18",
@@ -481,6 +487,115 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-stj-tema-1396-solucao-extrajudicial",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-08",
+      "titulo": "STJ marca para 16/12 julgamento sobre tentativa de acordo antes de ação de consumo (Tema 1.396)",
+      "resumo": "A Corte Especial do STJ tem julgamento previsto para 16/12 do Tema 1.396, em recursos repetitivos (REsp 2.209.304/MG). A questão é se o consumidor precisa comprovar que tentou resolver o problema fora da Justiça para ter interesse de agir em ações de natureza prestacional. Ainda não há tese fixada.",
+      "porQueImporta": "A definição pode mudar o que o consumidor precisa reunir antes de ir à Justiça. Guardar protocolos e respostas do fornecedor já é um cuidado útil.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde",
+        "Indenização por Descontos Indevidos",
+        "Indenização por Negativação Indevida"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Checklist preventivo: protocolo, data e resposta do SAC, do Procon ou do consumidor.gov.br que vale a pena guardar."
+      },
+      "oportunidade": 3,
+      "atencao": "Julgamento ainda não realizado; a data pode mudar. Fonte é artigo de coluna (data também citada por escritório que acompanha o tema), sem confirmação na pauta do STJ. Não afirmar que a tentativa prévia já é obrigatória nem a quais ações a tese vai se aplicar.",
+      "fonte": {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/coluna/migalhas-edilicias/469967/tema-1-396-do-stj-antes-de-bater-as-portas-o-consumidor-deve-buscar"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-jfsp-multa-compensacao-tema736",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-10",
+      "titulo": "Justiça Federal de SP anula multas de 50% aplicadas por compensação não homologada",
+      "resumo": "A 19ª Vara Cível Federal de São Paulo anulou três multas isoladas de 50% aplicadas a uma empresa só porque a Receita não homologou compensações. A sentença seguiu o entendimento do STF no Tema 736, que considerou inconstitucional essa multa automática.",
+      "porQueImporta": "Empresas que receberam a multa apenas pela não homologação podem revisar autuações e valores pagos à luz do precedente do STF.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Contencioso Tributário Administrativo",
+        "Recuperação de Crédito"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Explicar a diferença entre ter a compensação negada e sofrer multa isolada, e o que o Tema 736 do STF afastou."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de 1ª instância (processo 5034698-23.2021.4.03.6100), sujeita a recurso; a matéria não informa se houve. O precedente não impede a cobrança do débito não compensado nem trata de casos com fraude. Conferido só no portal.",
+      "fonte": {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-10/multa-por-compensacao-nao-homologada-pela-receita-e-inconstitucional/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-stj-royalties-estacao-compressao",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-10",
+      "titulo": "STJ: estação de compressão de gás, por si só, não garante royalties ao município",
+      "resumo": "A 2ª Turma do STJ deu parcial provimento a recurso da ANP em caso envolvendo o município de Anastácio (MS) (REsp 2.235.860). O colegiado entendeu que a existência da estação de compressão no território não basta: é preciso provar que ela funciona como ponto de entrega do gás.",
+      "porQueImporta": "Municípios que discutem royalties precisam reunir prova técnica sobre o funcionamento das instalações, e não apenas sobre sua localização.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático"
+        ],
+        "ideia": "Alerta a gestores: em disputa de royalties, a prova técnica da operação pesa mais que a simples presença da instalação."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão de Turma, desfavorável ao município no ponto, sem efeito vinculante. Conferido só no portal.",
+      "fonte": {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-10/stj-afasta-royalties-por-estacao-de-compressao-de-gas-sem-prova-de-entrega/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-stf-adi2945-reenquadramento-pr",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-09",
+      "titulo": "STF invalida regras de reenquadramento de servidores do Paraná, mas preserva atos já feitos",
+      "resumo": "Na ADI 2.945, o STF declarou inconstitucionais dispositivos da Lei estadual 13.757/2002 que permitiam reenquadrar agentes profissionais e músicos da orquestra estadual em cargos de nível superior. Por unanimidade, o Plenário manteve os reenquadramentos individuais já realizados.",
+      "porQueImporta": "Mostra o limite entre progressão na carreira e mudança de cargo sem concurso, e como a modulação protege situações consolidadas.",
+      "servicos": [
+        "Progressão Funcional"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Progressão funcional ou mudança de cargo? Explicar a diferença e por que ela importa para o servidor."
+      },
+      "oportunidade": 1,
+      "atencao": "Vale para a lei do Paraná analisada; não gera direito a reenquadramento. Conferido só no portal.",
+      "fonte": {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/436862/stf-invalida-normas-de-cargos-do-pr-mas-mantem-reenquadramentos"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "pub-senado-pec-26-2026-ajuste-fiscal",
       "areas": [
