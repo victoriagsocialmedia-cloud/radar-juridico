@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T10:40:00-03:00",
+  "geradoEm": "2026-12-10T13:31:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -475,6 +475,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-stj-foro-agencia-acao-contra-banco",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-10",
+      "titulo": "STJ: ação contra banco deve tramitar no foro da agência onde o contrato foi feito, e não na sede, salvo escolha pelo domicílio do consumidor",
+      "resumo": "A 2ª Seção do STJ, no CC 223.400 (relatora ministra Nancy Andrighi, julgamento concluído em 08/10/26 e divulgado em 10/12), decidiu que, quando o contrato bancário identifica a agência ou sucursal em que a obrigação foi assumida, prevalece o foro dessa unidade sobre o da sede do banco (art. 53, III, 'b', do CPC). O consumidor continua podendo ajuizar a ação no próprio domicílio.",
+      "porQueImporta": "Orienta onde propor ações revisionais e indenizatórias contra bancos e evita a perda de tempo com declaração de incompetência.",
+      "servicos": [
+        "Indenização por Empréstimo Fraudado",
+        "Indenização por Descontos Indevidos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Vai processar o banco? Onde a ação pode ser proposta, segundo o STJ."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferir o acórdão do CC 223.400 antes de citar.",
+      "fonte": {
+        "nome": "Migalhas (10/12)",
+        "url": "https://www.migalhas.com.br/quentes/470243/stj-local-da-agencia-de-contratacao-orienta-foro-de-acao-contra-banco"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-tjsp-reembolso-cnes-clinica",
       "areas": [
