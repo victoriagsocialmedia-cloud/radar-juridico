@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T13:42:00-03:00",
+  "geradoEm": "2026-12-10T16:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -481,6 +481,32 @@
     }
   ],
   "itens": [
+    {
+      "id": "pub-senado-pec-26-2026-ajuste-fiscal",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-10",
+      "titulo": "Senado aprova PEC do ajuste fiscal com gatilhos de corte de gastos e novas regras para precatórios; texto segue para a Câmara",
+      "resumo": "Em 10/12, o Senado aprovou em dois turnos a PEC 26/26 (68 a 7 e 66 a 8). Se a dívida pública crescer em relação ao PIB de um ano para outro, ficam previstos cortes de 30% nas despesas de custeio da LDO (exceto saúde e educação), de 30% no Fundo Eleitoral e de 10% nas emendas parlamentares. O texto também cria programa de revisão de benefícios, inclusive tributários, e traz novas regras para pagamento de precatórios e medidas contra supersalários. O relator, senador Camilo Santana, retirou os dispositivos sobre a escala 5x2.",
+      "porQueImporta": "Mudanças em precatórios, emendas parlamentares e transferências afetam o planejamento financeiro de municípios e de credores do poder público.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "PEC do ajuste fiscal passou no Senado: o que pode mudar para prefeituras e para quem tem precatório a receber."
+      },
+      "oportunidade": 1,
+      "atencao": "Proposta ainda depende da Câmara e pode mudar. Conferir o texto aprovado antes de detalhar as regras de precatórios ou o alcance sobre estados e municípios.",
+      "fonte": {
+        "nome": "Migalhas, com informações da Agência Senado (10/12)",
+        "url": "https://www.migalhas.com.br/quentes/470280/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-a-camara"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tri-rfb-operacao-nafta-ii",
       "areas": [
