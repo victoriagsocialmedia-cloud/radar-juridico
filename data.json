@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T10:40:00-03:00",
+  "geradoEm": "2026-12-11T13:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -629,10 +629,10 @@
       "areas": [
         "publico"
       ],
-      "data": "2026-12-10",
-      "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal, já aprovada no Senado",
-      "resumo": "Na noite de 10/12, a Câmara aprovou em 1º turno o texto-base da PEC 26/26, por 356 votos a 116, depois de o Senado aprová-la em dois turnos no mesmo dia. A proposta prevê gatilhos de contenção de despesas quando a dívida pública crescer em relação ao PIB e muda regras sobre precatórios. O presidente da Câmara anunciou acordo para retirar o limite aos repasses da União para FPE, FPM e Fundeb. Os destaques e o 2º turno ainda estavam pendentes na última conferência.",
-      "porQueImporta": "Mudanças em precatórios, emendas parlamentares e transferências afetam o planejamento financeiro de municípios e de credores do poder público.",
+      "data": "2026-12-11",
+      "titulo": "Câmara aprova em 2º turno a PEC do ajuste fiscal sem o limite aos repasses de FPE, FPM e Fundeb; texto segue para promulgação",
+      "resumo": "Em 11/12, a Câmara aprovou em 2º turno a PEC 26/26 (362 votos a 121), já aprovada pelo Senado em 10/12. Os deputados retiraram o art. 5º, que limitava os repasses da União ao FPE, ao FPM e à complementação federal do Fundeb; por ser supressão, a mudança não exige nova votação no Senado. A PEC prevê gatilhos de contenção de despesas quando a dívida pública crescer em relação ao PIB (cortes no custeio, no Fundo Eleitoral e nas emendas parlamentares) e muda regras de precatórios. Concluídos os destaques, segue para promulgação pelo Congresso.",
+      "porQueImporta": "A retirada do limite preserva os repasses de FPM e Fundeb aos municípios; as novas regras de precatórios e de emendas afetam o planejamento financeiro das prefeituras.",
       "servicos": [
         "Assessoria jurídica a entes públicos"
       ],
@@ -640,15 +640,15 @@
         "formato": [
           "Carrossel"
         ],
-        "ideia": "PEC do ajuste fiscal em votação: o que acompanhar sobre repasses a municípios e precatórios."
+        "ideia": "PEC do ajuste fiscal aprovada: FPM e Fundeb ficaram de fora do limite. O que muda para as prefeituras."
       },
       "oportunidade": 2,
-      "atencao": "Proposta ainda não promulgada: faltavam destaques e 2º turno na Câmara, e mudanças de mérito podem levar o texto de volta ao Senado. A retirada do limite de FPE, FPM e Fundeb era um acordo anunciado, ainda não confirmado em votação. Conferir o andamento antes de publicar.",
+      "atencao": "Na última conferência ainda faltavam destaques na Câmara; conferir a promulgação e o texto final (especialmente precatórios) antes de publicar. Fonte: Migalhas (11/12), com base na votação da Câmara; o 1º turno foi conferido na Agência Câmara: https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe",
       "fonte": {
-        "nome": "Agência Câmara (10/12/2026)",
-        "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe"
+        "nome": "Migalhas (11/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470374/camara-aprova-pec-do-ajuste-fiscal-texto-segue-para-promulgacao"
       },
-      "confianca": "primaria"
+      "confianca": "secundaria"
     },
     {
       "id": "tri-rfb-operacao-nafta-ii",
