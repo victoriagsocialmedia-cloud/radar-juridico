@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T10:32:00-03:00",
+  "geradoEm": "2026-12-11T10:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -488,6 +488,34 @@
   ],
   "itens": [
     {
+      "id": "tra-tst-trabalho-externo-gerente-sem-controle",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-10",
+      "titulo": "TST mantém negativa de horas extras a gerente externa quando não havia como controlar a jornada",
+      "resumo": "A 1ª Turma do TST, por unanimidade, manteve decisão que negou horas extras a uma gerente de relacionamento de banco que visitava clientes. O colegiado reafirmou que o trabalho externo, sozinho, não afasta o pagamento: é preciso que o controle de horário seja incompatível com a atividade. No caso, as provas indicaram apenas que o gestor sabia das visitas, e rever essa conclusão exigiria reexaminar fatos (Súmula 126).",
+      "porQueImporta": "Quem trabalha fora da empresa e quem contrata nesse formato precisam saber que a possibilidade de controlar o horário, mesmo de forma indireta, muda o direito a horas extras.",
+      "servicos": [
+        "Reclamação de horas extras",
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Trabalho externo tem direito a hora extra? O que faz diferença é a possibilidade de controlar a jornada."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma em caso concreto, baseada nas provas, e desfavorável à trabalhadora (processo 0000124-76.2014.5.09.0014). A matéria não informa se há recurso pendente. Conferido no Migalhas; acórdão não aberto no site do TST.",
+      "fonte": {
+        "nome": "Migalhas (10/12)",
+        "url": "https://www.migalhas.com.br/quentes/470307/tst-nega-horas-extras-a-gerente-sem-controle-de-jornada-externa"
+      },
+      "confianca": "secundaria"
+    },
+    {
       "id": "civ-stj-tema-1396-solucao-extrajudicial",
       "areas": [
         "civil"
@@ -602,8 +630,8 @@
         "publico"
       ],
       "data": "2026-12-10",
-      "titulo": "Senado aprova PEC do ajuste fiscal com gatilhos de corte de gastos e novas regras para precatórios; texto segue para a Câmara",
-      "resumo": "Em 10/12, o Senado aprovou em dois turnos a PEC 26/26 (68 a 7 e 66 a 8). Se a dívida pública crescer em relação ao PIB de um ano para outro, ficam previstos cortes de 30% nas despesas de custeio da LDO (exceto saúde e educação), de 30% no Fundo Eleitoral e de 10% nas emendas parlamentares. O texto também cria programa de revisão de benefícios, inclusive tributários, e traz novas regras para pagamento de precatórios e medidas contra supersalários. O relator, senador Camilo Santana, retirou os dispositivos sobre a escala 5x2.",
+      "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal, já aprovada no Senado",
+      "resumo": "Na noite de 10/12, a Câmara aprovou em 1º turno o texto-base da PEC 26/26, por 356 votos a 116, depois de o Senado aprová-la em dois turnos no mesmo dia. A proposta prevê gatilhos de contenção de despesas quando a dívida pública crescer em relação ao PIB e muda regras sobre precatórios. O presidente da Câmara anunciou acordo para retirar o limite aos repasses da União para FPE, FPM e Fundeb. Os destaques e o 2º turno ainda estavam pendentes na última conferência.",
       "porQueImporta": "Mudanças em precatórios, emendas parlamentares e transferências afetam o planejamento financeiro de municípios e de credores do poder público.",
       "servicos": [
         "Assessoria jurídica a entes públicos"
@@ -612,15 +640,15 @@
         "formato": [
           "Carrossel"
         ],
-        "ideia": "PEC do ajuste fiscal passou no Senado: o que pode mudar para prefeituras e para quem tem precatório a receber."
+        "ideia": "PEC do ajuste fiscal em votação: o que acompanhar sobre repasses a municípios e precatórios."
       },
-      "oportunidade": 1,
-      "atencao": "Proposta ainda depende da Câmara e pode mudar. Conferir o texto aprovado antes de detalhar as regras de precatórios ou o alcance sobre estados e municípios.",
+      "oportunidade": 2,
+      "atencao": "Proposta ainda não promulgada: faltavam destaques e 2º turno na Câmara, e mudanças de mérito podem levar o texto de volta ao Senado. A retirada do limite de FPE, FPM e Fundeb era um acordo anunciado, ainda não confirmado em votação. Conferir o andamento antes de publicar.",
       "fonte": {
-        "nome": "Migalhas, com informações da Agência Senado (10/12)",
-        "url": "https://www.migalhas.com.br/quentes/470280/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-a-camara"
+        "nome": "Agência Câmara (10/12/2026)",
+        "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe"
       },
-      "confianca": "secundaria"
+      "confianca": "primaria"
     },
     {
       "id": "tri-rfb-operacao-nafta-ii",
@@ -4663,7 +4691,7 @@
         "ideia": "Imposto Seletivo em 2027: o que muda para quem importa veículos, bebidas e outros bens alcançados."
       },
       "oportunidade": 2,
-      "atencao": "Medida provisória sujeita à conversão em lei pelo Congresso e a possíveis alterações. Fatos gerais conferidos na Agência Senado (05/11); detalhes dos fatores de ajuste na importação vêm de artigo de opinião na ConJur (17/11), que também critica a metodologia, e devem ser confirmados no texto da MP. O texto oficial não foi aberto.",
+      "atencao": "Em 11/12, a Câmara concluiu a votação do PL 6.155/2026, que incorpora o conteúdo desta MP e segue para sanção; conferir a lei sancionada e eventuais vetos antes de citar alíquotas. Fatos gerais conferidos na Agência Senado (05/11); detalhes dos fatores de ajuste na importação vêm de artigo de opinião na ConJur (17/11), que também critica a metodologia, e devem ser confirmados no texto legal. O texto oficial não foi aberto.",
       "fonte": {
         "nome": "Agência Senado (05/11/2026)",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
@@ -6563,15 +6591,15 @@
           "Carrossel",
           "Stories"
         ],
-        "ideia": "Pacote fiscal aprovado no Senado: o que muda para empresas e para quem investe em LCI e LCA em 2027."
+        "ideia": "Pacote fiscal aprovado no Congresso: o que pode mudar em 2027 para empresas e para quem investe em LCI e LCA, ainda dependendo de sanção."
       },
       "oportunidade": 2,
-      "atencao": "Ainda não é lei: depende de sanção e pode ter vetos. A conclusão na Câmara e o envio à sanção foram conferidos só no Migalhas (11/12); a aprovação no Senado foi conferida na Agência Senado (https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara). Conferir o texto final antes de citar percentuais. Manter tom informativo, sem juízo político.",
+      "atencao": "Ainda não é lei: depende de sanção e pode ter vetos. CRI e CRA constam da cobertura da votação no Senado (Agência Senado, 10/12: https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara). Conferir o texto final antes de citar percentuais. Manter tom informativo, sem juízo político e sem recomendação de investimento.",
       "fonte": {
-        "nome": "Migalhas (11/12/2026)",
-        "url": "https://www.migalhas.com.br/quentes/470314/vai-a-sancao-pl-que-taxa-big-techs-e-aumenta-tributos-sobre-bancos"
+        "nome": "Agência Câmara (11/12/2026)",
+        "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
       },
-      "confianca": "secundaria"
+      "confianca": "primaria"
     },
     {
       "id": "adm-tjsp-concurso-teste-fisico-sem-lei",
