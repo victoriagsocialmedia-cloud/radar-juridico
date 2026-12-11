@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T16:37:00-03:00",
+  "geradoEm": "2026-12-11T07:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -6551,25 +6551,25 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-12-09",
-      "titulo": "Câmara aprova Cide-Digital de 5% e aumento da CSLL dos bancos; projeto vai ao Senado",
-      "resumo": "A Câmara aprovou em 9/12 o substitutivo ao PL 6.155/2026, que cria contribuição de 5% sobre a receita bruta de grandes empresas de tecnologia e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027. A alíquota mínima de IRPF para produtores rurais de renda mais alta foi retirada pelo relator.",
-      "porQueImporta": "Setores afetados precisam acompanhar o Senado para planejar 2027.",
+      "data": "2026-12-10",
+      "titulo": "Senado aprova Cide-Digital de 5%, CSLL maior para bancos e IR de 5% sobre LCI, LCA, CRI e CRA; projeto volta à Câmara",
+      "resumo": "Em 10/12, o Senado aprovou por 47 votos a 25 o PL 6.155/2026, relatado pelo senador Renan Filho. O texto cria a Cide-Digital, de 5% sobre a receita bruta de grandes empresas de tecnologia (receita global de ao menos 750 milhões de euros e R$ 100 milhões no Brasil), com possível redução de até 75%, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027. Prevê IR na fonte de 5% para pessoas físicas sobre rendimentos de LCI, LCA, CRI, CRA, LIG e Fiagro, preservados os títulos emitidos e integralizados até 31/12/2026, e fixa alíquotas do Imposto Seletivo para 2027. Como foi alterado, volta à Câmara.",
+      "porQueImporta": "Muda a carga de bancos, plataformas digitais e investidores em títulos hoje isentos, e antecipa as alíquotas do Imposto Seletivo; empresas e investidores precisam planejar 2027.",
       "servicos": [
         "Atuação Consultiva"
       ],
       "pauta": {
         "formato": [
-          "Estático",
+          "Carrossel",
           "Stories"
         ],
-        "ideia": "O que a Câmara aprovou e o que ainda depende do Senado antes de valer."
+        "ideia": "Pacote fiscal aprovado no Senado: o que muda para empresas e para quem investe em LCI e LCA em 2027."
       },
-      "oportunidade": 1,
-      "atencao": "Ainda não é lei: o Senado pode alterar ou rejeitar. Manter tom informativo, sem juízo político.",
+      "oportunidade": 2,
+      "atencao": "Ainda não é lei: depende de nova votação na Câmara e de sanção. Detalhes de IR sobre LCI/LCA/CRI/CRA, Fiagro e alíquotas do Imposto Seletivo vieram do Migalhas (10/12); conferir o texto final antes de citar percentuais. Manter tom informativo, sem juízo político.",
       "fonte": {
         "nome": "Agência Senado (10/12/2026)",
-        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
       },
       "confianca": "primaria"
     },
