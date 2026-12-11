@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T13:32:00-03:00",
+  "geradoEm": "2026-12-11T13:35:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -49,6 +49,12 @@
       "rotulo": "Último dia útil para pagar a segunda parcela do 13º salário (20/12 cai em domingo)",
       "area": "trabalhista",
       "itemId": "tra-13-segunda-parcela-18dez2026"
+    },
+    {
+      "data": "2026-12-20",
+      "rotulo": "Fim do prazo de adesão às condições especiais do Desenrola Rural (cai em domingo; não deixar para o último dia)",
+      "area": "agrario",
+      "itemId": "agr-desenrola-rural-adesao-20dez2026"
     },
     {
       "data": "2026-12-30",
@@ -487,6 +493,33 @@
     }
   ],
   "itens": [
+    {
+      "id": "agr-desenrola-rural-adesao-20dez2026",
+      "areas": [
+        "agrario"
+      ],
+      "data": "2026-10-26",
+      "titulo": "Desenrola Rural: prazo de adesão para regularizar dívidas da agricultura familiar termina em 20/12",
+      "resumo": "O Decreto 12.956/2026 estendeu até 20 de dezembro de 2026 o prazo para aderir às condições especiais do Desenrola Rural. O programa é voltado à agricultura familiar e a beneficiários da reforma agrária, com descontos para liquidação de dívidas em atraso em situações definidas nas regras. Conforme o tipo e o valor da dívida, há renegociação com prazo de até dez anos.",
+      "porQueImporta": "Quem tem dívida rural em atraso precisa verificar o enquadramento e reunir os contratos antes do fim do prazo, que cai em um domingo.",
+      "servicos": [
+        "Crédito rural: execução, ações revisionais e alongamento"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Stories"
+        ],
+        "ideia": "Dívida rural na agricultura familiar: o que conferir antes de 20/12 no Desenrola Rural."
+      },
+      "oportunidade": 3,
+      "atencao": "O prazo foi anunciado em 05/05/2026 (a data do item é a da última atualização da página oficial, 26/10/2026). Não foi encontrada nova prorrogação até 11/12. Condições variam por tipo de dívida e instituição: confirmar o enquadramento e o canal de adesão, sem prometer desconto. Para débitos em dívida ativa, a adesão pelo portal Regularize foi conferida só em fonte secundária.",
+      "fonte": {
+        "nome": "Casa Civil (05/05/2026, atualizada em 26/10/2026)",
+        "url": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/maio/governo-do-brasil-amplia-alcance-do-desenrola-rural-e-facilita-credito-para-agricultura-familiar"
+      },
+      "confianca": "primaria"
+    },
     {
       "id": "tra-tst-trabalho-externo-gerente-sem-controle",
       "areas": [
@@ -3007,9 +3040,9 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-12-09",
-      "titulo": "Senado aprova alíquota de referência da CBS de 10,5% para 2027, abaixo dos 11,3% sugeridos pelo TCU",
-      "resumo": "Em 09/12, a CAE aprovou o relatório do senador Eduardo Braga e, no mesmo dia, o Plenário do Senado aprovou em votação simbólica a resolução que fixa em 10,5% a alíquota de referência da CBS para 2027. O texto segue para promulgação. O TCU havia sugerido 11,3% em novembro. O novo tributo começa em 1º/01/2027; o split payment entra de forma facultativa em agosto de 2027.",
+      "data": "2026-12-11",
+      "titulo": "Publicada a resolução do Senado que fixa em 10,5% a alíquota de referência da CBS para 2027",
+      "resumo": "A Resolução do Senado nº 61/2026, publicada em 11/12, fixa em 10,5% a alíquota de referência da CBS para 2027 e já está em vigor. O Plenário havia aprovado o texto em 09/12, abaixo dos 11,3% sugeridos pelo TCU em novembro. O novo tributo começa em 1º/01/2027; o split payment entra de forma facultativa em agosto de 2027.",
       "porQueImporta": "Define o percentual que empresas de todos os portes vão usar para formar preço, revisar contratos e planejar o caixa de 2027.",
       "servicos": [
         "Atuação Consultiva"
@@ -3019,15 +3052,15 @@
           "Carrossel",
           "Reels"
         ],
-        "ideia": "CBS de 10,5% aprovada: o que muda no preço e nos contratos da sua empresa a partir de janeiro."
+        "ideia": "CBS de referência em 10,5% publicada: o que revisar no preço e nos contratos da empresa antes de janeiro."
       },
       "oportunidade": 3,
-      "atencao": "Resolução (PRS 76/2026) aprovada e ainda pendente de promulgação; conferir a publicação antes de tratar como norma em vigor. A Agência Senado confirma alíquota-padrão de 10,4% em 2027 (desconto de 0,1 ponto pelo IBS). 10,5% é a referência, há regimes reduzidos e específicos. A fala da Fazenda sobre ausência de multa para contribuinte de boa-fé não é regra em vigor.",
+      "atencao": "A alíquota-padrão aplicável em 2027 é de 10,4% (desconto de 0,1 ponto pelo IBS); 10,5% é a referência, e há regimes reduzidos e específicos. Publicação no DOU conferida em portal de notícia (Tele.Síntese, 11/12/2026), não no próprio Diário Oficial.",
       "fonte": {
-        "nome": "Agência Senado (09/12)",
-        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+        "nome": "Tele.Síntese (11/12/2026)",
+        "url": "https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/"
       },
-      "confianca": "primaria"
+      "confianca": "secundaria"
     },
     {
       "id": "tri-tema-1364",
