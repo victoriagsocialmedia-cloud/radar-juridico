@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T13:35:00-03:00",
+  "geradoEm": "2026-12-11T16:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -493,6 +493,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "tra-portaria-mte-2184-repouso-remuneracao",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-11",
+      "titulo": "Fim da 6x1: Portaria MTE 2.184 garante remuneração de quem ganha por hora, dia ou peça e amplia compensação de folgas por acordo coletivo",
+      "resumo": "O MTE editou a Portaria 2.184/2026, que altera as Portarias 2.041 e 2.141. Para empregados pagos por hora, dia, tarefa ou peça, o valor da unidade deve ser reajustado para que a jornada menor e o repouso maior não reduzam o rendimento mensal. Para avulsos, o repouso semanal passa a ser pago com acréscimo de 19,05% sobre o valor por engajamento de 16/12/2026 a 15/12/2027, e de 20% depois. A norma permite, por acordo ou convenção, compensação de um dos repousos para trabalhadores em alojamentos e cria transição de 180 dias, a contar da EC 141, para outras categorias adotarem compensação quando a atividade inviabilizar temporariamente as duas folgas.",
+      "porQueImporta": "Às vésperas de 16/12, empresas com pagamento por produção, hora ou diária e que usam alojamentos precisam recalcular salários e negociar acordos para não gerar passivo.",
+      "servicos": [
+        "Auditoria Trabalhista",
+        "Negociação Sindical"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Paga por hora ou por produção? O que a nova portaria do fim da 6x1 exige a partir de 16/12."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferido só no Migalhas (11/12); o texto da portaria no DOU ou no portal do MTE não foi aberto. Conferir antes de citar percentuais e prazos. Compensações dependem de negociação coletiva.",
+      "fonte": {
+        "nome": "Migalhas (11/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470396/fim-da-escala-6x1-governo-ajusta-regras-de-repouso-e-remuneracao"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "agr-desenrola-rural-adesao-20dez2026",
       "areas": [
