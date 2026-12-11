@@ -1,13 +1,7 @@
 {
-  "geradoEm": "2026-12-11T07:33:00-03:00",
+  "geradoEm": "2026-12-11T07:47:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
-    {
-      "data": "2026-12-10",
-      "rotulo": "Desligamento final da DI e da DSI no Siscomex: LI não vinculada perde validade e novas importações só por Duimp (data específica da DSI foi alterada em 01/12; conferir)",
-      "area": "aduaneiro",
-      "itemId": "adu-desligamento-di-dsi-dez2026"
-    },
     {
       "data": "2026-12-13",
       "rotulo": "Fim da consulta pública da Receita sobre tributação mínima de altas rendas e de lucros e dividendos",
@@ -49,6 +43,12 @@
       "rotulo": "Perdem validade as autorizações antigas de despacho de granéis sem descarga prévia (Portaria RFB 750)",
       "area": "aduaneiro",
       "itemId": "adu-portaria-rfb-750-graneis"
+    },
+    {
+      "data": "2026-12-18",
+      "rotulo": "Último dia útil para pagar a segunda parcela do 13º salário (20/12 cai em domingo)",
+      "area": "trabalhista",
+      "itemId": "tra-13-segunda-parcela-18dez2026"
     },
     {
       "data": "2026-12-30",
@@ -4789,10 +4789,10 @@
       "areas": [
         "aduaneiro"
       ],
-      "data": "2026-11-16",
-      "titulo": "Siscomex confirma desligamento final da DI e da DSI em 10/12: importações passam a ser só por Duimp",
-      "resumo": "O Portal Único Siscomex atualizou em 16/11 o cronograma de desligamento da Declaração de Importação (DI) e da DSI-Eletrônica. Em 10/12/2026, novas operações nesses sistemas deixam de ser aceitas, inclusive as amparadas por processo judicial ou declaração preliminar. Licenças de importação (LI) não vinculadas a uma DI até essa data não poderão mais ser usadas, e o sistema passará a exigir a Duimp. Declarações já registradas e em despacho ainda podem ser retificadas com nova LI.",
-      "porQueImporta": "Importadores que ainda usam DI ou têm LIs deferidas e não vinculadas precisam concluir as operações ou migrar para a Duimp antes de 10/12, sob risco de bloqueio do registro.",
+      "data": "2026-12-10",
+      "titulo": "DI e DSI desligadas: desde 11/12 novas importações não podem ser registradas nesses sistemas",
+      "resumo": "O Siscomex comunicou em 10/12 que, a partir de 11/12/2026, não é mais possível registrar importações por DI ou DSI, e que a consulta Visão Integrada sai do ar. Um segundo comunicado definiu como pedir licença ou LPCO quando a retificação de uma DI já registrada depender do Ministério da Agricultura. Pelo mesmo aviso, pedidos de LPCO ou LI não concluídos até 10/12 serão indeferidos.",
+      "porQueImporta": "Importadores precisam operar pela Duimp e conferir já as licenças que ficaram pendentes e as DIs em despacho que ainda exijam retificação.",
       "servicos": [
         "Atuação Consultiva",
         "Contencioso Tributário Administrativo"
@@ -4802,13 +4802,13 @@
           "Carrossel",
           "Stories"
         ],
-        "ideia": "Fim da DI em 10/12: o que o importador precisa resolver antes da migração total para a Duimp."
+        "ideia": "Fim da DI: o que o importador precisa conferir agora nas operações que ficaram pendentes."
       },
       "oportunidade": 3,
-      "atencao": "Parte do cronograma de dezembro está numa tabela em imagem, não conferida; as regras de 10/12 foram conferidas no texto da página. Atualização (08/12): o histórico da página registra, em 01/12, alteração da data de desligamento da DSI-Eletrônica; a nova data está em tabela não conferida. O texto segue citando 10/12 como desligamento final. Confirmar a data da DSI antes de publicar. Conferência em 10/12: o texto do cronograma lido não registra adiamento da data.",
+      "atencao": "O indeferimento de pedidos pendentes consta do Comunicado Importação nº 114/2026, sobre operações com manifestação do Mapa. O PDF de orientações sobre LI não foi aberto.",
       "fonte": {
-        "nome": "Portal Único Siscomex (atualizado em 16/11/2026)",
-        "url": "https://www.gov.br/siscomex/pt-br/programa-portal-unico/cronograma-de-desligamento-di"
+        "nome": "Siscomex, Comunicado Importação nº 113/2026 (10/12/2026)",
+        "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-113"
       },
       "confianca": "primaria"
     },
@@ -6737,6 +6737,169 @@
       "fonte": {
         "nome": "Brasil 61 (08/12/2026)",
         "url": "https://brasil61.com/n/fpm-municipios-recebem-r-18-1-bilhoes-no-primeiro-decendio-de-dezembro-bras2617577"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-13-segunda-parcela-18dez2026",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-07",
+      "titulo": "13º salário: segunda parcela deve ser paga até 18/12 neste ano",
+      "resumo": "Como o dia 20/12/2026 cai em um domingo, o pagamento da segunda parcela do 13º deve ser antecipado para sexta-feira, 18/12. O desconto de INSS e de Imposto de Renda, calculado sobre o total do 13º, é feito nessa parcela. Verbas salariais habituais, como horas extras e comissões, entram na base de cálculo.",
+      "porQueImporta": "Atraso ou cálculo incompleto expõe a empresa a autuação e a cobrança de diferenças. É momento de revisar médias e a convenção coletiva.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "13º até 18/12: o que revisar na folha antes de pagar a segunda parcela."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferido em matéria explicativa do Diário do Comércio; a lei não foi aberta nesta rodada. Verificar se a convenção coletiva traz regra própria.",
+      "fonte": {
+        "nome": "Diário do Comércio (07/12/2026)",
+        "url": "https://diariodocomercio.com.br/economia/segunda-parcela-13-salario-prazo-regras-empresas/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-stf-tema-1310-reforma-militar-hiv",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-10",
+      "titulo": "STF: diagnóstico de HIV, sozinho, não autoriza reforma de ofício de militar (Tema 1.310)",
+      "resumo": "Por unanimidade, o Plenário decidiu que a condição de pessoa com HIV não basta para a reforma de ofício: é preciso comprovar incapacidade definitiva, homologada por junta superior de saúde. A tese, de repercussão geral, supera o entendimento que o STJ havia fixado no Tema 1.088. No caso julgado, o militar teve a reforma mantida porque a União não recorreu desse ponto.",
+      "porQueImporta": "Muda o critério aplicado a militares nessa situação e pesa na análise de atos de reforma e de pedidos em andamento.",
+      "servicos": [
+        "Revisão de Aposentadoria e Gratificações"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Reforma de militar: por que o diagnóstico, sozinho, não define a incapacidade."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferido no Migalhas; o acórdão e a tese oficial não foram abertos. A tese limita a reforma automática, então não apresentar como ampliação de direito à reforma. Tema sensível: não expor pessoas nem usar linguagem estigmatizante.",
+      "fonte": {
+        "nome": "Migalhas (10/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470257/reforma-de-militar-com-hiv-exige-prova-de-incapacidade-decide-stf"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tst-plano-correios-mae-dependente",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-10",
+      "titulo": "TST autoriza excluir mãe de empregado do plano de saúde dos Correios",
+      "resumo": "A 7ª Turma do TST, por unanimidade, autorizou a exclusão da mãe de um empregado, de 82 anos e com doença grave, do plano de saúde dos Correios. O TRT-7 havia mantido a dependente aplicando por analogia exceções ligadas à continuidade de tratamento. Para o TST, a gravidade da doença não permite ampliar essas exceções.",
+      "porQueImporta": "Quem depende de plano de empresa ou de autogestão precisa conhecer as regras de elegibilidade de dependentes e de transição em tratamento.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "Dependente em plano da empresa: o que olhar nas regras antes que uma exclusão aconteça."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão desfavorável ao beneficiário, de Turma, sobre um plano específico e sem efeito vinculante; o trânsito em julgado não foi informado. Conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (10/12/2026)",
+        "url": "https://migalhas.com.br/quentes/470293/tst-valida-exclusao-de-mae-de-empregado-do-plano-de-saude-dos-correios"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tjsp-portabilidade-carencias-casal-idosos",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-11",
+      "titulo": "TJ-SP: operadora deve aceitar portabilidade de casal idoso sem novas carências",
+      "resumo": "Colegiado de segundo grau do TJ-SP manteve a obrigação de uma operadora aceitar a portabilidade de um casal de idosos sem exigir novas carências. O casal comprovou mais de dois anos no plano anterior, pagamentos em dia e compatibilidade entre os planos. Uma das autoras está em tratamento contínuo.",
+      "porQueImporta": "Mostra quais comprovações contam em um pedido de portabilidade e que entraves da operadora podem ser revistos na Justiça.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Portabilidade de carências: quais documentos reunir antes de trocar de plano."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de um caso concreto, sem efeito vinculante; não há informação sobre recurso. Conferido na ConJur.",
+      "fonte": {
+        "nome": "ConJur (11/12/2026)",
+        "url": "https://conjur.com.br/2026-dez-11/plano-de-saude-nao-pode-criar-entraves-para-barrar-portabilidade-de-carencia/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-tst-sdi1-hospital-contratacao-fraudulenta",
+      "areas": [
+        "publico",
+        "trabalhista"
+      ],
+      "data": "2026-12-10",
+      "titulo": "TST: estado e município respondem de forma subsidiária em contratação fraudulenta para hospital",
+      "resumo": "A SDI-1 do TST, por maioria, reconheceu a responsabilidade subsidiária do Rio Grande do Sul e de Porto Alegre por débitos de uma trabalhadora contratada por fundação para um hospital municipal. As instâncias anteriores haviam apontado fraude e ingerência dos entes na contratação. A responsabilidade solidária não foi restabelecida por causa da coisa julgada.",
+      "porQueImporta": "Gestores que contratam serviços de saúde por entidades interpostas precisam fiscalizar o contrato e evitar ingerência direta sobre os trabalhadores.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos",
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Contratação por entidade parceira: quais práticas do gestor podem gerar responsabilidade trabalhista."
+      },
+      "oportunidade": 1,
+      "atencao": "Caso antigo (processo de 2011) com particularidades processuais; não tratar como tese geral. Conferido no Migalhas.",
+      "fonte": {
+        "nome": "Migalhas (10/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470248/tst-entes-publicos-pagarao-debitos-por-contratacao-fraudulenta"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pen-operacao-pano-de-fundo-betim",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-10",
+      "titulo": "Operação Pano de Fundo apura sonegação em empresas têxteis de Betim (MG)",
+      "resumo": "O comitê de recuperação de ativos de Minas Gerais e a Receita Estadual cumpriram buscas em três endereços de Betim. A suspeita é de uso de empresas em nome de terceiros para vender sem nota ou com valor menor que o real; uma delas deve mais de R$ 12 milhões ao estado. Houve bloqueio de bens de até R$ 12,6 milhões e suspensão das atividades de oito empresas.",
+      "porQueImporta": "Mostra que irregularidades na emissão de notas podem levar a medidas penais e patrimoniais antes de qualquer condenação.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Representação em Investigações sobre Fraudes em Notas Fiscais Eletrônicas"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Venda sem nota ou com \"meia nota\": riscos fiscais e penais para a empresa."
+      },
+      "oportunidade": 1,
+      "atencao": "Investigação em andamento, sem condenação: não citar nomes nem presumir culpa. Conferido em O Tempo.",
+      "fonte": {
+        "nome": "O Tempo (10/12/2026)",
+        "url": "https://www.otempo.com.br/cidades/2026/12/10/operacao-investiga-sonegacao-de-mais-de-r-12-milhoes-em-empresas-texteis-de-betim"
       },
       "confianca": "secundaria"
     }
