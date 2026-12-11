@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T07:47:00-03:00",
+  "geradoEm": "2026-12-11T10:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -6551,9 +6551,9 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-12-10",
-      "titulo": "Senado aprova Cide-Digital de 5%, CSLL maior para bancos e IR de 5% sobre LCI, LCA, CRI e CRA; projeto volta à Câmara",
-      "resumo": "Em 10/12, o Senado aprovou por 47 votos a 25 o PL 6.155/2026, relatado pelo senador Renan Filho. O texto cria a Cide-Digital, de 5% sobre a receita bruta de grandes empresas de tecnologia (receita global de ao menos 750 milhões de euros e R$ 100 milhões no Brasil), com possível redução de até 75%, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027. Prevê IR na fonte de 5% para pessoas físicas sobre rendimentos de LCI, LCA, CRI, CRA, LIG e Fiagro, preservados os títulos emitidos e integralizados até 31/12/2026, e fixa alíquotas do Imposto Seletivo para 2027. Como foi alterado, volta à Câmara.",
+      "data": "2026-12-11",
+      "titulo": "Congresso aprova Cide-Digital de 5%, CSLL maior para bancos e IR de 5% sobre LCI, LCA, CRI e CRA; projeto vai à sanção",
+      "resumo": "Na madrugada de 11/12, a Câmara concluiu a votação do PL 6.155/2026 após as mudanças do Senado (aprovado lá em 10/12, por 47 a 25), e o texto segue para sanção presidencial. Cria a Cide-Digital, de 5% sobre a receita bruta de grandes empresas de tecnologia (receita global de ao menos 750 milhões de euros e R$ 100 milhões no Brasil), com possível redução de até 75%, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027. Prevê IR na fonte de 5% para pessoas físicas sobre rendimentos de LCI, LCA, CRI, CRA e LIG, preservados os títulos emitidos e integralizados até 31/12/2026; a Câmara acolheu emenda que tributa, em certas situações, fundos imobiliários e do agronegócio. O texto também fixa alíquotas do Imposto Seletivo para 2027.",
       "porQueImporta": "Muda a carga de bancos, plataformas digitais e investidores em títulos hoje isentos, e antecipa as alíquotas do Imposto Seletivo; empresas e investidores precisam planejar 2027.",
       "servicos": [
         "Atuação Consultiva"
@@ -6566,12 +6566,12 @@
         "ideia": "Pacote fiscal aprovado no Senado: o que muda para empresas e para quem investe em LCI e LCA em 2027."
       },
       "oportunidade": 2,
-      "atencao": "Ainda não é lei: depende de nova votação na Câmara e de sanção. Detalhes de IR sobre LCI/LCA/CRI/CRA, Fiagro e alíquotas do Imposto Seletivo vieram do Migalhas (10/12); conferir o texto final antes de citar percentuais. Manter tom informativo, sem juízo político.",
+      "atencao": "Ainda não é lei: depende de sanção e pode ter vetos. A conclusão na Câmara e o envio à sanção foram conferidos só no Migalhas (11/12); a aprovação no Senado foi conferida na Agência Senado (https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara). Conferir o texto final antes de citar percentuais. Manter tom informativo, sem juízo político.",
       "fonte": {
-        "nome": "Agência Senado (10/12/2026)",
-        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+        "nome": "Migalhas (11/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470314/vai-a-sancao-pl-que-taxa-big-techs-e-aumenta-tributos-sobre-bancos"
       },
-      "confianca": "primaria"
+      "confianca": "secundaria"
     },
     {
       "id": "adm-tjsp-concurso-teste-fisico-sem-lei",
