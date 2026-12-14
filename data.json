@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T07:42:00-03:00",
+  "geradoEm": "2026-12-14T10:41:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -674,7 +674,7 @@
       ],
       "data": "2026-12-11",
       "titulo": "STF vota súmula vinculante contra leis que criam despesa ou benefício sem estimativa de impacto",
-      "resumo": "O plenário virtual começou a julgar em 11/12 a PSV 150, que declara inconstitucionais normas que criem ou alterem despesa obrigatória, concedam benefício fiscal ou renunciem receita sem estimativa de impacto orçamentário e financeiro. A regra alcança União, estados, DF e municípios. Havia dois votos favoráveis (Fachin e Gilmar Mendes); são necessários oito, e a votação vai até 18/12.",
+      "resumo": "O plenário virtual começou a julgar em 11/12 a PSV 150, que declara inconstitucionais normas que criem ou alterem despesa obrigatória, concedam benefício fiscal ou renunciem receita sem estimativa de impacto orçamentário e financeiro. A regra alcança União, estados, DF e municípios. Em 12/12 havia três votos favoráveis (Fachin, Gilmar Mendes e Dino). Dino propôs acrescentar que a exigência de estimativa alcance também atos administrativos normativos do Legislativo, do Judiciário e dos órgãos autônomos, inclusive os sobre remuneração. São necessários oito votos, e a votação vai até 18/12.",
       "porQueImporta": "Se aprovada, a súmula vinculará toda a administração: projetos de lei municipais com impacto nas contas precisarão vir instruídos com a estimativa.",
       "servicos": [
         "Assessoria jurídica a entes públicos"
@@ -686,7 +686,7 @@
         "ideia": "Antes de votar a lei: por que a estimativa de impacto orçamentário precisa acompanhar o projeto."
       },
       "oportunidade": 2,
-      "atencao": "Julgamento em andamento; redação e resultado podem mudar. Fonte secundária (Migalhas, 11/12).",
+      "atencao": "Julgamento em andamento; redação e resultado podem mudar. O acréscimo sugerido por Dino ainda não foi aprovado. Fonte secundária (Migalhas, 11 e 12/12: https://www.migalhas.com.br/quentes/470426/dino-vota-por-estender-sumula-contra-pautas-bomba-a-atos-do-judiciario).",
       "fonte": {
         "nome": "Migalhas (11/12/2026)",
         "url": "https://www.migalhas.com.br/quentes/470419/stf-tem-dois-votos-a-favor-de-proposta-para-conter-pautas-bomba"
@@ -3285,7 +3285,7 @@
         "ideia": "Fim da 6x1: decisão de Dino fixa o calendário. O que a empresa precisa acertar com o sindicato até 16/12."
       },
       "oportunidade": 3,
-      "atencao": "Atualização (14/12): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual extraordinária das 9h de 14/12 às 23h59 de 15/12, depois que Fux retirou o destaque (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). Em 13/12, Dino antecipou voto pela manutenção do início em 16/12, rejeitando adiamento geral, com a jornada de até 8h24 em cinco dias sem negociação coletiva até 15/12/2027 (Migalhas, 13/12). Em 12/12, a PGR opinou pelo adiamento da primeira etapa, sem sugerir data, mantendo 16/12/2027 para as 40 horas (Migalhas, 12/12). O resultado pode mudar as regras às vésperas de 16/12; conferir antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
+      "atencao": "Atualização (14/12, manhã): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 2 a 0 para manter o início em 16/12: Alexandre de Moraes acompanhou o relator, Flávio Dino, sem voto próprio (Congresso em Foco, 14/12: https://www.congressoemfoco.com.br/noticia/132427/moraes-acompanha-dino-e-stf-tem-2-a-0-contra-adiamento-do-fim-da-6x1). São necessários 6 votos, e ainda cabe pedido de vista ou destaque. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
       "fonte": {
         "nome": "STF Notícias (12/11/2026)",
         "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
@@ -7191,6 +7191,87 @@
       "fonte": {
         "nome": "O Tempo (10/12/2026)",
         "url": "https://www.otempo.com.br/cidades/2026/12/10/operacao-investiga-sonegacao-de-mais-de-r-12-milhoes-em-empresas-texteis-de-betim"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-ato-conjunto-rfb-cgibs-12-documentos-fiscais",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-14",
+      "titulo": "IBS e CBS: ato conjunto reúne as regras de 18 documentos fiscais eletrônicos",
+      "resumo": "A Receita Federal informou em 14/12 que o Ato Conjunto RFB/CGIBS nº 12, de 9/12, consolida em uma só norma as regras de 18 documentos fiscais eletrônicos, entre eles NF-e, NFC-e, NFS-e e CT-e. O ato trata de quando e por quem cada documento deve ser emitido, dos procedimentos e dos eventos, como cancelamento e ajustes. Segundo a Receita, não mudam incidência, base de cálculo, alíquotas nem sujeito passivo. Os prazos nacionais de cancelamento de nove documentos só valem a partir de 1º/1/2028.",
+      "porQueImporta": "Emitentes passam a ter uma referência única para revisar rotinas e sistemas de emissão antes de 2027.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Documentos fiscais na reforma tributária: o que a empresa precisa revisar na emissão antes de 2027."
+      },
+      "oportunidade": 2,
+      "atencao": "Conteúdo conferido na notícia da Receita, não no texto do ato; conferir o Ato Conjunto nº 12 antes de orientar caso concreto.",
+      "fonte": {
+        "nome": "Receita Federal (14/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tra-trt2-atestado-adulterado-chatgpt-justa-causa",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-11",
+      "titulo": "Atestado adulterado com ajuda de IA: Justiça mantém justa causa de empregada gestante",
+      "resumo": "A 4ª Vara do Trabalho de Diadema (SP) manteve a justa causa de uma empregada que apresentou atestado com data de consulta que a clínica não confirmou. O empregador encontrou, no computador da empresa, um pedido ao ChatGPT para alterar uma imagem com os mesmos dados. A juíza rejeitou a alegação de violação de privacidade, porque a conta pessoal estava aberta no equipamento corporativo contra a política escrita, e afastou a estabilidade gestante diante da falta grave comprovada.",
+      "porQueImporta": "Mostra o peso de uma política escrita sobre o uso de equipamentos e da apuração documentada antes de aplicar uma justa causa.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Computador da empresa e conta pessoal: por que ter uma política de uso clara protege os dois lados."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de primeira instância, que pode ser revista; o acesso a conteúdo pessoal depende muito das circunstâncias. Fonte secundária (Migalhas, 11/12). Não identificar a trabalhadora.",
+      "fonte": {
+        "nome": "Migalhas (11/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470342/gravida-tem-justa-causa-mantida-apos-empresa-acessar-seu-chatgpt"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt2-racismo-recreativo-video-grupo",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-11",
+      "titulo": "Racismo \"recreativo\" em grupo de mensagens: empresa é condenada a indenizar em R$ 200 mil",
+      "resumo": "A 1ª Vara do Trabalho de Guarulhos (SP) condenou uma rede varejista a pagar R$ 200 mil por danos morais a um empregado negro, alvo de um vídeo racista compartilhado em grupo de mensagens da unidade. O autor do vídeo foi dispensado por justa causa, mas o juiz entendeu que a empresa não protegeu o trabalhador, que passou a ser isolado por colegas e chefias. A sentença também reconheceu a rescisão indireta e tratou o adoecimento psíquico como doença ocupacional.",
+      "porQueImporta": "Dispensar o ofensor pode não bastar: a empresa precisa acompanhar e proteger a vítima depois da denúncia.",
+      "servicos": [
+        "Auditoria Trabalhista",
+        "Consultoria na Elaboração de Políticas Internas e Documentos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Depois da denúncia: o que a empresa precisa fazer para proteger quem sofreu discriminação."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de primeira instância, que pode ser revista; o valor depende das circunstâncias do caso. Fonte secundária (Migalhas, 11/12).",
+      "fonte": {
+        "nome": "Migalhas (11/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470393/carrefour-pagara-r-200-mil-a-empregado-vitima-de-racismo-recreativo"
       },
       "confianca": "secundaria"
     }
