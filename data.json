@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T16:32:00-03:00",
+  "geradoEm": "2026-12-14T16:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -85,6 +85,12 @@
       "rotulo": "Limite para o regime de caixa do Simples Nacional: valores não recebidos de operações até essa data entram na apuração de dezembro (Resolução CGSN 196)",
       "area": "tributario",
       "itemId": "tri-cgsn-resolucao-196-ibs-cbs"
+    },
+    {
+      "data": "2026-12-31",
+      "rotulo": "Fim do prazo para municípios aderirem ao Sinter e adequarem o cadastro imobiliário ao CIB",
+      "area": "publico",
+      "itemId": "pub-sinter-cib-adesao-31dez2026"
     },
     {
       "data": "2027-01-20",
@@ -506,30 +512,57 @@
   ],
   "itens": [
     {
-      "id": "tri-in-rfb-2355-creditos-pis-cofins-cbs",
+      "id": "pub-sinter-cib-adesao-31dez2026",
       "areas": [
-        "tributario"
+        "publico"
       ],
       "data": "2026-12-14",
-      "titulo": "Receita regulamenta uso de créditos de PIS e Cofins acumulados até 2026 para pagar a CBS",
-      "resumo": "A IN RFB 2.355/2026 disciplina o aproveitamento dos saldos credores de PIS/Pasep e Cofins remanescentes ao fim de 2026 (art. 378 da LC 214/2025) para compensar débitos próprios da CBS, inclusive créditos que não admitem ressarcimento em dinheiro. Os créditos devem estar válidos na extinção das contribuições, registrados na EFD-Contribuições, não aproveitados antes e disponíveis no pedido. O uso exige o Pedido de Utilização de Crédito (PUC), feito pela matriz no PER/DCOMP Web após a transmissão da EFD-Contribuições de dezembro de 2026, com um pedido por trimestre e por tributo. Créditos ressarcíveis podem seguir nas modalidades atuais.",
-      "porQueImporta": "Empresas com saldo de PIS/Cofins precisam conferir a escrituração de 2026 e planejar o uso desses créditos contra a CBS para não perder valores na transição.",
+      "titulo": "Municípios têm até 31/12 para aderir ao Sinter e adequar cadastros ao Cadastro Imobiliário Brasileiro (CIB)",
+      "resumo": "A Receita Federal alerta que o prazo dos municípios para aderir ao convênio do Sinter/CIB termina em 31/12/2026. Segundo a Associação dos Municípios Alagoanos, até essa data é preciso aderir ao convênio, integrar os cadastros imobiliários à plataforma e adaptar os sistemas municipais ao CIB, exigência ligada à Lei Complementar 214/2025, da reforma tributária. A adesão é gratuita e feita pelo portal da Receita, em nome do CNPJ da prefeitura, com termo assinado pelo prefeito.",
+      "porQueImporta": "Prefeituras que perderem o prazo podem enfrentar dificuldades em operações com imóveis sem código CIB e, segundo a orientação municipalista, perda de arrecadação ligada ao IBS.",
       "servicos": [
-        "Recuperação de Crédito",
-        "Atuação Consultiva"
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Sinter/CIB até 31/12: o que a prefeitura precisa conferir (adesão, integração do cadastro e adaptação dos sistemas)."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferido na Tribuna do Sertão (14/12) e na AMA-AL (07/10: https://ama-al.com.br/municipios-devem-aderir-ao-sinter-e-ao-cib-ate-31-de-dezembro-confira-o-passo-a-passo/). A página oficial da Receita não abriu nesta rodada e o artigo da LC 214/2025 não foi conferido. Aderir é só uma das etapas; a Receita pode levar até 15 dias após a publicação do extrato para habilitar os usuários, então não deixar para o fim do ano.",
+      "fonte": {
+        "nome": "Tribuna do Sertão (14/12/2026)",
+        "url": "https://www.tribunadosertao.com.br/alagoas/2026/12/14/1044267-receita-alerta-para-prazo-final-do-sintercib-em-31-de-dezembro"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pen-operacao-vigilia-rio-doce-mg",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-14",
+      "titulo": "Operação em Minas apura vendas sem nota fiscal e obtém bloqueio de até R$ 88,9 milhões",
+      "resumo": "Deflagrada em 14/12 em Governador Valadares, a Operação Vigília do Rio Doce reúne MPMG, Receita Estadual e polícias Civil e Militar em apuração sobre vendas sem nota fiscal de dezembro de 2020 a abril de 2024. A Justiça autorizou o bloqueio de até R$ 88,9 milhões, a indisponibilidade de 13 bens, buscas e a suspensão de três empresas. O débito tributário informado passa de R$ 12,7 milhões, já inscrito em dívida ativa, e também são investigadas transferências de patrimônio feitas depois do início da fiscalização.",
+      "porQueImporta": "O caso mostra que uma autuação fiscal pode avançar para investigação criminal, com bloqueio de bens e suspensão de empresas, e que reorganizações patrimoniais feitas durante a fiscalização tendem a ser examinadas.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Consultoria para Regularização Tributária e Redução de Riscos Penais"
       ],
       "pauta": {
         "formato": [
           "Carrossel",
           "Reels"
         ],
-        "ideia": "Sobrou crédito de PIS/Cofins? Como usar esse saldo para pagar a CBS a partir de 2027."
+        "ideia": "Da autuação à investigação: por que regularizar pendências e documentar vendas antes que o problema cresça."
       },
-      "oportunidade": 3,
-      "atencao": "Conferido no Migalhas (14/12); o número e o texto da IN 2.355 não foram abertos no DOU. A Receita já publicou manual do PUC (gov.br, 7/12) com base nos arts. 56-A a 56-F da IN RFB 2.055/2021. Conferir prazos de prescrição dos créditos antes de orientar.",
+      "oportunidade": 2,
+      "atencao": "Investigação em andamento e sob sigilo, sem condenação; vale a presunção de inocência. Não citar nomes nem usar o caso como exemplo de culpa. Fonte jornalística, sem conferência na página oficial do MPMG.",
       "fonte": {
-        "nome": "Migalhas (14/12/2026)",
-        "url": "https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs"
+        "nome": "Estado de Minas (14/12/2026)",
+        "url": "https://www.em.com.br/gerais/2026/12/7554075-operacao-contra-sonegacao-fiscal-bloqueia-rs-889-milhoes-de-grupo-mineiro.html"
       },
       "confianca": "secundaria"
     },
@@ -3313,7 +3346,7 @@
         "ideia": "Fim da 6x1: decisão de Dino fixa o calendário. O que a empresa precisa acertar com o sindicato até 16/12."
       },
       "oportunidade": 3,
-      "atencao": "Atualização (14/12, manhã): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 2 a 0 para manter o início em 16/12: Alexandre de Moraes acompanhou o relator, Flávio Dino, sem voto próprio (Congresso em Foco, 14/12: https://www.congressoemfoco.com.br/noticia/132427/moraes-acompanha-dino-e-stf-tem-2-a-0-contra-adiamento-do-fim-da-6x1). São necessários 6 votos, e ainda cabe pedido de vista ou destaque. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
+      "atencao": "Atualização (14/12, tarde): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 3 a 0 para manter o início em 16/12: Alexandre de Moraes e Cármen Lúcia acompanharam o relator, Flávio Dino (O Tempo, 14/12: https://www.otempo.com.br/politica/judiciario/2026/12/14/confira-o-placar-de-julgamento-no-stf-para-transicao-da-escala-5x2-comecar-na-quarta; Terra, atualizado às 15h16 de 14/12). São necessários 6 votos, e ainda cabe pedido de vista ou destaque; nesse caso, segundo O Tempo, a liminar continua valendo. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
       "fonte": {
         "nome": "STF Notícias (12/11/2026)",
         "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
@@ -7351,7 +7384,7 @@
         "ideia": "Saldo de PIS e Cofins em 31/12: o que revisar na empresa antes de usar o crédito na CBS."
       },
       "oportunidade": 3,
-      "atencao": "Conteúdo conferido na notícia da Receita, em parte por resumo automático da página; o texto da instrução normativa não foi aberto. Conferir a IN nº 2.355 antes de orientar caso concreto.",
+      "atencao": "Conteúdo conferido na notícia da Receita, em parte por resumo automático da página; o texto da instrução normativa não foi aberto. Conferir a IN nº 2.355 antes de orientar caso concreto. Segundo o Migalhas (14/12: https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs), o PUC é feito pela matriz no PER/DCOMP Web após a transmissão da EFD-Contribuições de dezembro de 2026, com um pedido por trimestre e por tributo. Conferir prazos de prescrição dos créditos.",
       "fonte": {
         "nome": "Receita Federal (14/12/2026)",
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
