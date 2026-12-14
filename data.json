@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T10:41:00-03:00",
+  "geradoEm": "2026-12-14T13:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -7272,6 +7272,115 @@
       "fonte": {
         "nome": "Migalhas (11/12/2026)",
         "url": "https://www.migalhas.com.br/quentes/470393/carrefour-pagara-r-200-mil-a-empregado-vitima-de-racismo-recreativo"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-stj-prisao-alimentos-intimacao-whatsapp",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-14",
+      "titulo": "STJ: intimação só por WhatsApp não autoriza prisão civil de devedor de pensão",
+      "resumo": "A Quarta Turma do STJ decidiu, por unanimidade, em habeas corpus relatado pelo ministro Raul Araújo, que a intimação feita apenas por WhatsApp não vale para decretar a prisão civil por dívida de alimentos, porque o art. 528 do CPC exige intimação pessoal. A ordem de prisão expedida pela Justiça da Paraíba foi revogada. O colegiado também considerou irregular o prazo de 90 dias sem justificativa para superar o mínimo de 30.",
+      "porQueImporta": "Quem cobra pensão precisa acompanhar se a intimação foi feita da forma correta, e quem é cobrado deve saber que a falha no procedimento não apaga a dívida.",
+      "servicos": [
+        "Ação de Alimentos"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Pensão atrasada: por que a forma da intimação importa antes de se falar em prisão."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma em caso concreto, não repetitivo. A dívida de alimentos permanece; não apresentar a decisão como forma de evitar o pagamento. Processo em segredo de justiça.",
+      "fonte": {
+        "nome": "STJ (14/12/2026)",
+        "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/14122026-intimacao-do-devedor-de-alimentos-apenas-por-whatsapp-nao-autoriza-prisao-civil.aspx"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tri-in-rfb-2355-saldos-pis-cofins-cbs",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-14",
+      "titulo": "Receita define como usar saldos credores de PIS e Cofins para compensar a CBS",
+      "resumo": "A Instrução Normativa RFB nº 2.355, de 4/12/2026, divulgada pela Receita em 14/12, permite compensar com a CBS os saldos credores de PIS e Cofins não cumulativos existentes em 31/12/2026. A empresa precisa apresentar antes o Pedido de Utilização de Créditos (PUC) pelo PER/DCOMP, vinculado aos registros da EFD-Contribuições. Depois de aprovado, o crédito entra automaticamente na apuração da CBS, e o indeferimento pode ser contestado por manifestação de inconformidade.",
+      "porQueImporta": "Empresas com créditos acumulados precisam conferir o saldo e a escrituração antes da virada para a CBS, para não comprometer o aproveitamento.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Recuperação de Crédito"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Saldo de PIS e Cofins em 31/12: o que revisar na empresa antes de usar o crédito na CBS."
+      },
+      "oportunidade": 3,
+      "atencao": "Conteúdo conferido na notícia da Receita, em parte por resumo automático da página; o texto da instrução normativa não foi aberto. Conferir a IN nº 2.355 antes de orientar caso concreto.",
+      "fonte": {
+        "nome": "Receita Federal (14/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "adm-trf4-abono-permanencia-13-ferias",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-07",
+      "titulo": "Abono de permanência entra no cálculo do 13º e do terço de férias em ação de professores da UFSC",
+      "resumo": "O sindicato dos professores da UFSC informou em 7/12 o reconhecimento, em ação coletiva, do direito de incluir o abono de permanência na base do 13º salário e do terço de férias. O TRF-4 manteve em 2024 a sentença de 2022, e o STJ, no Tema 1.233, fixou depois que o abono tem natureza remuneratória e compõe essas duas parcelas.",
+      "porQueImporta": "Servidores que recebem abono de permanência podem conferir nos contracheques se o valor foi considerado no 13º e nas férias.",
+      "servicos": [
+        "Abono de Permanência"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Você recebe abono de permanência? Veja se ele entrou no cálculo do 13º e do terço de férias."
+      },
+      "oportunidade": 2,
+      "atencao": "Fonte é a entidade autora da ação (Apufsc), não o tribunal. A página não informa o número do processo nem se a ação já transitou em julgado. A decisão alcança o grupo da ação; outros servidores precisam de análise própria, inclusive de prescrição.",
+      "fonte": {
+        "nome": "Apufsc-Sindical (07/12/2026)",
+        "url": "https://www.apufsc.org.br/2026/12/07/justica-reconhece-direito-a-inclusao-do-abono-de-permanencia-no-calculo-do-13o-salario-e-do-terco-de-ferias/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt3-reducao-salarial-recusa-dispensa",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-14",
+      "titulo": "TRT-3 aumenta indenização de empregado dispensado após recusar redução de salário",
+      "resumo": "A 2ª Turma do TRT-3 elevou de R$ 5 mil para R$ 15 mil a indenização por dano moral a um trabalhador da Amazon em Minas Gerais. Cinco dias após a contratação, a empresa reduziu o salário, de R$ 2.941,67 para R$ 2.795,84, alegando erro interno, e o dispensou quando ele não aceitou. O colegiado viu abuso de direito e quebra da boa-fé (art. 468 da CLT e art. 422 do Código Civil).",
+      "porQueImporta": "Correções de salário feitas depois da admissão exigem cuidado: alterar o contrato em prejuízo do empregado e dispensar quem recusa pode gerar condenação.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Errou o salário na contratação? O que a empresa precisa avaliar antes de qualquer mudança."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de segunda instância em caso concreto; a matéria não informa se cabe ou houve recurso. Conferido apenas no Migalhas (processo 0010260-55.2026.5.03.0087). Evitar citar o nome da empresa na peça.",
+      "fonte": {
+        "nome": "Migalhas (14/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470436/amazon-indenizara-trabalhador-dispensado-apos-recusar-reducao-salarial"
       },
       "confianca": "secundaria"
     }
