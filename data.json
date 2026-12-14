@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T16:32:00-03:00",
+  "geradoEm": "2026-12-14T07:34:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -25,6 +25,12 @@
       "rotulo": "Fim do prazo para cooperativas optarem pelo regime específico de IBS e CBS (prazo decorrente de decisão judicial)",
       "area": "tributario",
       "itemId": "tri-decreto-13194-regulamento-cbs-ibs"
+    },
+    {
+      "data": "2026-12-15",
+      "rotulo": "Termina às 23h59 o julgamento virtual do STF sobre as regras de transição do fim da 6x1 (ADIs 8.041, 8.042, 8.051 e 8.052)",
+      "area": "trabalhista",
+      "itemId": "tra-6x1"
     },
     {
       "data": "2026-12-16",
@@ -494,6 +500,34 @@
   ],
   "itens": [
     {
+      "id": "tri-cns-adi-noventena-cbs",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-12",
+      "titulo": "Confederação de serviços pede ao STF que a CBS só seja cobrada 90 dias após a definição da alíquota",
+      "resumo": "A Confederação Nacional de Serviços (CNS) ajuizou ação direta de inconstitucionalidade, com pedido de cautelar, contra dispositivos da EC 132/2023 e da LC 214/2025. Sustenta que a CBS, prevista para 1º/01/2027, só pode ser exigida 90 dias após a publicação do ato que fixar a alíquota efetiva (anterioridade nonagesimal). A ação foi distribuída por prevenção ao ministro Dias Toffoli, relator da ADI 8.053, que também discute o início da cobrança.",
+      "porQueImporta": "Se acolhido, o pedido pode adiar a cobrança da CBS; até lá, as empresas devem se preparar para janeiro de 2027.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Stories",
+          "Estático"
+        ],
+        "ideia": "A CBS começa mesmo em janeiro? O que está em discussão no STF sobre o prazo de 90 dias."
+      },
+      "oportunidade": 2,
+      "atencao": "Pedido sem decisão; não tratar como adiamento. Conferido só no Migalhas (12/12); número da ação e petição não conferidos no STF. O Senado aprovou a alíquota de 10,5% em 9/12 (ver item tri-cbs).",
+      "fonte": {
+        "nome": "Migalhas (12/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena"
+      },
+      "confianca": "secundaria"
+    },
+    {
       "id": "tra-portaria-mte-2184-repouso-remuneracao",
       "areas": [
         "trabalhista",
@@ -692,9 +726,9 @@
         "publico"
       ],
       "data": "2026-12-11",
-      "titulo": "Câmara aprova em 2º turno a PEC do ajuste fiscal sem o limite aos repasses de FPE, FPM e Fundeb; texto segue para promulgação",
-      "resumo": "Em 11/12, a Câmara aprovou em 2º turno a PEC 26/26 (362 votos a 121), já aprovada pelo Senado em 10/12. Os deputados retiraram o art. 5º, que limitava os repasses da União ao FPE, ao FPM e à complementação federal do Fundeb; por ser supressão, a mudança não exige nova votação no Senado. A PEC prevê gatilhos de contenção de despesas quando a dívida pública crescer em relação ao PIB (cortes no custeio, no Fundo Eleitoral e nas emendas parlamentares) e muda regras de precatórios. Concluídos os destaques, segue para promulgação pelo Congresso.",
-      "porQueImporta": "A retirada do limite preserva os repasses de FPM e Fundeb aos municípios; as novas regras de precatórios e de emendas afetam o planejamento financeiro das prefeituras.",
+      "titulo": "Promulgada a EC 143/2026 do ajuste fiscal: gatilhos de corte de gastos, novas regras de precatórios e FPM e Fundeb fora do limite",
+      "resumo": "O Congresso promulgou em 11/12 a Emenda Constitucional 143/2026, originada da PEC 26/26. Quando a dívida pública crescer em relação ao PIB, a despesa primária federal terá crescimento real abaixo de 1,8% ao ano, com cortes de 30% no custeio administrativo e no Fundo Eleitoral e de 10% nas emendas parlamentares. A Câmara retirou o limite aos repasses da União ao FPE, ao FPM e ao Fundeb. Nos precatórios, a emenda cria revisão da regularidade dos créditos no âmbito do CNJ antes da inclusão no orçamento, câmara de conciliação para precatórios federais de elevado valor e compensação prévia para estados e municípios com dívidas vencidas com a União. Em 13/12, a OAB ajuizou ação no STF contra as regras de precatórios e de benefícios.",
+      "porQueImporta": "Os repasses de FPM e Fundeb ficaram preservados, mas municípios com dívidas vencidas com a União podem ter precatórios a receber retidos para compensação; prefeituras e credores precisam rever o planejamento de 2027.",
       "servicos": [
         "Assessoria jurídica a entes públicos"
       ],
@@ -702,15 +736,15 @@
         "formato": [
           "Carrossel"
         ],
-        "ideia": "PEC do ajuste fiscal aprovada: FPM e Fundeb ficaram de fora do limite. O que muda para as prefeituras."
+        "ideia": "Emenda do ajuste fiscal promulgada: o que muda para prefeituras em FPM, Fundeb e precatórios."
       },
       "oportunidade": 2,
-      "atencao": "Na última conferência ainda faltavam destaques na Câmara; conferir a promulgação e o texto final (especialmente precatórios) antes de publicar. Fonte: Migalhas (11/12), com base na votação da Câmara; o 1º turno foi conferido na Agência Câmara: https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe",
+      "atencao": "Promulgação conferida na Agência Senado (11/12); o corpo da matéria não carregou, e os detalhes de precatórios e da ação da OAB vieram do Migalhas (12 e 13/12: https://www.migalhas.com.br/quentes/470425/ajuste-fiscal-veja-principais-pontos-da-emenda-promulgada e https://www.migalhas.com.br/quentes/470432/ajuste-fiscal-oab-questiona-no-stf-regras-de-precatorios-e-beneficios). Conferir o texto da EC 143 no Planalto antes de detalhar regras. A ação da OAB ainda não tem decisão.",
       "fonte": {
-        "nome": "Migalhas (11/12/2026)",
-        "url": "https://www.migalhas.com.br/quentes/470374/camara-aprova-pec-do-ajuste-fiscal-texto-segue-para-promulgacao"
+        "nome": "Agência Senado (11/12/2026)",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
       },
-      "confianca": "secundaria"
+      "confianca": "primaria"
     },
     {
       "id": "tri-rfb-operacao-nafta-ii",
@@ -3057,7 +3091,7 @@
         "ideia": "Fim da 6x1: decisão de Dino fixa o calendário. O que a empresa precisa acertar com o sindicato até 16/12."
       },
       "oportunidade": 3,
-      "atencao": "Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
+      "atencao": "Atualização (14/12): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual extraordinária das 9h de 14/12 às 23h59 de 15/12, depois que Fux retirou o destaque (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). Em 13/12, Dino antecipou voto pela manutenção do início em 16/12, rejeitando adiamento geral, com a jornada de até 8h24 em cinco dias sem negociação coletiva até 15/12/2027 (Migalhas, 13/12). Em 12/12, a PGR opinou pelo adiamento da primeira etapa, sem sugerir data, mantendo 16/12/2027 para as 40 horas (Migalhas, 12/12). O resultado pode mudar as regras às vésperas de 16/12; conferir antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
       "fonte": {
         "nome": "STF Notícias (12/11/2026)",
         "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
