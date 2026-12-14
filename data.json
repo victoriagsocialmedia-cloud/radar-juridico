@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T13:40:00-03:00",
+  "geradoEm": "2026-12-14T16:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -505,6 +505,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-in-rfb-2355-creditos-pis-cofins-cbs",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-14",
+      "titulo": "Receita regulamenta uso de créditos de PIS e Cofins acumulados até 2026 para pagar a CBS",
+      "resumo": "A IN RFB 2.355/2026 disciplina o aproveitamento dos saldos credores de PIS/Pasep e Cofins remanescentes ao fim de 2026 (art. 378 da LC 214/2025) para compensar débitos próprios da CBS, inclusive créditos que não admitem ressarcimento em dinheiro. Os créditos devem estar válidos na extinção das contribuições, registrados na EFD-Contribuições, não aproveitados antes e disponíveis no pedido. O uso exige o Pedido de Utilização de Crédito (PUC), feito pela matriz no PER/DCOMP Web após a transmissão da EFD-Contribuições de dezembro de 2026, com um pedido por trimestre e por tributo. Créditos ressarcíveis podem seguir nas modalidades atuais.",
+      "porQueImporta": "Empresas com saldo de PIS/Cofins precisam conferir a escrituração de 2026 e planejar o uso desses créditos contra a CBS para não perder valores na transição.",
+      "servicos": [
+        "Recuperação de Crédito",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Sobrou crédito de PIS/Cofins? Como usar esse saldo para pagar a CBS a partir de 2027."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferido no Migalhas (14/12); o número e o texto da IN 2.355 não foram abertos no DOU. A Receita já publicou manual do PUC (gov.br, 7/12) com base nos arts. 56-A a 56-F da IN RFB 2.055/2021. Conferir prazos de prescrição dos créditos antes de orientar.",
+      "fonte": {
+        "nome": "Migalhas (14/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "adu-gecex-998-vidros-tecidos-correias",
       "areas": [
