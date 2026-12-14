@@ -1,13 +1,7 @@
 {
-  "geradoEm": "2026-12-14T07:34:00-03:00",
+  "geradoEm": "2026-12-14T07:42:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
-    {
-      "data": "2026-12-13",
-      "rotulo": "Fim da consulta pública da Receita sobre tributação mínima de altas rendas e de lucros e dividendos",
-      "area": "tributario",
-      "itemId": "tri-rfb-consulta-altas-rendas-dividendos"
-    },
     {
       "data": "2026-12-14",
       "rotulo": "Fim da consulta pública da Receita sobre produtos que seguirão com IPI em 2027 por causa da Zona Franca de Manaus (prazo prorrogado)",
@@ -57,10 +51,22 @@
       "itemId": "tra-13-segunda-parcela-18dez2026"
     },
     {
+      "data": "2026-12-18",
+      "rotulo": "Termina no plenário virtual do STF a votação da PSV 150 (impacto orçamentário de leis)",
+      "area": "publico",
+      "itemId": "pub-stf-psv-150-impacto-orcamentario"
+    },
+    {
       "data": "2026-12-20",
       "rotulo": "Fim do prazo de adesão às condições especiais do Desenrola Rural (cai em domingo; não deixar para o último dia)",
       "area": "agrario",
       "itemId": "agr-desenrola-rural-adesao-20dez2026"
+    },
+    {
+      "data": "2026-12-26",
+      "rotulo": "Passa a valer a alíquota de 35% do Imposto de Importação para vidros flotados (Gecex 998)",
+      "area": "aduaneiro",
+      "itemId": "adu-gecex-998-vidros-tecidos-correias"
     },
     {
       "data": "2026-12-30",
@@ -499,6 +505,194 @@
     }
   ],
   "itens": [
+    {
+      "id": "adu-gecex-998-vidros-tecidos-correias",
+      "areas": [
+        "aduaneiro"
+      ],
+      "data": "2026-12-09",
+      "titulo": "Gecex 998 eleva Imposto de Importação de correias metálicas, tecidos sintéticos e vidros flotados",
+      "resumo": "A Resolução Gecex 998, publicada em 9/12, elevou por um ano o Imposto de Importação para 30% em correias transportadoras reforçadas com metal e em tecidos de lâminas sintéticas, desde 10/12, e para 35% em vidros flotados, a partir de 26/12.",
+      "porQueImporta": "Importadores e indústrias que usam esses insumos precisam rever custos, contratos e embarques programados.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "Importa vidro float, tecido sintético ou correia metálica? Confira as novas alíquotas e a data de cada uma."
+      },
+      "oportunidade": 2,
+      "atencao": "Fonte secundária (Agência Estado, em A Crítica, 09/12); resolução não conferida no Diário Oficial. Conferir os códigos NCM antes de aplicar.",
+      "fonte": {
+        "nome": "A Crítica / Agência Estado (09/12/2026)",
+        "url": "https://acritica.net/economia/governo-eleva-imposto-importacao-vidros-tecidos-sinteticos-correias/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "civ-tjmg-reajuste-coletivo-adesao-sem-justificativa",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-12",
+      "titulo": "TJ-MG: operadora deve revisar reajustes de plano coletivo por adesão sem justificativa técnica",
+      "resumo": "A 11ª Câmara Cível do TJ-MG manteve, por unanimidade, a sentença que manda revisar reajustes de um plano coletivo por adesão e devolver, de forma simples, o que foi cobrado a mais. A operadora não apresentou dados técnicos que sustentassem os percentuais.",
+      "porQueImporta": "O índice da ANS para planos individuais não se aplica automaticamente aos coletivos, mas o aumento precisa ser demonstrado.",
+      "servicos": [
+        "Negativa de Cobertura de Plano de Saúde"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Reajuste do plano coletivo veio alto? O que a operadora precisa comprovar."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão no caso concreto (processo 1.0000.24.527007-9/002); não congela mensalidades nem afasta reajuste por faixa etária. Fonte secundária (Migalhas, 12/12).",
+      "fonte": {
+        "nome": "Migalhas (12/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469927/tj-mg-manda-unimed-devolver-valores-de-reajustes-nao-justificados"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-tjsp-pad-demissao-professora-legalidade",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-13",
+      "titulo": "TJ-SP mantém demissão de professora e reafirma limite do controle judicial sobre o PAD",
+      "resumo": "A 3ª Câmara de Direito Público do TJ-SP manteve, por unanimidade, a demissão de uma professora da rede municipal de São Bernardo do Campo. O colegiado entendeu que o Judiciário examina a legalidade do processo disciplinar e que a punição se apoiou em vários relatos.",
+      "porQueImporta": "Como a revisão judicial se concentra na legalidade, a defesa apresentada ainda no processo administrativo tem peso decisivo.",
+      "servicos": [
+        "Defesa em Processo Administrativo Disciplinar (PAD) e Ação Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "PAD: por que a defesa deve começar dentro do processo administrativo, e não só na Justiça."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão desfavorável à servidora, no caso concreto (processo 1024426-79.2024.8.26.0564). Fonte secundária (Migalhas, 13/12). Não expor a envolvida.",
+      "fonte": {
+        "nome": "Migalhas (13/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469971/tj-sp-mantem-demissao-de-professora-por-comportamento-agressivo"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "adm-tjgo-concurso-mudanca-criterio-edital",
+      "areas": [
+        "administrativo"
+      ],
+      "data": "2026-12-12",
+      "titulo": "Banca não pode endurecer critério de eliminação depois do resultado, decide juiz de Goiás",
+      "resumo": "Uma candidata a agente comunitária de saúde havia sido eliminada porque, um dia após o resultado, a banca passou a exigir 50% de acerto por área, em vez da nota mínima global. A sentença declarou a eliminação ilegal e confirmou a liminar que a manteve no concurso.",
+      "porQueImporta": "O edital vincula a Administração e o candidato; mudança de critério depois das provas pode ser questionada.",
+      "servicos": [
+        "Concurso Público"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "A banca mudou a regra depois da prova: o que o edital garante ao candidato."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de primeiro grau (processo 5142969-88.2026.8.09.0171), sujeita a revisão. Fonte secundária (Migalhas, 12/12).",
+      "fonte": {
+        "nome": "Migalhas (12/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469895/juiz-declara-ilegal-eliminacao-de-aprovada-apos-banca-mudar-criterio"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "agr-tjgo-liminar-divida-rural-clima-rialma",
+      "areas": [
+        "agrario"
+      ],
+      "data": "2026-12-12",
+      "titulo": "Justiça de Goiás suspende cobrança de R$ 807 mil de produtor rural afetado por perdas na safra e no leite",
+      "resumo": "Em liminar, a Vara Cível de Rialma (GO) mandou o Banco do Brasil suspender a cobrança de dívidas de crédito rural de cerca de R$ 807 mil e não negativar o produtor. O juiz considerou laudo que apontou queda no preço do leite, perda de lavoura de milho para silagem e perda de matrizes.",
+      "porQueImporta": "Mostra a importância de documentar as perdas com laudo e estudo de capacidade de pagamento antes de discutir o alongamento da dívida.",
+      "servicos": [
+        "Crédito rural: execução, ações revisionais e alongamento"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Dívida rural e perda de produção: quais documentos organizar antes de pedir o alongamento."
+      },
+      "oportunidade": 2,
+      "atencao": "Liminar de primeiro grau (processo 6057167-37.2026.8.09.0032), que pode ser revista; não garante o mesmo resultado em outros casos. Fonte secundária (Migalhas, 12/12).",
+      "fonte": {
+        "nome": "Migalhas (12/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469755/produtor-afetado-por-crise-climatica-tem-divida-de-r-807-mil-suspensa"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-sdi1-engenheiros-jornada-bancario",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-13",
+      "titulo": "TST: engenheiros de banco que não exerciam engenharia têm jornada de bancário",
+      "resumo": "A SDI-1 do TST reconheceu, por unanimidade, a dois engenheiros mecânicos do Banco do Brasil que avaliavam imóveis a jornada de 6 horas diárias e 30 semanais, com pagamento das horas além da sexta. Pesou o fato de não exercerem atribuições típicas da formação nem cargo de confiança.",
+      "porQueImporta": "O enquadramento depende da função efetivamente exercida, e não só do diploma ou do nome do cargo, com reflexo direto nas horas extras.",
+      "servicos": [
+        "Reclamação de horas extras",
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Carrossel"
+        ],
+        "ideia": "Seu diploma define sua jornada? O que o TST olhou para decidir o caso dos engenheiros de banco."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão no caso concreto (Emb-Ag-RR 927-95.2010.5.09.0015), sem efeito automático para outros trabalhadores. Fonte secundária (Migalhas, 13/12); notícia oficial do TST não conferida e data do julgamento não informada na matéria.",
+      "fonte": {
+        "nome": "Migalhas (13/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/469969/tst-reconhece-como-bancarios-dois-engenheiros-que-avaliavam-imoveis"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-stf-psv-150-impacto-orcamentario",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-11",
+      "titulo": "STF vota súmula vinculante contra leis que criam despesa ou benefício sem estimativa de impacto",
+      "resumo": "O plenário virtual começou a julgar em 11/12 a PSV 150, que declara inconstitucionais normas que criem ou alterem despesa obrigatória, concedam benefício fiscal ou renunciem receita sem estimativa de impacto orçamentário e financeiro. A regra alcança União, estados, DF e municípios. Havia dois votos favoráveis (Fachin e Gilmar Mendes); são necessários oito, e a votação vai até 18/12.",
+      "porQueImporta": "Se aprovada, a súmula vinculará toda a administração: projetos de lei municipais com impacto nas contas precisarão vir instruídos com a estimativa.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Antes de votar a lei: por que a estimativa de impacto orçamentário precisa acompanhar o projeto."
+      },
+      "oportunidade": 2,
+      "atencao": "Julgamento em andamento; redação e resultado podem mudar. Fonte secundária (Migalhas, 11/12).",
+      "fonte": {
+        "nome": "Migalhas (11/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470419/stf-tem-dois-votos-a-favor-de-proposta-para-conter-pautas-bomba"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tri-cns-adi-noventena-cbs",
       "areas": [
@@ -3122,33 +3316,6 @@
       "fonte": {
         "nome": "Tele.Síntese (11/12/2026)",
         "url": "https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/"
-      },
-      "confianca": "secundaria"
-    },
-    {
-      "id": "tri-tema-1364",
-      "areas": [
-        "tributario"
-      ],
-      "data": "2026-10-14",
-      "titulo": "STJ veta crédito de PIS e Cofins sobre o ICMS pago nas compras (Tema 1.364)",
-      "resumo": "A Primeira Seção fixou, por unanimidade, que empresas do regime não cumulativo não podem apurar crédito de PIS e Cofins sobre o ICMS na aquisição de mercadorias e insumos. A restrição vale para apurações desde 01/05/2023. O acórdão saiu em 20/10 (Informativo 906).",
-      "porQueImporta": "Empresas que vinham creditando precisam revisar a apuração mensal e avaliar o passivo.",
-      "servicos": [
-        "Atuação Consultiva",
-        "Contencioso Tributário Judicial"
-      ],
-      "pauta": {
-        "formato": [
-          "Carrossel"
-        ],
-        "ideia": "Tese do STJ fecha a porta do crédito de PIS/Cofins sobre ICMS: como revisar a apuração."
-      },
-      "oportunidade": 2,
-      "atencao": "Tese desfavorável ao contribuinte. Abordar como alerta de revisão, não como oportunidade de restituição.",
-      "fonte": {
-        "nome": "Mix Vale (21/10)",
-        "url": "https://www.mixvale.com.br/2026/10/21/stj-proibe-calculo-de-creditos-de-pis-e-cofins-sobre-o-icms-de-compras/"
       },
       "confianca": "secundaria"
     },
@@ -6663,7 +6830,7 @@
         "ideia": "Lucros e dividendos: o que está em consulta pública e até quando é possível opinar."
       },
       "oportunidade": 2,
-      "atencao": "É minuta em consulta, não a regra final. O novo prazo cai num domingo.",
+      "atencao": "O prazo da consulta terminou em 13/12 e não localizamos nova prorrogação até 14/12. É minuta, não a regra final: acompanhar a publicação da instrução normativa.",
       "fonte": {
         "nome": "Receita Federal (08/12/2026)",
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
@@ -7426,69 +7593,6 @@
           {
             "ancora": "recuperação de crédito tributário",
             "url": "https://www.marcosinacio.adv.br/servico/atuacao-em-processos-de-recuperacao-de-credito-administrativos-e-judiciais"
-          }
-        ]
-      }
-    },
-    {
-      "id": "blog-tri-tema-1364",
-      "itemId": "tri-tema-1364",
-      "areas": [
-        "tributario"
-      ],
-      "data": "2026-10-14",
-      "titulo": "Crédito de PIS e Cofins sobre o ICMS das compras: STJ fecha a porta. E agora?",
-      "descricao": "O STJ decidiu que empresas não podem tomar crédito de PIS e Cofins sobre o ICMS pago nas compras. Saiba por que vale revisar a apuração.",
-      "corpo": [
-        {
-          "p": "Uma decisão do Superior Tribunal de Justiça (STJ) pede atenção de empresas que apuram PIS e Cofins pelo regime não cumulativo."
-        },
-        {
-          "h": "O que o STJ decidiu"
-        },
-        {
-          "p": "A Primeira Seção do STJ fixou, por unanimidade, que não é possível apurar crédito de PIS e Cofins sobre o ICMS que está incluído no preço das mercadorias e insumos comprados. A regra vale para apurações a partir de 1º de maio de 2023."
-        },
-        {
-          "h": "Por que isso importa"
-        },
-        {
-          "p": "É uma tese desfavorável às empresas. Quem vinha usando esse crédito precisa revisar as apurações mensais e avaliar se existe algum valor a ajustar. Por isso, o melhor caminho é olhar para os números com calma, antes que uma cobrança apareça."
-        },
-        {
-          "p": "Cada empresa tem uma realidade. Vale conversar com a contabilidade e com um advogado tributarista para entender o seu caso e as alternativas disponíveis."
-        }
-      ],
-      "revisar": "Tese desfavorável ao contribuinte: manter tom de alerta, sem sugerir restituição.",
-      "seo": {
-        "palavraChave": "crédito de PIS e Cofins sobre ICMS nas compras",
-        "secundarias": [
-          "Tema 1.364 STJ",
-          "crédito PIS Cofins ICMS aquisição",
-          "regime não cumulativo PIS Cofins STJ",
-          "revisar apuração PIS Cofins"
-        ],
-        "titleTag": "PIS/Cofins: STJ veta crédito sobre o ICMS das compras",
-        "metaDescription": "O STJ decidiu que empresas não cumulativas não podem creditar PIS e Cofins sobre o ICMS nas compras. Veja por que revisar a apuração.",
-        "slug": "pis-cofins-credito-sobre-icms-compras-stj-tema-1364",
-        "faq": [
-          {
-            "pergunta": "Posso tomar crédito de PIS e Cofins sobre o ICMS pago nas compras?",
-            "resposta": "Não, segundo o STJ (Tema 1.364), para empresas do regime não cumulativo, em apurações desde 1º de maio de 2023."
-          },
-          {
-            "pergunta": "O que a empresa deve fazer?",
-            "resposta": "Revisar a apuração mensal com a contabilidade e um advogado tributarista, avaliando eventuais ajustes."
-          }
-        ],
-        "linksInternos": [
-          {
-            "ancora": "consultoria tributária",
-            "url": "https://www.marcosinacio.adv.br/servico/atuacao-consultiva"
-          },
-          {
-            "ancora": "contencioso tributário",
-            "url": "https://www.marcosinacio.adv.br/servico/atuacao-no-contencioso-tributario-judicial"
           }
         ]
       }
