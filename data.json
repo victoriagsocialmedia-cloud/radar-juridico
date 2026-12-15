@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T10:32:00-03:00",
+  "geradoEm": "2026-12-15T16:37:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -7404,6 +7404,59 @@
       "fonte": {
         "nome": "Migalhas (14/12/2026)",
         "url": "https://www.migalhas.com.br/quentes/470436/amazon-indenizara-trabalhador-dispensado-apos-recusar-reducao-salarial"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-trf1-taxa-anvisa-tabaco-fiscalizacao",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-14",
+      "titulo": "TRF-1 mantém taxa de fiscalização sanitária da Anvisa sobre produtos de tabaco",
+      "resumo": "A 8ª Turma do TRF da 1ª Região rejeitou, por unanimidade, a apelação de duas fabricantes de cigarros e manteve a taxa anual de fiscalização da Anvisa sobre o registro de produtos derivados do tabaco, em ação ajuizada em 1999 (processo 0034152-31.1999.4.01.3400). O colegiado afastou as teses de base de cálculo de imposto, ofensa à isonomia, desproporcionalidade e efeito confiscatório, reconhecendo a taxa como decorrente do poder de polícia.",
+      "porQueImporta": "Mostra como os tribunais têm tratado discussões sobre taxas de fiscalização cobradas em valor fixo, tema que interessa a empresas que questionam a base e a proporcionalidade de taxas.",
+      "servicos": [
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático"
+        ],
+        "ideia": "Taxa de fiscalização pode ser questionada? O que o TRF-1 analisou nas teses contra a taxa da Anvisa."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão de turma de TRF, ainda sujeita a recurso; sem efeito vinculante para outros casos. Fonte secundária (Migalhas); acórdão e fonte primária não conferidos. Valores de depósitos judiciais citados pela matéria vêm de entidade interessada.",
+      "fonte": {
+        "nome": "Migalhas (14/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470522/apos-27-anos-trf-1-mantem-cobranca-de-taxa-da-anvisa-sobre-cigarros"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-tst-pleno-comissoes-juros-tema-57",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-14",
+      "titulo": "TST: empresa não pode excluir juros das comissões de vendas a prazo sem pactuação expressa",
+      "resumo": "O Pleno do TST, por 10 votos a 9, julgou procedente reclamação contra a Casas Bahia (1000305-34.2026.5.00.0000) e mandou o TRT refazer a análise de admissibilidade do recurso de revista à luz do Tema 57, que exige ajuste expresso para excluir juros e encargos da base das comissões. Para a maioria, regulamento interno unilateral não basta. Em votação separada, o Pleno admitiu reclamação contra acórdão regional proferido em agravo interno.",
+      "porQueImporta": "Empresas com remuneração variável devem revisar regras sobre comissões e seus passivos; empregados comissionados podem conferir como as comissões foram calculadas.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Comissão sobre venda a prazo: o que o TST exige para a empresa excluir juros do cálculo."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão apertada (10 a 9) em reclamação; confira o alcance no caso concreto. Fonte secundária (Migalhas); acórdão não aberto.",
+      "fonte": {
+        "nome": "Migalhas (14/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470544/casas-bahia-nao-pode-excluir-juros-das-comissoes-sem-acordo-expresso"
       },
       "confianca": "secundaria"
     }
