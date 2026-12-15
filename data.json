@@ -1,13 +1,7 @@
 {
-  "geradoEm": "2026-12-15T07:32:00-03:00",
+  "geradoEm": "2026-12-15T07:37:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
-    {
-      "data": "2026-12-14",
-      "rotulo": "Fim da consulta pública da Receita sobre produtos que seguirão com IPI em 2027 por causa da Zona Franca de Manaus (prazo prorrogado)",
-      "area": "tributario",
-      "itemId": "tri-rfb-consulta-ipi-zfm-2027"
-    },
     {
       "data": "2026-12-15",
       "rotulo": "Sem convenção ou acordo coletivo até aqui, a jornada de 42 h pode ser distribuída em cinco dias de 8h24 (liminar de Dino, mantida até o julgamento de mérito)",
@@ -3349,35 +3343,6 @@
         "url": "https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/"
       },
       "confianca": "secundaria"
-    },
-    {
-      "id": "tri-credito-presumido",
-      "areas": [
-        "tributario"
-      ],
-      "data": "2026-10-15",
-      "dataLabel": "out/2026 (dia não confirmado)",
-      "titulo": "STF exclui créditos presumidos de ICMS da base de cálculo do PIS e da Cofins",
-      "resumo": "Por 7 votos a 4, o Plenário entendeu que créditos presumidos de ICMS não integram receita nem faturamento. O entendimento deve valer para todos os processos em curso. Seguem pendentes no STJ o Tema 1.416 (tributação desses créditos pelo IRPJ e CSLL) e, no STF, o Tema 1.067.",
-      "porQueImporta": "Abre caminho para recuperar o que foi pago a mais por empresas com benefício fiscal de ICMS.",
-      "servicos": [
-        "Recuperação de Crédito",
-        "Contencioso Tributário Judicial"
-      ],
-      "pauta": {
-        "formato": [
-          "Reels",
-          "Carrossel"
-        ],
-        "ideia": "Crédito presumido de ICMS fora do PIS/Cofins: quem pode pedir de volta."
-      },
-      "oportunidade": 3,
-      "atencao": "A fonte não informa modulação de efeitos nem a data exata (outubro). Conferir no acórdão antes de prometer restituição.",
-      "fonte": {
-        "nome": "Agência Brasil (out/2026)",
-        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/stf-retira-credito-presumido-do-icms-da-base-de-calculo-do-piscofins"
-      },
-      "confianca": "primaria"
     },
     {
       "id": "civ-idosa-plano",
@@ -7751,69 +7716,6 @@
           {
             "ancora": "horas extras",
             "url": "https://www.marcosinacio.adv.br/expertise/trabalhista/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "blog-tri-credito-presumido",
-      "itemId": "tri-credito-presumido",
-      "areas": [
-        "tributario"
-      ],
-      "data": "2026-10-15",
-      "titulo": "Crédito presumido de ICMS e PIS/Cofins: o que a decisão do STF significa para empresas",
-      "descricao": "O STF decidiu que créditos presumidos de ICMS não entram na base de cálculo do PIS e da Cofins. Veja o que isso pode representar.",
-      "corpo": [
-        {
-          "p": "Empresas que recebem benefício fiscal de ICMS, na forma de crédito presumido, ganharam uma decisão importante do Supremo Tribunal Federal (STF) em outubro."
-        },
-        {
-          "h": "O que o STF decidiu"
-        },
-        {
-          "p": "Por 7 votos a 4, o Plenário entendeu que o crédito presumido de ICMS não é receita nem faturamento da empresa. Por isso, esse valor não deve entrar na base de cálculo do PIS e da Cofins. A expectativa é que o entendimento valha para os processos em andamento."
-        },
-        {
-          "h": "O que isso pode significar na prática"
-        },
-        {
-          "p": "Empresas que pagaram esses tributos sobre o crédito presumido podem analisar se tiveram cobrança a maior. Mas há pontos que ainda precisam ser conferidos, como a eventual definição de a partir de quando a decisão passa a valer. Por isso, não é possível afirmar, desde já, quanto nem em quais condições seria possível recuperar valores."
-        },
-        {
-          "p": "Também continuam em discussão outros temas relacionados, como a tributação desses créditos pelo Imposto de Renda e pela CSLL. O recomendado é que a empresa revise seus cálculos com apoio de um profissional antes de tomar qualquer decisão."
-        }
-      ],
-      "revisar": "Fonte não informa modulação de efeitos nem a data exata. Não prometer restituição. Conferir o acórdão antes de publicar.",
-      "seo": {
-        "palavraChave": "crédito presumido de ICMS PIS Cofins",
-        "secundarias": [
-          "exclusão crédito presumido ICMS base PIS Cofins",
-          "STF crédito presumido ICMS",
-          "recuperar PIS Cofins crédito presumido",
-          "tese crédito presumido ICMS"
-        ],
-        "titleTag": "Crédito presumido de ICMS fora do PIS/Cofins: decisão do STF",
-        "metaDescription": "O STF decidiu, por 7 a 4, que crédito presumido de ICMS não entra na base do PIS e da Cofins. Entenda o impacto e os pontos em aberto.",
-        "slug": "credito-presumido-icms-pis-cofins-decisao-stf",
-        "faq": [
-          {
-            "pergunta": "O crédito presumido de ICMS entra na base do PIS e da Cofins?",
-            "resposta": "Segundo o STF, por 7 votos a 4, não: o crédito presumido não é receita nem faturamento da empresa."
-          },
-          {
-            "pergunta": "Posso pedir de volta o que já paguei?",
-            "resposta": "Depende do caso e de pontos ainda em aberto, como a eventual modulação de efeitos. Vale uma análise individual dos cálculos antes de qualquer decisão."
-          }
-        ],
-        "linksInternos": [
-          {
-            "ancora": "contencioso tributário",
-            "url": "https://www.marcosinacio.adv.br/servico/atuacao-no-contencioso-tributario-judicial"
-          },
-          {
-            "ancora": "recuperação de crédito tributário",
-            "url": "https://www.marcosinacio.adv.br/servico/atuacao-em-processos-de-recuperacao-de-credito-administrativos-e-judiciais"
           }
         ]
       }
