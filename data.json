@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T07:37:00-03:00",
+  "geradoEm": "2026-12-15T10:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -505,6 +505,33 @@
     }
   ],
   "itens": [
+    {
+      "id": "civ-stj-tema-1490-debito-automatico-emprestimo",
+      "areas": [
+        "civil"
+      ],
+      "data": "2026-12-15",
+      "titulo": "STJ vai definir se o cliente pode cancelar sozinho o débito automático das parcelas de empréstimo (Tema 1.490)",
+      "resumo": "A 2ª Seção do STJ afetou ao rito dos repetitivos o REsp 2.280.772/DF (relator ministro Ricardo Villas Bôas Cueva) para decidir se o titular da conta-corrente pode revogar unilateralmente a autorização de débito automático das parcelas de empréstimo bancário. Há divergência entre as turmas de Direito Privado. Foram suspensos os recursos especiais e agravos sobre o tema em tramitação nos tribunais e no próprio STJ. O cancelamento, quando admitido, não extingue a dívida, que segue devida por outro meio.",
+      "porQueImporta": "Afeta consumidores que tentam suspender descontos em conta e ações que discutem cobranças em conta-corrente; processos sobre o tema ficam parados até a tese.",
+      "servicos": [
+        "Indenização por Descontos Indevidos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Dá para cancelar o débito automático do empréstimo? O STJ vai decidir; entenda o que muda."
+      },
+      "oportunidade": 2,
+      "atencao": "Tema afetado, sem tese fixada; não afirmar que o cancelamento é permitido ou proibido. A afetação ocorreu em sessão eletrônica encerrada em 11/11/2026 e foi divulgada pelo Migalhas em 15/12. A Resolução CMN 4.790/2020 prevê o cancelamento, mas a aplicação a empréstimos está em disputa.",
+      "fonte": {
+        "nome": "Migalhas (15/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470555/stj-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "pub-sinter-cib-adesao-31dez2026",
       "areas": [
@@ -3310,7 +3337,7 @@
         "ideia": "Fim da 6x1: decisão de Dino fixa o calendário. O que a empresa precisa acertar com o sindicato até 16/12."
       },
       "oportunidade": 3,
-      "atencao": "Atualização (15/12, manhã): Gilmar Mendes acompanhou Dino em voto-vogal, com ressalva sobre categorias com regimes diferenciados e negociação coletiva; placar de 4 a 0 para manter o início em 16/12 (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470550/escala-6x1-gilmar-acompanha-dino-mas-destaca-regimes-diferenciados). A sessão virtual termina às 23h59 de 15/12; são necessários 6 votos. Atualização (14/12, tarde): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 3 a 0 para manter o início em 16/12: Alexandre de Moraes e Cármen Lúcia acompanharam o relator, Flávio Dino (O Tempo, 14/12: https://www.otempo.com.br/politica/judiciario/2026/12/14/confira-o-placar-de-julgamento-no-stf-para-transicao-da-escala-5x2-comecar-na-quarta; Terra, atualizado às 15h16 de 14/12). São necessários 6 votos, e ainda cabe pedido de vista ou destaque; nesse caso, segundo O Tempo, a liminar continua valendo. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
+      "atencao": "Atualização (15/12, 10h): Cristiano Zanin acompanhou Dino e o placar chegou a 5 a 0 para manter o início em 16/12; falta um voto para maioria (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470567/escala-6x1-stf-tem-5-votos-para-manter-inicio-da-transicao-amanha). Atualização (15/12, manhã): Gilmar Mendes acompanhou Dino em voto-vogal, com ressalva sobre categorias com regimes diferenciados e negociação coletiva; placar de 4 a 0 para manter o início em 16/12 (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470550/escala-6x1-gilmar-acompanha-dino-mas-destaca-regimes-diferenciados). A sessão virtual termina às 23h59 de 15/12; são necessários 6 votos. Atualização (14/12, tarde): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 3 a 0 para manter o início em 16/12: Alexandre de Moraes e Cármen Lúcia acompanharam o relator, Flávio Dino (O Tempo, 14/12: https://www.otempo.com.br/politica/judiciario/2026/12/14/confira-o-placar-de-julgamento-no-stf-para-transicao-da-escala-5x2-comecar-na-quarta; Terra, atualizado às 15h16 de 14/12). São necessários 6 votos, e ainda cabe pedido de vista ou destaque; nesse caso, segundo O Tempo, a liminar continua valendo. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
       "fonte": {
         "nome": "STF Notícias (12/11/2026)",
         "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
