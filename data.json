@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T07:40:00-03:00",
+  "geradoEm": "2026-12-16T10:32:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -488,6 +488,34 @@
   ],
   "itens": [
     {
+      "id": "tra-tst-tema-321-insalubridade-farmacia-injecoes",
+      "areas": [
+        "trabalhista",
+        "empresarial"
+      ],
+      "data": "2026-12-16",
+      "titulo": "TST fixa tese: empregado de farmácia que aplica injeções tem direito a insalubridade em grau médio (Tema 321)",
+      "resumo": "O Pleno do TST, em recurso repetitivo julgado em sessão virtual de 2 a 11/12, fixou que empregados de farmácias e drogarias que aplicam injetáveis em clientes como atribuição rotineira têm direito ao adicional de insalubridade em grau médio, mesmo que a atividade seja intermitente e independentemente do uso de EPIs, com base no Anexo 14 da NR-15 (agentes biológicos). No Tema 322, o TST definiu que a falta de juntada do voto vencido ao acórdão é nulidade absoluta, com republicação e reabertura do prazo recursal.",
+      "porQueImporta": "A tese é vinculante para a Justiça do Trabalho: redes de farmácias precisam revisar o pagamento do adicional e o passivo de quem aplica injeções.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Farmácia que aplica injeção paga insalubridade: o que o TST decidiu e como se prevenir."
+      },
+      "oportunidade": 2,
+      "atencao": "Conferido no Migalhas (16/12); a tese oficial do TST não foi aberta. Conferir a redação e eventual modulação antes de citar.",
+      "fonte": {
+        "nome": "Migalhas (16/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470651/tst-fixa-teses-sobre-voto-vencido-e-insalubridade-em-farmacias"
+      },
+      "confianca": "secundaria"
+    },
+    {
       "id": "pen-operacao-blefe-apostas",
       "areas": [
         "penal-tributario"
@@ -876,7 +904,7 @@
         "tributario"
       ],
       "data": "2026-12-12",
-      "titulo": "Confederação de serviços pede ao STF que a CBS só seja cobrada 90 dias após a definição da alíquota",
+      "titulo": "Confederação de serviços pediu ao STF noventena para a CBS; liminar negada por Toffoli em 16/12",
       "resumo": "A Confederação Nacional de Serviços (CNS) ajuizou ação direta de inconstitucionalidade, com pedido de cautelar, contra dispositivos da EC 132/2023 e da LC 214/2025. Sustenta que a CBS, prevista para 1º/01/2027, só pode ser exigida 90 dias após a publicação do ato que fixar a alíquota efetiva (anterioridade nonagesimal). A ação foi distribuída por prevenção ao ministro Dias Toffoli, relator da ADI 8.053, que também discute o início da cobrança.",
       "porQueImporta": "Se acolhido, o pedido pode adiar a cobrança da CBS; até lá, as empresas devem se preparar para janeiro de 2027.",
       "servicos": [
@@ -891,7 +919,7 @@
         "ideia": "A CBS começa mesmo em janeiro? O que está em discussão no STF sobre o prazo de 90 dias."
       },
       "oportunidade": 2,
-      "atencao": "Pedido sem decisão; não tratar como adiamento. Conferido só no Migalhas (12/12); número da ação e petição não conferidos no STF. O Senado aprovou a alíquota de 10,5% em 9/12 (ver item tri-cbs).",
+      "atencao": "Atualização (16/12): Toffoli negou a liminar, em análise conjunta com a ADI 8.053, mantendo a cobrança em janeiro; a decisão vai a referendo do Plenário (ver item tri-cna-cnc-cnt-adi-8053-adiar-cbs-ibs; Migalhas, 16/12: https://www.migalhas.com.br/quentes/470665/reforma-tributaria-toffoli-mantem-cobranca-de-ibs-e-cbs-em-janeiro). Pedido sem decisão; não tratar como adiamento. Conferido só no Migalhas (12/12); número da ação e petição não conferidos no STF. O Senado aprovou a alíquota de 10,5% em 9/12 (ver item tri-cbs).",
       "fonte": {
         "nome": "Migalhas (12/12/2026)",
         "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena"
@@ -6414,10 +6442,10 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-11-26",
-      "titulo": "CNA, CNC e CNT pedem ao STF que adie a cobrança de CBS, IBS e Imposto Seletivo previstos para 2027",
-      "resumo": "Três confederações ajuizaram a ADI 8.053 no STF contra dispositivos do ADCT incluídos pela EC 132/2023 (arts. 126, 127 e 130, §1º). Pedem, em cautelar, que o início da cobrança só ocorra 90 dias após a publicação de todos os atos regulamentares e da resolução do Senado sobre as alíquotas de referência, e que o primeiro ano tenha caráter educativo, sem multas nem glosa de créditos por falhas operacionais. Apontam omissões como o crédito presumido rural, o enquadramento do produtor rural e atrasos em sistemas e documentos fiscais. O relator, ministro Dias Toffoli, pediu informações em cinco dias antes de ouvir AGU e PGR (Migalhas, 07/12).",
-      "porQueImporta": "O desfecho pode alterar o calendário de adaptação das empresas à CBS e ao IBS a partir de 1º de janeiro de 2027. Até lá, convém revisar sistemas, créditos e contratos com atenção ao risco de autuação.",
+      "data": "2026-12-16",
+      "titulo": "Toffoli nega adiar a reforma tributária: cobrança de CBS e IBS segue em 1º de janeiro de 2027",
+      "resumo": "Em 16/12, o ministro Dias Toffoli negou os pedidos liminares nas ações das confederações (CNA, CNC e CNT, na ADI 8.053, e CNS, na ação sobre a noventena) para adiar a nova etapa da reforma do consumo. Para o relator, a anterioridade anual garante proteção mínima aos contribuintes e as 13 pendências regulamentares apontadas não justificam suspender o cronograma. A decisão será levada a referendo do Plenário em sessão virtual extraordinária. O Senado fixou a alíquota de referência da CBS em 10,5% (Resolução 61/2026, publicada em 11/12).",
+      "porQueImporta": "Sem adiamento, as empresas devem estar prontas para emitir documentos e apurar CBS e IBS a partir de janeiro; a decisão ainda pode mudar no referendo.",
       "servicos": [
         "Atuação Consultiva",
         "Contencioso Tributário Judicial"
@@ -6425,15 +6453,15 @@
       "pauta": {
         "formato": [
           "Carrossel",
-          "Stories"
+          "Reels"
         ],
-        "ideia": "O que as confederações pedem ao STF sobre o início da CBS e do IBS e como a empresa pode se preparar sem depender do resultado."
+        "ideia": "STF manteve a reforma tributária em janeiro: o checklist do que sua empresa precisa ter pronto."
       },
       "oportunidade": 3,
-      "atencao": "Pedido ainda sem decisão. Fonte secundária (ConJur; andamento no Migalhas de 07/12/2026); petição inicial e despacho não conferidos diretamente no STF.",
+      "atencao": "Decisão monocrática, sujeita a referendo do Plenário. Conferida no Migalhas (16/12); a decisão não foi aberta no STF. O pedido da CNS sobre noventena foi analisado em conjunto (item tri-cns-adi-noventena-cbs).",
       "fonte": {
-        "nome": "ConJur",
-        "url": "https://conjur.com.br/2026-nov-26/confederacoes-recorrem-ao-stf-para-adiar-cobranca-de-tributos-previstos-na-tributaria/"
+        "nome": "Migalhas (16/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470665/reforma-tributaria-toffoli-mantem-cobranca-de-ibs-e-cbs-em-janeiro"
       },
       "confianca": "secundaria"
     },
