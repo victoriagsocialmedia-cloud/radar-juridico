@@ -1,28 +1,10 @@
 {
-  "geradoEm": "2026-12-16T07:33:00-03:00",
+  "geradoEm": "2026-12-16T07:40:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
-      "data": "2026-12-15",
-      "rotulo": "Sem convenção ou acordo coletivo até aqui, a jornada de 42 h pode ser distribuída em cinco dias de 8h24 (liminar de Dino, mantida até o julgamento de mérito)",
-      "area": "trabalhista",
-      "itemId": "tra-6x1"
-    },
-    {
-      "data": "2026-12-15",
-      "rotulo": "Fim do prazo para cooperativas optarem pelo regime específico de IBS e CBS (prazo decorrente de decisão judicial)",
-      "area": "tributario",
-      "itemId": "tri-decreto-13194-regulamento-cbs-ibs"
-    },
-    {
-      "data": "2026-12-15",
-      "rotulo": "Termina às 23h59 o julgamento virtual do STF sobre as regras de transição do fim da 6x1 (ADIs 8.041, 8.042, 8.051 e 8.052)",
-      "area": "trabalhista",
-      "itemId": "tra-6x1"
-    },
-    {
       "data": "2026-12-16",
-      "rotulo": "Entra a primeira etapa da nova jornada (42 h semanais), 60 dias após a EC 141/2026",
+      "rotulo": "Começa a primeira etapa da nova jornada (42 h semanais), mantida pelo STF",
       "area": "trabalhista",
       "itemId": "tra-6x1"
     },
@@ -505,6 +487,62 @@
     }
   ],
   "itens": [
+    {
+      "id": "pen-operacao-blefe-apostas",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-15",
+      "titulo": "Operação Blefe: Receita e MPF apuram crimes tributários no setor de apostas online e há bloqueio de R$ 228 milhões",
+      "resumo": "Receita Federal e MPF deflagraram em 15/12 uma operação com 16 mandados de busca e apreensão em Pernambuco, Minas Gerais e São Paulo. A investigação apura suspeitas de crimes contra a ordem tributária, evasão de divisas e lavagem de dinheiro em um grupo do setor de apostas, com bloqueio de R$ 228 milhões por decisão da Justiça Federal. Segundo a cobertura, a Receita também abriu procedimentos fiscais contra empresas envolvidas.",
+      "porQueImporta": "Mostra que uma apuração fiscal pode caminhar junto com medidas penais e bloqueio de bens, o que reforça a importância da regularidade tributária e da orientação desde o primeiro ato.",
+      "servicos": [
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação",
+        "Consultoria para Regularização Tributária e Redução de Riscos Penais"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "Fiscalização virou investigação: quais cuidados a empresa deve ter com a regularidade tributária."
+      },
+      "oportunidade": 1,
+      "atencao": "Investigação em andamento, sem condenação: vale a presunção de inocência e não se deve citar empresas ou pessoas. Conferido em portais (BHAZ, Focus GN e A Crítica, 15/12), sem o comunicado oficial.",
+      "fonte": {
+        "nome": "BHAZ (15/12/2026)",
+        "url": "https://bhaz.com.br/noticias/operacao-blefe-cumpre-mandados-minas-investiga-sonegacao-200-milhoes-bets/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pub-tcems-cointa-registro-precos",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-14",
+      "titulo": "TCE-MS suspende pregões de R$ 120 milhões de consórcio de municípios por falhas no planejamento e no edital",
+      "resumo": "Em decisão cautelar de 14/12, um conselheiro do Tribunal de Contas de Mato Grosso do Sul suspendeu duas licitações de registro de preços de um consórcio intermunicipal, para compra de máquinas e veículos. Foram apontadas 25 falhas, como divergências na pesquisa de preços e exigências que poderiam restringir a concorrência. O mérito ainda será julgado.",
+      "porQueImporta": "Gestores e equipes de licitação podem ter certames parados antes da disputa quando a pesquisa de preços e as exigências do edital não estão bem justificadas.",
+      "servicos": [
+        "Defesa em Tribunais de Contas",
+        "Assessoria em Licitações e Contratos Públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Estático"
+        ],
+        "ideia": "Antes de publicar o edital: pontos de pesquisa de preços e habilitação que costumam chamar a atenção do Tribunal de Contas."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão cautelar, sem julgamento de mérito e sem reconhecimento de prejuízo. Conferida só no TopMídiaNews; a decisão do TCE-MS não foi aberta.",
+      "fonte": {
+        "nome": "TopMídiaNews (14/12/2026)",
+        "url": "https://topmidianews.com.br/politica/2026/12/14/tce-manda-suspender-r-120-milhoes-em-licitacoes-apos-apontar-25-falhas-em-consorcio-de-ms.html"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "tri-stj-2t-remuneracao-variavel-administradores-irpj",
       "areas": [
@@ -3375,10 +3413,10 @@
       "areas": [
         "trabalhista"
       ],
-      "data": "2026-11-12",
-      "titulo": "Dino decide regras de transição do fim da 6x1: 42 h a partir de 16/12, jornada em cinco dias e 90 dias para renegociar cláusulas",
-      "resumo": "Em decisão nas ADIs 8.041 e 8.042, o ministro Flávio Dino manteve o calendário da EC 141/2026: a jornada de 42 horas semanais vale de 16/12/2026 a 15/12/2027. Sem convenção ou acordo coletivo até 15/12, a empresa poderá distribuir as 42 horas em cinco dias de 8h24, sem pagar como extra os 24 minutos diários. Sindicatos e empregadores terão 90 dias para renegociar cláusulas, e as incompatíveis com a emenda perdem efeito em 16/12. Foram retirados os limites semanais e mensais para o gozo dos dois descansos remunerados, que poderão ser distribuídos por negociação coletiva, e o prazo de adaptação dos contratos públicos caiu de um ano para 180 dias.",
-      "porQueImporta": "Empresas precisam ajustar escalas, banco de horas e acordos coletivos antes de 16/12, e trabalhadores passam a ter um calendário concreto de transição, sem redução salarial.",
+      "data": "2026-12-15",
+      "titulo": "Fim da 6x1: STF mantém início em 16/12 e a jornada passa a 42 horas semanais",
+      "resumo": "Em julgamento virtual encerrado em 15/12, o STF rejeitou o adiamento da primeira etapa da EC 141/2026: a jornada máxima cai de 44 para 42 horas a partir de 16/12, com dois descansos semanais e sem redução salarial. Sem convenção ou acordo coletivo, as 42 horas podem ser distribuídas em cinco dias de 8h24, sem hora extra pelos 24 minutos, até 15/12/2027. Cláusulas coletivas contrárias à emenda perdem efeito e as partes têm 90 dias para rever contrapartidas. A etapa de 40 horas segue prevista para 16/12/2027.",
+      "porQueImporta": "A regra já está valendo: empresas precisam conferir escalas, controle de ponto, banco de horas e acordos coletivos, e trabalhadores passam a ter o novo limite semanal.",
       "servicos": [
         "Auditoria Trabalhista",
         "Negociação Sindical",
@@ -3391,15 +3429,15 @@
           "Carrossel",
           "Stories"
         ],
-        "ideia": "Fim da 6x1: decisão de Dino fixa o calendário. O que a empresa precisa acertar com o sindicato até 16/12."
+        "ideia": "A jornada de 42 horas começou: o que empresas e trabalhadores precisam conferir na escala, no ponto e no acordo coletivo."
       },
       "oportunidade": 3,
-      "atencao": "Atualização (16/12): em 15/12 o STF formou maioria (6 votos: Dino, Moraes, Cármen Lúcia, Gilmar Mendes, Zanin e Toffoli) para manter o início da transição em 16/12, com 42 horas semanais e dois descansos remunerados, sem redução salarial, e os parâmetros de flexibilização do voto do relator (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470571/escala-6x1-stf-forma-maioria-para-manter-transicao-nesta-quarta-feira). O resultado final da sessão (encerrada às 23h59 de 15/12) e o acórdão não foram conferidos; ministros ainda podiam votar até o fim da sessão. Atualização (15/12, 10h): Cristiano Zanin acompanhou Dino e o placar chegou a 5 a 0 para manter o início em 16/12; falta um voto para maioria (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470567/escala-6x1-stf-tem-5-votos-para-manter-inicio-da-transicao-amanha). Atualização (15/12, manhã): Gilmar Mendes acompanhou Dino em voto-vogal, com ressalva sobre categorias com regimes diferenciados e negociação coletiva; placar de 4 a 0 para manter o início em 16/12 (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470550/escala-6x1-gilmar-acompanha-dino-mas-destaca-regimes-diferenciados). A sessão virtual termina às 23h59 de 15/12; são necessários 6 votos. Atualização (14/12, tarde): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 3 a 0 para manter o início em 16/12: Alexandre de Moraes e Cármen Lúcia acompanharam o relator, Flávio Dino (O Tempo, 14/12: https://www.otempo.com.br/politica/judiciario/2026/12/14/confira-o-placar-de-julgamento-no-stf-para-transicao-da-escala-5x2-comecar-na-quarta; Terra, atualizado às 15h16 de 14/12). São necessários 6 votos, e ainda cabe pedido de vista ou destaque; nesse caso, segundo O Tempo, a liminar continua valendo. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
+      "atencao": "Placar e detalhes vêm da imprensa (O Tempo, 15/12): 8 a 2 pelo não adiamento, com ressalva de Fachin sobre parte das regras. Outra fonte contou 7 a 3, e o acórdão e a ata não foram conferidos no STF. Evite citar o placar na peça. Microempresas e empresas de pequeno porte seguem as regras gerais até lei específica; há categorias com regimes especiais (ver itens das Portarias MTE).",
       "fonte": {
-        "nome": "STF Notícias (12/11/2026)",
-        "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
+        "nome": "O Tempo (15/12/2026)",
+        "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"
       },
-      "confianca": "primaria"
+      "confianca": "secundaria"
     },
     {
       "id": "tri-cbs",
