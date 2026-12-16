@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T16:37:00-03:00",
+  "geradoEm": "2026-12-16T07:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -505,6 +505,63 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-stj-2t-remuneracao-variavel-administradores-irpj",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-15",
+      "titulo": "STJ: 2ª Turma admite deduzir do IRPJ a remuneração variável de administradores, diretores e conselheiros",
+      "resumo": "Em 15/12, a 2ª Turma do STJ decidiu, por unanimidade e com relatoria do ministro Marco Aurélio Bellizze, que bônus, comissões e outras parcelas variáveis pagas a administradores, diretores e conselheiros contratados podem ser deduzidos na apuração do lucro real, afastando a exigência de que os pagamentos sejam mensais e fixos, ressalvadas as retiradas de sócios e titulares. Com isso, as duas Turmas de Direito Público passam a ter precedente favorável (a 1ª Turma decidiu assim em 2022, no REsp 1.746.268).",
+      "porQueImporta": "Empresas no lucro real que pagam bônus a executivos podem reduzir o IRPJ e avaliar a recuperação do que deixaram de deduzir nos últimos anos.",
+      "servicos": [
+        "Atuação Consultiva",
+        "Recuperação de Crédito",
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Reels"
+        ],
+        "ideia": "Bônus de diretor pode ser descontado do IRPJ: o que o STJ decidiu e quem pode aproveitar."
+      },
+      "oportunidade": 3,
+      "atencao": "Decisão de Turma, não repetitiva; a PGFN ainda pode recorrer e a distinção entre remuneração por serviço e PLR segue relevante. Conferido no Migalhas (15/12); acórdão não publicado.",
+      "fonte": {
+        "nome": "Migalhas (15/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-stj-2t-aliquota-zero-oleo-soja-biodiesel",
+      "areas": [
+        "tributario",
+        "agrario"
+      ],
+      "data": "2026-12-15",
+      "titulo": "STJ: alíquota zero de PIS/Cofins vale para óleo de soja usado em biodiesel, sem direito a crédito",
+      "resumo": "Em 15/12, a 2ª Turma do STJ decidiu, por unanimidade e com relatoria da ministra Maria Thereza de Assis Moura, que a alíquota zero de PIS e Cofins sobre o óleo de soja (Lei 12.839/2013) se aplica também quando o produto se destina à fabricação de biodiesel, porque o critério é a classificação fiscal e não a destinação. Com isso, foi negado à fabricante o crédito das contribuições sobre a compra do óleo degomado.",
+      "porQueImporta": "Decisão desfavorável a indústrias de biodiesel que buscavam crédito de PIS/Cofins sobre o óleo de soja; quem usa esse crédito deve revisar o risco.",
+      "servicos": [
+        "Contencioso Tributário Judicial",
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático"
+        ],
+        "ideia": "Óleo de soja para biodiesel: STJ confirma alíquota zero e nega crédito de PIS/Cofins."
+      },
+      "oportunidade": 1,
+      "atencao": "Decisão de Turma; conferida no Migalhas (15/12). Serviços vinculados só da área tributária.",
+      "fonte": {
+        "nome": "Migalhas (15/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470639/stj-aliquota-zero-de-pis-cofins-alcanca-oleo-de-soja-para-biodiesel"
+      },
+      "confianca": "secundaria"
+    },
     {
       "id": "civ-stj-tema-1490-debito-automatico-emprestimo",
       "areas": [
@@ -3337,7 +3394,7 @@
         "ideia": "Fim da 6x1: decisão de Dino fixa o calendário. O que a empresa precisa acertar com o sindicato até 16/12."
       },
       "oportunidade": 3,
-      "atencao": "Atualização (15/12, 10h): Cristiano Zanin acompanhou Dino e o placar chegou a 5 a 0 para manter o início em 16/12; falta um voto para maioria (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470567/escala-6x1-stf-tem-5-votos-para-manter-inicio-da-transicao-amanha). Atualização (15/12, manhã): Gilmar Mendes acompanhou Dino em voto-vogal, com ressalva sobre categorias com regimes diferenciados e negociação coletiva; placar de 4 a 0 para manter o início em 16/12 (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470550/escala-6x1-gilmar-acompanha-dino-mas-destaca-regimes-diferenciados). A sessão virtual termina às 23h59 de 15/12; são necessários 6 votos. Atualização (14/12, tarde): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 3 a 0 para manter o início em 16/12: Alexandre de Moraes e Cármen Lúcia acompanharam o relator, Flávio Dino (O Tempo, 14/12: https://www.otempo.com.br/politica/judiciario/2026/12/14/confira-o-placar-de-julgamento-no-stf-para-transicao-da-escala-5x2-comecar-na-quarta; Terra, atualizado às 15h16 de 14/12). São necessários 6 votos, e ainda cabe pedido de vista ou destaque; nesse caso, segundo O Tempo, a liminar continua valendo. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
+      "atencao": "Atualização (16/12): em 15/12 o STF formou maioria (6 votos: Dino, Moraes, Cármen Lúcia, Gilmar Mendes, Zanin e Toffoli) para manter o início da transição em 16/12, com 42 horas semanais e dois descansos remunerados, sem redução salarial, e os parâmetros de flexibilização do voto do relator (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470571/escala-6x1-stf-forma-maioria-para-manter-transicao-nesta-quarta-feira). O resultado final da sessão (encerrada às 23h59 de 15/12) e o acórdão não foram conferidos; ministros ainda podiam votar até o fim da sessão. Atualização (15/12, 10h): Cristiano Zanin acompanhou Dino e o placar chegou a 5 a 0 para manter o início em 16/12; falta um voto para maioria (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470567/escala-6x1-stf-tem-5-votos-para-manter-inicio-da-transicao-amanha). Atualização (15/12, manhã): Gilmar Mendes acompanhou Dino em voto-vogal, com ressalva sobre categorias com regimes diferenciados e negociação coletiva; placar de 4 a 0 para manter o início em 16/12 (Migalhas, 15/12: https://www.migalhas.com.br/quentes/470550/escala-6x1-gilmar-acompanha-dino-mas-destaca-regimes-diferenciados). A sessão virtual termina às 23h59 de 15/12; são necessários 6 votos. Atualização (14/12, tarde): o STF julga o mérito das ADIs 8.041, 8.042, 8.051 e 8.052 em sessão virtual das 9h de 14/12 às 23h59 de 15/12 (STF Notícias, 11/12: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/). O placar parcial é de 3 a 0 para manter o início em 16/12: Alexandre de Moraes e Cármen Lúcia acompanharam o relator, Flávio Dino (O Tempo, 14/12: https://www.otempo.com.br/politica/judiciario/2026/12/14/confira-o-placar-de-julgamento-no-stf-para-transicao-da-escala-5x2-comecar-na-quarta; Terra, atualizado às 15h16 de 14/12). São necessários 6 votos, e ainda cabe pedido de vista ou destaque; nesse caso, segundo O Tempo, a liminar continua valendo. No voto, a jornada de até 8h24 em cinco dias sem negociação coletiva vale na primeira etapa, até 15/12/2027 (Migalhas, 13/12). A PGR opinou em 12/12 pelo adiamento da primeira etapa, sem sugerir data. Conferir o resultado antes de publicar. Decisão monocrática com efeito imediato, que segue em vigor. Depois que o ministro Luiz Fux levou o referendo ao plenário presencial (14/11), Dino converteu as ADIs 8.041 e 8.042 para julgamento direto do mérito (art. 12 da Lei 9.868/99), ainda sem data, e manteve as liminares até lá; Câmara, Senado, interessados, AGU e PGR receberam prazos curtos para se manifestar (ConJur, 17/11). O julgamento de mérito pode confirmar ou alterar as regras. O conteúdo da liminar foi conferido na notícia oficial do STF (12/11). Segundo o Migalhas (19/11), o limite de 40 horas semanais entra em vigor em 16/12/2027; o decreto de regulamentação foi assinado em 19/11 (ver item próprio).",
       "fonte": {
         "nome": "STF Notícias (12/11/2026)",
         "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
