@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T10:37:00-03:00",
+  "geradoEm": "2026-12-16T13:33:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -7127,10 +7127,10 @@
       "areas": [
         "tributario"
       ],
-      "data": "2026-12-11",
-      "titulo": "Congresso aprova Cide-Digital de 5%, CSLL maior para bancos e IR de 5% sobre LCI, LCA, CRI e CRA; projeto vai à sanção",
-      "resumo": "Na madrugada de 11/12, a Câmara concluiu a votação do PL 6.155/2026 após as mudanças do Senado (aprovado lá em 10/12, por 47 a 25), e o texto segue para sanção presidencial. Cria a Cide-Digital, de 5% sobre a receita bruta de grandes empresas de tecnologia (receita global de ao menos 750 milhões de euros e R$ 100 milhões no Brasil), com possível redução de até 75%, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027. Prevê IR na fonte de 5% para pessoas físicas sobre rendimentos de LCI, LCA, CRI, CRA e LIG, preservados os títulos emitidos e integralizados até 31/12/2026; a Câmara acolheu emenda que tributa, em certas situações, fundos imobiliários e do agronegócio. O texto também fixa alíquotas do Imposto Seletivo para 2027.",
-      "porQueImporta": "Muda a carga de bancos, plataformas digitais e investidores em títulos hoje isentos, e antecipa as alíquotas do Imposto Seletivo; empresas e investidores precisam planejar 2027.",
+      "data": "2026-12-16",
+      "titulo": "Sancionada sem vetos a Lei 15.588/2026: Cide-Digital de 5%, CSLL de 25% para bancos e IR sobre investimentos hoje isentos",
+      "resumo": "O vice-presidente Geraldo Alckmin, no exercício da Presidência, sancionou sem vetos a Lei 15.588/2026, originada do PL 6.155/2026 e publicada no Diário Oficial de 16/12. A lei cria a Cide-Digital, de 5% sobre a receita bruta de grandes empresas de tecnologia, eleva a CSLL dos bancos de 20% para 25%, institui IR sobre rendimentos de investimentos hoje isentos (como LCI, LCA, CRI e CRA, preservados os títulos emitidos até 31/12/2026, conforme a tramitação) e fixa alíquotas do Imposto Seletivo. Pela cobertura da tramitação, Cide-Digital e CSLL maior valem a partir de abril de 2027. A Receita Federal deverá divulgar a lista das empresas sujeitas à Cide-Digital.",
+      "porQueImporta": "Agora é lei: bancos, plataformas digitais e investidores em títulos hoje isentos precisam planejar 2027 com as novas regras.",
       "servicos": [
         "Atuação Consultiva"
       ],
@@ -7139,15 +7139,15 @@
           "Carrossel",
           "Stories"
         ],
-        "ideia": "Pacote fiscal aprovado no Congresso: o que pode mudar em 2027 para empresas e para quem investe em LCI e LCA, ainda dependendo de sanção."
+        "ideia": "Virou lei: o que muda em 2027 para bancos, big techs e para quem investe em LCI e LCA."
       },
-      "oportunidade": 2,
-      "atencao": "Ainda não é lei: depende de sanção e pode ter vetos. CRI e CRA constam da cobertura da votação no Senado (Agência Senado, 10/12: https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara). Conferir o texto final antes de citar percentuais. Manter tom informativo, sem juízo político e sem recomendação de investimento.",
+      "oportunidade": 3,
+      "atencao": "Lei sancionada e publicada, conferida no Migalhas (16/12). Conferir o texto da Lei 15.588/2026 no Planalto antes de citar percentuais, datas de vigência e a lista de títulos alcançados; a lista de empresas sujeitas à Cide-Digital ainda depende da Receita. Manter tom informativo, sem juízo político e sem recomendação de investimento.",
       "fonte": {
-        "nome": "Agência Câmara (11/12/2026)",
-        "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+        "nome": "Migalhas (16/12/2026)",
+        "url": "https://www.migalhas.com.br/quentes/470690/lei-que-taxa-big-techs-e-aumenta-tributacao-de-bancos-e-sancionada"
       },
-      "confianca": "primaria"
+      "confianca": "secundaria"
     },
     {
       "id": "adm-tjsp-concurso-teste-fisico-sem-lei",
