@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T13:33:00-03:00",
+  "geradoEm": "2026-12-16T13:39:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -493,6 +493,60 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-ato-conjunto-15-prazo-cbs-ibs-2027",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-16",
+      "titulo": "CBS e IBS: Receita e Comitê Gestor ampliam prazos de pagamento de janeiro a outubro de 2027",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 15, de 14/12, cria um regime de transição para pagar CBS e IBS nos períodos de janeiro a outubro de 2027, com uma parcela por estimativa e depois o saldo. Para a CBS de janeiro a maio e o IBS de abril e maio, a estimativa vence no último dia útil do mês seguinte e o saldo no último dia útil do segundo mês seguinte; de junho a outubro, o saldo vence no dia 15 do segundo mês seguinte. Quem quitar o valor integral até o último dia útil do mês seguinte fica dispensado da estimativa. O ato muda prazos e procedimentos, não alíquotas, e não alcança a importação de bens materiais.",
+      "porQueImporta": "Empresas precisam ajustar o fluxo de caixa, o calendário fiscal e os sistemas antes de janeiro, quando começa a cobrança.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel",
+          "Stories"
+        ],
+        "ideia": "CBS e IBS em 2027: como ficam os prazos de pagamento na transição e o que a empresa deve organizar no caixa."
+      },
+      "oportunidade": 3,
+      "atencao": "Conferido na notícia da Receita Federal de 16/12; parte do texto foi lida em versão resumida e o ato não foi aberto. O vencimento do IBS de janeiro a março segue regra à parte: confira no texto do Ato antes de publicar datas. Data não útil antecipa o vencimento.",
+      "fonte": {
+        "nome": "Receita Federal (16/12/2026)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "pub-agu-estados-antecipacao-precatorios-fundef",
+      "areas": [
+        "publico"
+      ],
+      "data": "2026-12-16",
+      "titulo": "Fundef: AGU e sete estados pedem ao STF para antecipar parcelas de precatórios",
+      "resumo": "AGU e os estados de BA, AL, PE, RN, CE, MA e PA pediram ao STF, em petição apresentada em 15/12, autorização para pagar ainda em 2026, com desconto, parcelas de precatórios do Fundef previstas para anos seguintes. O pedido foi dirigido ao ministro Luiz Fux, relator da ADI 7064. Ainda não há decisão.",
+      "porQueImporta": "A eventual autorização muda o momento e o valor de entrada de recursos ligados à educação, o que pede planejamento orçamentário e atenção à destinação das verbas.",
+      "servicos": [
+        "Assessoria jurídica a entes públicos"
+      ],
+      "pauta": {
+        "formato": [
+          "Estático",
+          "Stories"
+        ],
+        "ideia": "Precatórios do Fundef: o que significa o pedido de antecipação ao STF e o que ainda depende de decisão."
+      },
+      "oportunidade": 1,
+      "atencao": "É um pedido, sem decisão do STF. Trata dos sete estados citados, não de municípios. O desconto (estimado pelo governo entre 3,7% e 12,7%) e outros detalhes vêm de leitura resumida do texto da AGU.",
+      "fonte": {
+        "nome": "AGU (16/12/2026)",
+        "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-e-sete-estados-pedem-ao-stf-autorizacao-para-antecipar-pagamento-de-precatorios-do-fundef"
+      },
+      "confianca": "primaria"
+    },
     {
       "id": "tri-simples-cancelamento-opcao-20dez2026",
       "areas": [
@@ -5547,10 +5601,10 @@
         "ideia": "Professor federal pode mudar de universidade para acompanhar o cônjuge ou por saúde? O que o STJ decidiu."
       },
       "oportunidade": 2,
-      "atencao": "O Informativo 910 do STJ registra o Tema 1.400 (rel. Sérgio Kukina, julgado em 11/11); o Migalhas noticiou a mesma tese como Tema 1.322 (rel. Teodoro Silva Santos), possivelmente em processos conexos. Conferir o número do tema no site do STJ antes de citar.",
+      "atencao": "Tese do Tema 1.322 (REsp 2.178.234, rel. Teodoro Silva Santos), julgada em 11/11 e noticiada pelo STJ em 16/12. A remoção depende de se enquadrar nas hipóteses do art. 36 da Lei 8.112/1990; não é automática.",
       "fonte": {
-        "nome": "STJ – Informativo de Jurisprudência n. 910 (17/11/2026)",
-        "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&livre="
+        "nome": "STJ (16/12/2026)",
+        "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16122026-professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-primeira-secao.aspx"
       },
       "confianca": "primaria"
     },
