@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T10:32:00-03:00",
+  "geradoEm": "2026-12-16T10:37:00-03:00",
   "observacao": "Só entram notícias verificadas em fonte aberta e ligadas a um serviço do site marcosinacio.adv.br. Sem novidade verificada, nada é alterado.",
   "prazos": [
     {
@@ -37,6 +37,12 @@
       "rotulo": "Fim do prazo de adesão às condições especiais do Desenrola Rural (cai em domingo; não deixar para o último dia)",
       "area": "agrario",
       "itemId": "agr-desenrola-rural-adesao-20dez2026"
+    },
+    {
+      "data": "2026-12-20",
+      "rotulo": "Fim do prazo para cancelar a opção pelo Simples Nacional 2027 ou pelo regime regular de IBS/CBS (cai em domingo; não deixar para o último dia)",
+      "area": "tributario",
+      "itemId": "tri-simples-cancelamento-opcao-20dez2026"
     },
     {
       "data": "2026-12-26",
@@ -487,6 +493,139 @@
     }
   ],
   "itens": [
+    {
+      "id": "tri-simples-cancelamento-opcao-20dez2026",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-15",
+      "titulo": "Simples Nacional: cancelamento das opções para 2027 (inclusive IBS/CBS fora do DAS) termina em 20/12",
+      "resumo": "Segundo a Receita Federal, microempresas e empresas de pequeno porte têm até domingo, 20/12, para cancelar a opção pelo Simples Nacional para 2027 ou a opção de apurar IBS e CBS pelo regime regular (fora do DAS) no primeiro semestre. São cancelamentos independentes: desistir do regime regular não tira a empresa do Simples. Feito o cancelamento, não há como revertê-lo nem optar de novo para o mesmo período; quem quer manter a escolha não precisa fazer nada.",
+      "porQueImporta": "É a última chance de rever uma escolha que afeta o recolhimento e os créditos repassados a clientes a partir de janeiro.",
+      "servicos": [
+        "Atuação Consultiva"
+      ],
+      "pauta": {
+        "formato": [
+          "Stories",
+          "Carrossel"
+        ],
+        "ideia": "Até 20/12: as duas opções que ainda podem ser canceladas, o que muda em cada uma e por que a decisão não tem volta."
+      },
+      "oportunidade": 3,
+      "atencao": "O prazo cai em domingo; não deixar para o último dia. A escolha entre os regimes depende da análise de cada empresa.",
+      "fonte": {
+        "nome": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+      },
+      "confianca": "primaria"
+    },
+    {
+      "id": "tra-trt2-dispensa-pcd-prova-cota",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-16",
+      "titulo": "TRT-2: dispensa de pessoa com deficiência é anulada por falta de prova do cumprimento da cota",
+      "resumo": "A 17ª Turma do TRT-2 declarou nula a dispensa de uma empregada com deficiência auditiva porque o empregador não comprovou que continuava cumprindo a cota legal nem que havia contratado substituto. A planilha e as declarações apresentadas não bastaram, e foram determinados os salários e demais verbas desde a dispensa.",
+      "porQueImporta": "Empresas com 100 ou mais empregados precisam conferir e documentar a cota antes de desligar um empregado com deficiência.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Antes de desligar um empregado PcD: quais documentos comprovam que a cota continua cumprida."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão de Turma de TRT em caso concreto (processo 1002193-49.2025.5.02.0604), sem informação sobre recurso. Conferida apenas na imprensa jurídica.",
+      "fonte": {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-16/demissao-de-pessoa-com-deficiencia-exige-prova-de-manutencao-da-cota-pcd/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tra-trt18-justa-causa-confraternizacao",
+      "areas": [
+        "trabalhista"
+      ],
+      "data": "2026-12-15",
+      "titulo": "Agressão em confraternização de fim de ano: TRT-18 mantém justa causa",
+      "resumo": "A 3ª Turma do TRT-18 (GO) manteve, por unanimidade, a justa causa de um operador que tentou agredir um colega na festa de fim de ano promovida pela empresa. Para o colegiado, o episódio tem ligação com o trabalho mesmo fora do expediente, e o fornecimento de bebida pelo empregador não afasta a responsabilidade do empregado.",
+      "porQueImporta": "Em época de confraternizações, empresas e empregados precisam saber que condutas na festa podem repercutir no contrato de trabalho.",
+      "servicos": [
+        "Auditoria Trabalhista"
+      ],
+      "pauta": {
+        "formato": [
+          "Reels",
+          "Stories"
+        ],
+        "ideia": "Festa da empresa também tem regras: o que pode gerar consequência no contrato e como a empresa se previne."
+      },
+      "oportunidade": 2,
+      "atencao": "Decisão em caso concreto, com agressão grave; não significa que qualquer incidente em festa autorize justa causa. Conferida apenas na imprensa jurídica.",
+      "fonte": {
+        "nome": "Rota Jurídica",
+        "url": "https://www.rotajuridica.com.br/trabalhador-envolvido-em-agressoes-durante-confraternizacao-de-fim-de-ano-e-demitido-por-justa-causa/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "tri-tjrs-itbi-integralizacao-tema1348-sentenca",
+      "areas": [
+        "tributario"
+      ],
+      "data": "2026-12-16",
+      "titulo": "ITBI: juíza de Porto Alegre aplica o Tema 1.348 e anula guias sobre imóveis usados para integralizar capital",
+      "resumo": "Em mandado de segurança, a 8ª Vara da Fazenda Pública de Porto Alegre anulou seis guias de ITBI cobradas de uma administradora de imóveis na integralização de capital. A juíza considerou que a imunidade não depende da atividade da empresa e que o município não pode arbitrar outro valor unilateralmente, sem processo administrativo regular.",
+      "porQueImporta": "Mostra como a tese do STF está sendo aplicada a cobranças municipais sobre holdings e empresas imobiliárias.",
+      "servicos": [
+        "Contencioso Tributário Judicial"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Integralizou imóvel no capital e recebeu guia de ITBI? O que o Tema 1.348 alcança e o que ainda depende de prova."
+      },
+      "oportunidade": 2,
+      "atencao": "Sentença de primeiro grau (processo 5310423-22.2025.8.21.0001), sujeita a recurso. Conferida apenas na imprensa jurídica; o resultado depende do caso concreto.",
+      "fonte": {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/"
+      },
+      "confianca": "secundaria"
+    },
+    {
+      "id": "pen-operacao-panaceia-organizacoes-sociais",
+      "areas": [
+        "penal-tributario"
+      ],
+      "data": "2026-12-15",
+      "titulo": "Operação Panaceia: Receita lança mais de R$ 2,5 bilhões em apuração sobre recursos da saúde e notas fiscais suspeitas",
+      "resumo": "A Receita Federal informou ter concluído a fiscalização da Operação Panaceia, com mais de R$ 2,5 bilhões em créditos tributários lançados. A apuração aponta desvio de recursos de contratos entre prefeituras e organizações sociais, principalmente na saúde, por meio de empresas de fachada, contratações simuladas e notas fiscais falsas, com representações fiscais para fins penais.",
+      "porQueImporta": "Quem contrata ou presta serviços a organizações sociais precisa comprovar a execução real do que foi faturado.",
+      "servicos": [
+        "Representação em Investigações sobre Fraudes em Notas Fiscais Eletrônicas",
+        "Defesa em Investigações sobre Fraude Fiscal e Sonegação"
+      ],
+      "pauta": {
+        "formato": [
+          "Carrossel"
+        ],
+        "ideia": "Nota fiscal precisa corresponder a serviço realmente prestado: que documentos guardar para comprovar."
+      },
+      "oportunidade": 2,
+      "atencao": "São apurações e lançamentos da Receita, sem condenação informada; vale a presunção de inocência. Não citar nomes de envolvidos.",
+      "fonte": {
+        "nome": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-conclui-operacao-panaceia-com-mais-de-r-2-5-bilhoes-em-creditos-tributarios-lancados"
+      },
+      "confianca": "primaria"
+    },
     {
       "id": "tra-tst-tema-321-insalubridade-farmacia-injecoes",
       "areas": [
